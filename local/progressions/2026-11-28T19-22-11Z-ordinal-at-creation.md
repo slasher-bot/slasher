@@ -19,7 +19,7 @@ Realizes the work item `2026-11-26T20-05-25Z-a-new-records-ordinal-is-printed-wh
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
 - **Progression branch:** `implementation/worktree/ordinal-at-creation`
-- **Base:** the commit on `master` that holds this record as first written
+- **Base:** `33b84c6f`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-ordinal-at-creation`. The main working tree stays on `master`.
 - **Participation:** unattended, as the engineer asked.
 - **Forecast:** none given.
@@ -38,6 +38,13 @@ Realizes the work item `2026-11-26T20-05-25Z-a-new-records-ordinal-is-printed-wh
 
 ## What happened
 
+- The items rule says the reply that creates an item gives its ordinal, as `i5`: its row in `/current`, or in `/items` where `/current` does not list it, as for a Recorded item. The agent decided the `/items` fallback, since a Recorded item has no row in `/current`.
+- The progressions-directory rule says the reply that creates a progression gives its ordinal, as `pB`. A progression created for an item gives its own, since the item leaves `/current`.
+- The printed-list rule says that ordinal names the record until another list is printed. The item-status, progression-status, `/work-status`, and `/open` rules accept it.
+- The three compressed texts were checked against their bodies by two fresh agents. One repair, in the printed-list rule. Five directives in sections this revision did not touch are left less precise.
+- No test was written. No script changed.
+- The automated suite passed: 155 test files.
+
 ## Confirmations
 
 - **2026-11-28** — Creation: started unattended, as the engineer asked. The agent selected the working location, a branch and a worktree, so the work stays off `master` until the engineer selects the merge.
@@ -47,3 +54,4 @@ Realizes the work item `2026-11-26T20-05-25Z-a-new-records-ordinal-is-printed-wh
 ---
 
 Authored by Scott Bellware on Sat Nov 28 2026 at 11:22:11 PT
+Changed by Scott Bellware on Sat Nov 28 2026 at 11:26:23 PT
