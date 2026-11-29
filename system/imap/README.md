@@ -29,7 +29,7 @@ local = "some-label"
 name = "other-mail"
 ```
 
-**The `/email` command fetches and lists the accounts** (`email-fetches-the-accounts-named-and-lists-them-without-credentials`). `/email fetch <name>` fetches one listed account, `/email fetch <host>` every listed account on a host, and a bare `/email` or `/email fetch` every listed account. `/email list` lists every account stored on the machine by name, host, and login, and never a credential. A credential is stored by the engineer in their own terminal, never through the chat. `list.py` prints the accounts, one to a line.
+**The `/email` command fetches and lists the accounts** (`email-fetches-the-accounts-named-and-lists-them-without-credentials`). `/email fetch <name>` fetches one listed account, `/email fetch <host>` every listed account on a host, and a bare `/email` or `/email fetch` every listed account. `/email list` lists every account stored on the machine by name, host, and login, and never a credential. A credential is stored by the operator in their own terminal, never through the chat. `list.py` prints the accounts, one to a line.
 
 **It needs macOS and Python 3.11 or later.** The Keychain is reached with macOS's `security` command, and the fetch is Python on its standard library. A Gmail mailbox is reached with an app password, since Gmail's IMAP does not take the account's own password.
 
@@ -63,3 +63,4 @@ Slasher is licensed under the **Eventide Common Interest License**. It is source
 Authored by Scott Bellware on Tue Nov 10 2026 at 18:52:36 PT
 Changed by Scott Bellware on Wed Nov 18 2026 at 20:21:44 PT
 Changed by Scott Bellware on Fri Nov 20 2026 at 19:57:58 PT
+Changed by Scott Bellware on Sun Nov 29 2026 at 10:08:08 PT

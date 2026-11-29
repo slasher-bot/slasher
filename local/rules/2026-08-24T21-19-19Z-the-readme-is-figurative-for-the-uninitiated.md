@@ -72,7 +72,7 @@ Related:
 - its language-is-used-precisely-here-and-words-are-load-bearing rule — dramatic jargon, which is not licensed here
 - its slasher-prose-conforms-to-the-ste-writing-rules rule — the standard the README is excused from
 - the `foundation` vocabulary — `free-text option` rather than *escape*, the worked case
-- the `foundation` ask-at-once-when-the-engineer-expresses-a-preference rule — the ask this rule came from
+- the `foundation` ask-at-once-when-the-operator-expresses-a-preference rule — the ask this rule came from
 
 ---
 

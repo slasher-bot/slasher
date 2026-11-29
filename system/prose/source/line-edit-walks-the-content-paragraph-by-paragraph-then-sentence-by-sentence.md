@@ -1,16 +1,16 @@
 # A line edit walks the content paragraph by paragraph, then sentence by sentence
 
-**Trigger:** When the engineer types `/prose line-edit` or `/line-edit`, or asks to work through content paragraph by paragraph
+**Trigger:** When the writer types `/prose line-edit` or `/line-edit`, or asks to work through content paragraph by paragraph
 
 **`/prose line-edit <content>` walks the content one paragraph at a time.** `/line-edit` is its short form, and does exactly what it does. Content is prose written for people to read, such as a file, a page, or a draft in the chat. A bare `/prose line-edit` walks the content the conversation is on. Where the words name no content, or the conversation is on none, say so, and start nothing. It judges each paragraph and each sentence by the content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence rule.
 
-**As the engineer stated it:** Do the Both, option, but use the commend "edit" rather than "walkthrough"
+**As the writer stated it:** Do the Both, option, but use the commend "edit" rather than "walkthrough"
 
-**As the engineer later stated it:** `edit` goes paragraph by paragraph, sentence by sentence, allowing the user to `accept`, `reject`, or `ignore`. This reflects the prior implementation of the `doc-edit` rules
+**As the writer later stated it:** `edit` goes paragraph by paragraph, sentence by sentence, allowing the user to `accept`, `reject`, or `ignore`. This reflects the prior implementation of the `doc-edit` rules
 
-**As the engineer later stated it:** The sentences in a paragraph should be numbered as "s1", "s2", etc
+**As the writer later stated it:** The sentences in a paragraph should be numbered as "s1", "s2", etc
 
-**As the engineer later stated it:** Change "/prose edit" to "/prose line-edit". Asked what becomes of the short form `/edit`, the engineer selected *Rename to /line-edit*.
+**As the writer later stated it:** Change "/prose edit" to "/prose line-edit". Asked what becomes of the short form `/edit`, the writer selected *Rename to /line-edit*.
 
 **The walk starts by numbering the paragraphs and their sentences.** Read the content whole, for its arc, its tone, and its intent. Number its paragraphs p1, p2, p3, and so on. A heading, a blockquote, and a code block each count as a paragraph where it stands on its own lines. Number the sentences of each paragraph s1, s2, s3, and so on, from 1 in each paragraph. A sentence is named by its paragraph and its number, as p4 s2. Say how many paragraphs there are, then show p1.
 
@@ -18,7 +18,7 @@
 
 **Each suggestion is accepted, rejected, or ignored.** Ask through the selection interface, one suggestion at a time, with the options *Accept*, *Reject*, and *Ignore*.
 
-1. **Accept** makes the change. In a file, write it at once, since the selection is the engineer's decision. In a draft in the chat, the change stands in the draft.
+1. **Accept** makes the change. In a file, write it at once, since the selection is the writer's decision. In a draft in the chat, the change stands in the draft.
 2. **Reject** drops the suggestion, and changes nothing.
 3. **Ignore** changes nothing, and leaves the suggestion pending under its number. `/prose accept` or `/prose reject` can settle it later.
 
@@ -31,7 +31,7 @@
 - **`/prose line-edit sentences [p<n> ...]`**: judge the sentences of the paragraphs named, or of every paragraph, by the three sentence criteria. Group the findings by paragraph, and name each sentence a finding is about by its number, as p4 s2, with the sentence quoted.
 - **`/prose line-edit print`**: print the content from p1 to the current paragraph, with every accepted change made.
 
-**After the last paragraph, ask before the sentence pass.** Ask, through the selection interface, whether to judge the sentences of every paragraph, of the paragraphs the engineer names, or of none.
+**After the last paragraph, ask before the sentence pass.** Ask, through the selection interface, whether to judge the sentences of every paragraph, of the paragraphs the writer names, or of none.
 
 **The walk holds its place for the session.** The paragraph and sentence numbers and the current paragraph stand until a new `/prose line-edit <content>` starts another walk. An accepted change does not renumber the walk. `/prose line-edit next` and the other subcommands with no walk started say so, and do nothing.
 
@@ -54,10 +54,11 @@ Related:
 - the prose-reviews-content-through-its-subcommands rule — the command this is a subcommand of
 - the content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence rule — the criteria each paragraph and sentence is judged by
 - the prose-suggest-suggests-numbered-edits-and-accept-or-reject-settles-them rule — the numbered suggestion each finding gives, and how a pending one is settled
-- the present-every-prompt-to-the-engineer-through-the-selection-ui rule — the question each suggestion asks
+- the present-every-prompt-to-the-writer-through-the-selection-ui rule — the question each suggestion asks
 
 ---
 
 Authored by Scott Bellware on Mon Nov 16 2026 at 18:08:38 PT
 Changed by Scott Bellware on Thu Nov 19 2026 at 18:31:25 PT
 Changed by Scott Bellware on Fri Nov 20 2026 at 11:50:20 PT
+Changed by Scott Bellware on Sun Nov 29 2026 at 10:08:08 PT

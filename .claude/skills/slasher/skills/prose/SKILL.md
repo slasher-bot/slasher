@@ -5,7 +5,7 @@ argument-hint: "[line-edit | suggest | critique | accept | reject | help] [<word
 disable-model-invocation: true
 ---
 
-The engineer typed `/prose $ARGUMENTS`.
+The writer typed `/prose $ARGUMENTS`.
 
 1. Where the first word is `help`, print the text of `help.md`, in this skill's directory, and do nothing more.
 2. Otherwise, load the rules that govern the act. From the project root, run `slasher/system/foundation/load-rules.sh prose-reviews-content-through-its-subcommands`, then `slasher/system/foundation/load-rules.sh content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence`. Where the project has no `slasher/` directory, run `system/foundation/load-rules.sh` with the same rule names. Follow the rules they print.

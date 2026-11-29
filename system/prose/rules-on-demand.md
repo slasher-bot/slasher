@@ -35,19 +35,19 @@ Trigger: When reviewing or editing content, as with `/prose`, `/line-edit`, or `
 
 Source: system/prose/source/line-edit-walks-the-content-paragraph-by-paragraph-then-sentence-by-sentence.md
 
-Trigger: When the engineer types `/prose line-edit` or `/line-edit`, or asks to work through content paragraph by paragraph
+Trigger: When the writer types `/prose line-edit` or `/line-edit`, or asks to work through content paragraph by paragraph
 
-**Trigger:** When the engineer types `/prose line-edit` or `/line-edit`, or asks to work through content paragraph by paragraph
+**Trigger:** When the writer types `/prose line-edit` or `/line-edit`, or asks to work through content paragraph by paragraph
 
 **`/prose line-edit <content>` walks the content one paragraph at a time.** `/line-edit` is its short form, and does exactly what it does. Content is prose written for people to read, such as a file, a page, or a draft in the chat. A bare `/prose line-edit` walks the content the conversation is on. Where the words name no content, or the conversation is on none, say so, and start nothing. It judges each paragraph and each sentence by the content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence rule.
 
-**As the engineer stated it:** Do the Both, option, but use the commend "edit" rather than "walkthrough"
+**As the writer stated it:** Do the Both, option, but use the commend "edit" rather than "walkthrough"
 
-**As the engineer later stated it:** `edit` goes paragraph by paragraph, sentence by sentence, allowing the user to `accept`, `reject`, or `ignore`. This reflects the prior implementation of the `doc-edit` rules
+**As the writer later stated it:** `edit` goes paragraph by paragraph, sentence by sentence, allowing the user to `accept`, `reject`, or `ignore`. This reflects the prior implementation of the `doc-edit` rules
 
-**As the engineer later stated it:** The sentences in a paragraph should be numbered as "s1", "s2", etc
+**As the writer later stated it:** The sentences in a paragraph should be numbered as "s1", "s2", etc
 
-**As the engineer later stated it:** Change "/prose edit" to "/prose line-edit". Asked what becomes of the short form `/edit`, the engineer selected *Rename to /line-edit*.
+**As the writer later stated it:** Change "/prose edit" to "/prose line-edit". Asked what becomes of the short form `/edit`, the writer selected *Rename to /line-edit*.
 
 **The walk starts by numbering the paragraphs and their sentences.** Read the content whole, for its arc, its tone, and its intent. Number its paragraphs p1, p2, p3, and so on. A heading, a blockquote, and a code block each count as a paragraph where it stands on its own lines. Number the sentences of each paragraph s1, s2, s3, and so on, from 1 in each paragraph. A sentence is named by its paragraph and its number, as p4 s2. Say how many paragraphs there are, then show p1.
 
@@ -55,7 +55,7 @@ Trigger: When the engineer types `/prose line-edit` or `/line-edit`, or asks to 
 
 **Each suggestion is accepted, rejected, or ignored.** Ask through the selection interface, one suggestion at a time, with the options *Accept*, *Reject*, and *Ignore*.
 
-1. **Accept** makes the change. In a file, write it at once, since the selection is the engineer's decision. In a draft in the chat, the change stands in the draft.
+1. **Accept** makes the change. In a file, write it at once, since the selection is the writer's decision. In a draft in the chat, the change stands in the draft.
 2. **Reject** drops the suggestion, and changes nothing.
 3. **Ignore** changes nothing, and leaves the suggestion pending under its number. `/prose accept` or `/prose reject` can settle it later.
 
@@ -68,7 +68,7 @@ Trigger: When the engineer types `/prose line-edit` or `/line-edit`, or asks to 
 - **`/prose line-edit sentences [p<n> ...]`**: judge the sentences of the paragraphs named, or of every paragraph, by the three sentence criteria. Group the findings by paragraph, and name each sentence a finding is about by its number, as p4 s2, with the sentence quoted.
 - **`/prose line-edit print`**: print the content from p1 to the current paragraph, with every accepted change made.
 
-**After the last paragraph, ask before the sentence pass.** Ask, through the selection interface, whether to judge the sentences of every paragraph, of the paragraphs the engineer names, or of none.
+**After the last paragraph, ask before the sentence pass.** Ask, through the selection interface, whether to judge the sentences of every paragraph, of the paragraphs the writer names, or of none.
 
 **The walk holds its place for the session.** The paragraph and sentence numbers and the current paragraph stand until a new `/prose line-edit <content>` starts another walk. An accepted change does not renumber the walk. `/prose line-edit next` and the other subcommands with no walk started say so, and do nothing.
 
@@ -82,11 +82,11 @@ Trigger: When the engineer types `/prose line-edit` or `/line-edit`, or asks to 
 
 Source: system/prose/source/prose-critique-gives-an-overall-critical-review-of-content.md
 
-Trigger: When the engineer types `/prose critique`, or asks for a critique of content
+Trigger: When the writer types `/prose critique`, or asks for a critique of content
 
-**Trigger:** When the engineer types `/prose critique`, or asks for a critique of content
+**Trigger:** When the writer types `/prose critique`, or asks for a critique of content
 
-**As the engineer stated it:** `critique` provides an overall critical review
+**As the writer stated it:** `critique` provides an overall critical review
 
 **`/prose critique <content>` reviews the content named as a whole.** A bare `/prose critique` reviews the content the conversation is on, with every change made to it so far. Where the words name no content, or the conversation is on none, say so, and review nothing.
 
@@ -94,9 +94,9 @@ Trigger: When the engineer types `/prose critique`, or asks for a critique of co
 
 **The critique is a numbered list of findings, most important first.** Each finding quotes or names the passage it is about, names its criterion, and says what is wrong and why it matters to the reader. The numbers are handles. Where the content works and is worth keeping, say so. Where nothing needs to change, say so in one line, and give no findings to fill the list.
 
-**The critique changes nothing, and suggests no numbered edit.** `/prose suggest` gives numbered edits that `/prose accept` can make. A critique gives the engineer the judgment of the whole, and the engineer decides what to act on.
+**The critique changes nothing, and suggests no numbered edit.** `/prose suggest` gives numbered edits that `/prose accept` can make. A critique gives the writer the judgment of the whole, and the writer decides what to act on.
 
-**Why:** a review of passages one by one does not say whether the whole works. A critique of the whole lets the engineer judge the next change against the text as it is.
+**Why:** a review of passages one by one does not say whether the whole works. A critique of the whole lets the writer judge the next change against the text as it is.
 
 **How to apply:** on `/prose critique`, find the content, judge it whole by its criteria, and give a numbered list of findings, most important first. Change nothing.
 
@@ -104,17 +104,17 @@ Trigger: When the engineer types `/prose critique`, or asks for a critique of co
 
 Source: system/prose/source/prose-reviews-content-through-its-subcommands.md
 
-Trigger: When the engineer types `/prose`, `/line-edit`, `/review`, `/accept`, or `/reject`
+Trigger: When the writer types `/prose`, `/line-edit`, `/review`, `/accept`, or `/reject`
 
-**Trigger:** When the engineer types `/prose`, `/line-edit`, `/review`, `/accept`, or `/reject`
+**Trigger:** When the writer types `/prose`, `/line-edit`, `/review`, `/accept`, or `/reject`
 
-**As the engineer stated it:** A "/prose" command, with subcommands like "edit", "suggest", and "critique", which reviews content.
+**As the writer stated it:** A "/prose" command, with subcommands like "edit", "suggest", and "critique", which reviews content.
 
-**As the engineer later stated it:** These will all be subcommands of `/prose`. `/accept` and `/reject` are aliases for `/prose accept` and `prose reject`. `print-and-review` should be removed, along with its `pr` alias.
+**As the writer later stated it:** These will all be subcommands of `/prose`. `/accept` and `/reject` are aliases for `/prose accept` and `prose reject`. `print-and-review` should be removed, along with its `pr` alias.
 
-**As the engineer later selected it:** `/edit` stays as a short form of `/prose edit`, and `/review` as a short form of `/prose suggest`.
+**As the writer later selected it:** `/edit` stays as a short form of `/prose edit`, and `/review` as a short form of `/prose suggest`.
 
-**As the engineer later stated it:** Change "/prose edit" to "/prose line-edit". Asked what becomes of the short form `/edit`, the engineer selected *Rename to /line-edit*.
+**As the writer later stated it:** Change "/prose edit" to "/prose line-edit". Asked what becomes of the short form `/edit`, the writer selected *Rename to /line-edit*.
 
 **`/prose` reviews content.** Content is prose written for people to read, such as a page, a README, an article, or a draft in the chat. Every subcommand judges it by the content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence rule.
 
@@ -136,9 +136,9 @@ Trigger: When the engineer types `/prose`, `/line-edit`, `/review`, `/accept`, o
 
 **Suggestions share one numbering in a session.** A suggestion that `/prose line-edit` makes and one that `/prose suggest` makes are numbered in the same sequence, so `/accept 3` names one suggestion, whichever subcommand made it.
 
-**`/prose` is the PROSE command domain.** `/prose help` prints its help. `/line-edit help`, `/review help`, `/accept help`, and `/reject help` say that the command takes no `help`, name `/prose help`, and do nothing more. Claude Code's built-in code-review command also takes `/review`. Where it does, the engineer types `/slasher:review`.
+**`/prose` is the PROSE command domain.** `/prose help` prints its help. `/line-edit help`, `/review help`, `/accept help`, and `/reject help` say that the command takes no `help`, name `/prose help`, and do nothing more. Claude Code's built-in code-review command also takes `/review`. Where it does, the writer types `/slasher:review`.
 
-**Why:** the acts of working on content belong together, under one name the engineer can ask for help on. The short forms keep the commands the engineer already types.
+**Why:** the acts of working on content belong together, under one name the writer can ask for help on. The short forms keep the commands the writer already types.
 
 **How to apply:** on `/prose`, read the first word as the subcommand, and follow the rule that governs it. With no subcommand, ask which is meant. On a short form, do what its subcommand does.
 
@@ -146,25 +146,25 @@ Trigger: When the engineer types `/prose`, `/line-edit`, `/review`, `/accept`, o
 
 Source: system/prose/source/prose-suggest-suggests-numbered-edits-and-accept-or-reject-settles-them.md
 
-Trigger: When the engineer types `/prose suggest`, `/prose accept`, `/prose reject`, `/review`, `/accept`, or `/reject`, or asks for suggested edits to content
+Trigger: When the writer types `/prose suggest`, `/prose accept`, `/prose reject`, `/review`, `/accept`, or `/reject`, or asks for suggested edits to content
 
-**Trigger:** When the engineer types `/prose suggest`, `/prose accept`, `/prose reject`, `/review`, `/accept`, or `/reject`, or asks for suggested edits to content
+**Trigger:** When the writer types `/prose suggest`, `/prose accept`, `/prose reject`, `/review`, `/accept`, or `/reject`, or asks for suggested edits to content
 
-**As the engineer stated it:** "/edit" command. It tells the agent to suggest edits to content. "/edit accept" tells the agent to incorporate the suggest edits. "/edit reject" tells the agent to not incorporate the agent's sugested edits.
+**As the writer stated it:** "/edit" command. It tells the agent to suggest edits to content. "/edit accept" tells the agent to incorporate the suggest edits. "/edit reject" tells the agent to not incorporate the agent's sugested edits.
 
-**As the engineer later stated it:** It should be "/suggest" rather than "/edit"
+**As the writer later stated it:** It should be "/suggest" rather than "/edit"
 
-**As the engineer later stated it:** Change "/suggest" to "/review"
+**As the writer later stated it:** Change "/suggest" to "/review"
 
-**As the engineer later selected it:** `/suggest`, since Claude Code's built-in code-review command takes `/review`
+**As the writer later selected it:** `/suggest`, since Claude Code's built-in code-review command takes `/review`
 
-**As the engineer later stated it:** Change "/suggest" to "/review"
+**As the writer later stated it:** Change "/suggest" to "/review"
 
-**As the engineer later stated it:** `suggest` lists suggested changes in a numbered list. A change can be rejected or rejected using `/accept <number>` and `/reject <number>`, eg: `/accept #3` or `/reject #3`. `/accept` and `/reject` are aliases for `/prose accept` and `prose reject`.
+**As the writer later stated it:** `suggest` lists suggested changes in a numbered list. A change can be rejected or rejected using `/accept <number>` and `/reject <number>`, eg: `/accept #3` or `/reject #3`. `/accept` and `/reject` are aliases for `/prose accept` and `prose reject`.
 
 **`/prose suggest <content>` suggests edits to the content the words name.** A bare `/prose suggest` suggests edits to the content the conversation is on. Content is prose, such as a page, a README, an article, or a draft in the chat. Where the words name no content, or the conversation is on none, say so, and suggest nothing. Where the words name more than one piece of content, ask which, through the selection interface.
 
-**Suggest, and change nothing.** A suggestion leaves the content as it is. The content changes only when the engineer accepts a suggestion and selects writing it.
+**Suggest, and change nothing.** A suggestion leaves the content as it is. The content changes only when the writer accepts a suggestion and selects writing it.
 
 **Suggestions are made by the content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence rule.** A suggestion is made only where a passage falls short of a criterion, and its reason opens with that criterion. Where nothing needs to change, say so in one line, and suggest nothing to fill the list.
 
@@ -186,7 +186,7 @@ Trigger: When the engineer types `/prose suggest`, `/prose accept`, `/prose reje
 
 **A suggestion is pending until it is accepted or rejected.** A later `/prose suggest`, or a `/prose line-edit` walk, adds its suggestions after the pending ones, and the numbering continues. Neither drops a pending suggestion. A number is never used again in the same session, so a number always names one suggestion.
 
-**`/prose accept` shows the result, then writes it on the engineer's selection.** `/prose accept 1 3`, or `/accept 1 3`, accepts suggestions 1 and 3. A number may be written `#3` or `3`. A bare `/prose accept` accepts every pending suggestion. Show each changed passage as it would read. Then ask, through the selection interface, whether to write the changes to the file, with the options *Write the changes* and *Something else — say what to change*. Write them only on that selection. An accepted suggestion stops being pending when its change is written. Where the engineer does not select writing, the suggestions stay pending.
+**`/prose accept` shows the result, then writes it on the writer's selection.** `/prose accept 1 3`, or `/accept 1 3`, accepts suggestions 1 and 3. A number may be written `#3` or `3`. A bare `/prose accept` accepts every pending suggestion. Show each changed passage as it would read. Then ask, through the selection interface, whether to write the changes to the file, with the options *Write the changes* and *Something else — say what to change*. Write them only on that selection. An accepted suggestion stops being pending when its change is written. Where the writer does not select writing, the suggestions stay pending.
 
 **Where the content is a draft in the chat, accepting prints the revised draft.** There is no file to write, so show the draft with the accepted changes made, and ask nothing.
 
@@ -196,6 +196,6 @@ Trigger: When the engineer types `/prose suggest`, `/prose accept`, `/prose reje
 
 **`/prose suggest`, `/prose accept`, and `/prose reject` are subcommands of `/prose`,** in the PROSE command domain. `/review` is a short form of `/prose suggest`, and `/review accept` and `/review reject` of `/prose accept` and `/prose reject`, under the prose-reviews-content-through-its-subcommands rule.
 
-**Why:** the content is the engineer's, and each change to it is the engineer's decision. A suggestion shown beside the original lets the engineer judge it before anything changes. Showing the result before writing it lets the engineer see the accepted changes together. Pending suggestions are kept, so a second review loses nothing from the first.
+**Why:** the content is the writer's, and each change to it is the writer's decision. A suggestion shown beside the original lets the writer judge it before anything changes. Showing the result before writing it lets the writer see the accepted changes together. Pending suggestions are kept, so a second review loses nothing from the first.
 
-**How to apply:** on `/prose suggest`, suggest numbered edits to the content named, or to the content the conversation is on, and change nothing. On `/prose accept`, show the result of the accepted suggestions, and write it only on the engineer's selection. On `/prose reject`, drop the suggestions named.
+**How to apply:** on `/prose suggest`, suggest numbered edits to the content named, or to the content the conversation is on, and change nothing. On `/prose accept`, show the result of the accepted suggestions, and write it only on the writer's selection. On `/prose reject`, drop the suggestions named.

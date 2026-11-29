@@ -52,7 +52,7 @@ cat > "$project/local/2026-01-01T00-00-00Z-some-set-package-set.md" <<'SET'
 - **Inactive:** other
 SET
 
-control_set_text="This project has declared a package set: some-set. The active packages are foundation, and the deactivated ones are other. The loader does not print a deactivated package's rules; its DEACTIVATED section names the command that loads it. If the engineer reactivates a deactivated package during the session, run that command and follow its rules from then on. Follow only the active packages' rules."
+control_set_text="This project has declared a package set: some-set. The active packages are foundation, and the deactivated ones are other. The loader does not print a deactivated package's rules; its DEACTIVATED section names the command that loads it. If the operator reactivates a deactivated package during the session, run that command and follow its rules from then on. Follow only the active packages' rules."
 
 set_output=$(cd "$project" && sh system/foundation/session-start.sh < /dev/null)
 

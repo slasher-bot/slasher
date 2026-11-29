@@ -58,26 +58,26 @@ count=$(ls "$marked_log" | wc -l | tr -d ' ')
 entry=$(ls "$marked_log"/*-some-question.md 2>/dev/null | head -1)
 [ -n "$entry" ] || fail "Names the entry for its question" "found:" "$(ls "$marked_log")"
 
-# Titles the entry with the question and the engineer's answer ---------------
+# Titles the entry with the question and the operator's answer ---------------
 
 title=$(head -1 "$entry")
-[ "$title" = "# Some question? — Some other option, selected by the engineer" ] || fail "Titles the entry with the question and the engineer's answer" "found:" "$title"
+[ "$title" = "# Some question? — Some other option, selected by the operator" ] || fail "Titles the entry with the question and the operator's answer" "found:" "$title"
 
-# Tags the entry as the engineer's decision ----------------------------------
+# Tags the entry as the operator's decision ----------------------------------
 
-grep -qx '\*\*Tags:\*\* \[decision\]' "$entry" || fail "Tags the entry as the engineer's decision" "found:" "$(cat "$entry")"
+grep -qx '\*\*Tags:\*\* \[decision\]' "$entry" || fail "Tags the entry as the operator's decision" "found:" "$(cat "$entry")"
 
-# Records the options and the engineer's notes -------------------------------
+# Records the options and the operator's notes -------------------------------
 
 grep -qx -- '- \*\*Some option\*\* — Some description\.' "$entry" || fail "Records the options" "found:" "$(cat "$entry")"
-grep -qx "The engineer's notes: Some note\." "$entry" || fail "Records the engineer's notes" "found:" "$(cat "$entry")"
+grep -qx "The operator's notes: Some note\." "$entry" || fail "Records the operator's notes" "found:" "$(cat "$entry")"
 
 # Titles a question of several lines by its first line ----------------------
 
 other_entry=$(ls "$marked_log"/*-some-other-question.md 2>/dev/null | head -1)
 [ -n "$other_entry" ] || fail "Names the entry for the first line of its question" "found:" "$(ls "$marked_log")"
 other_title=$(head -1 "$other_entry")
-[ "$other_title" = "# Some other question? — Some option, selected by the engineer" ] || fail "Titles a question of several lines by its first line" "found:" "$other_title"
+[ "$other_title" = "# Some other question? — Some option, selected by the operator" ] || fail "Titles a question of several lines by its first line" "found:" "$other_title"
 
 # Shortens a long question's filename at a word -----------------------------
 

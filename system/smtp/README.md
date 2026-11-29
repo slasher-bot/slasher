@@ -13,7 +13,7 @@ Subject: The receipt for your order
 Your order is paid, and your receipt is attached.
 ```
 
-**The `/email send` command sends a message, and the engineer confirms every send** (`smtp-sends-a-message-only-after-the-engineer-confirms-it`). The `imap` package's `/email` command carries it, and this package carries no command of its own. `/email send <name> <message-file>` shows the message's account and headers, and sends it only when the engineer selects *Send*. Unattended work does not skip the confirmation. A credential is stored by the engineer in their own terminal, never through the chat.
+**The `/email send` command sends a message, and the operator confirms every send** (`smtp-sends-a-message-only-after-the-operator-confirms-it`). The `imap` package's `/email` command carries it, and this package carries no command of its own. `/email send <name> <message-file>` shows the message's account and headers, and sends it only when the operator selects *Send*. Unattended work does not skip the confirmation. A credential is stored by the operator in their own terminal, never through the chat.
 
 **Sending is a package of its own, apart from `imap`.** A message sent cannot be taken back, and it reaches people outside the project, where a fetch changes only the project's own files. A project that only reads its mail installs `imap` alone.
 
@@ -48,3 +48,4 @@ Slasher is licensed under the **Eventide Common Interest License**. It is source
 
 Authored by Scott Bellware on Fri Nov 13 2026 at 00:24:21 PT
 Changed by Scott Bellware on Wed Nov 18 2026 at 20:21:44 PT
+Changed by Scott Bellware on Sun Nov 29 2026 at 10:08:08 PT

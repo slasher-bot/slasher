@@ -202,7 +202,7 @@ some-foundation-rules
 
 ===== DEACTIVATED: system/other =====
 
-- Its rules are not printed. If the engineer reactivates it, run: system/foundation/load-rules.sh --package other
+- Its rules are not printed. If the operator reactivates it, run: system/foundation/load-rules.sh --package other
 
 ===== FILE: system/sample/rules-pre-loaded.md =====
 

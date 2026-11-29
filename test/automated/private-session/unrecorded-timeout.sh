@@ -31,7 +31,7 @@ printf '%s\n' "$control_last_prompt" > "$unrecorded_directory/$control_session_i
 
 event='{"session_id": "some-session", "hook_event_name": "UserPromptSubmit", "prompt": "Some prompt"}'
 
-control_timeout_instruction="The unrecorded session has had no prompt for more than 4 minutes. Before anything else, ask the engineer, through the selection interface, whether to continue the unrecorded session or end it. Where the engineer ends it, delete $unrecorded_directory/$control_session_id."
+control_timeout_instruction="The unrecorded session has had no prompt for more than 4 minutes. Before anything else, ask the operator, through the selection interface, whether to continue the unrecorded session or end it. Where the operator ends it, delete $unrecorded_directory/$control_session_id."
 
 # Actuation ------------------------------------------------------------------
 
