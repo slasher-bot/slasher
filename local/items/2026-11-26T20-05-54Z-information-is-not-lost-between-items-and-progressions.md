@@ -1,12 +1,16 @@
 # Information is not lost between an item and its progression
 
-**State:** Open
+**State:** Progression
 
 **Tags:** [work]
 
 **As the engineer stated it:** Make sure that information is not lost between items and progressions. Determine where new information goes.
 
 When a progression is created for an item, the two records name each other, and either can take what is learned as the work goes on: findings, decisions, sources, and the engineer's words. Nothing settles which. Information written to one can be missed by a reader of the other, and the progression's record can end without what the item gathered. This settles where new information goes while a progression carries an item's work, and what each record holds.
+
+## Progression
+
+The implementation `2026-11-29T17-25-27Z-item-progression-split` carries this item's work.
 
 ## Settled
 
@@ -26,3 +30,4 @@ When a progression is created for an item, the two records name each other, and 
 
 Authored by Scott Bellware on Thu Nov 26 2026 at 12:05:54 PT
 Changed by Scott Bellware on Sun Nov 29 2026 at 09:24:01 PT
+Changed by Scott Bellware on Sun Nov 29 2026 at 09:25:27 PT
