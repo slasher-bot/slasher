@@ -31,6 +31,10 @@ Open with the **Question** or the **Intent**, then the setup:
 
 **Every record carries the confirmations the lifecycle required**, so the work's authority is auditable: the working-location selection and the attended-or-unattended selection, each at the progression's start, the verdict selection at the end where the work has a forecast, adding a worktree to work already under way, and branch deletion with worktree removal. **Work that reaches a verdict also records** the affirmation declaration, concluding a superseded one, and merging untested code.
 
+
+**Where the progression carries an item's work, it holds how the work went**: the plan, the working location, participation, confirmations, checks, tests, and the means of building and checking. A design decision, one that would still matter after the branch is deleted, goes on the item, under the the-items-directory-holds-one-file-per-item rule, even when it is made during the progression. *What happened* names it in a line and points to the item, and says what was redone where it changes work already on the branch. Each fact is written in one place.
+
+**As the engineer stated it:** Make sure that information is not lost between items and progressions. Determine where new information goes.
 ## The state
 
 **The state sits on a canonical `**State:**` line**, carrying one word and nothing else — `- **State:** Suspended`. It is written with the record, and changes as the record reaches another word. That line is the only authoritative statement of the state: the same words run through a record's prose freely, and nothing else in the file can be read as the state.
@@ -121,6 +125,7 @@ Write the state line as `Open` when `new` writes the record, or as `Active` when
 10. Every record carries these: the working-location selection and the attended-or-unattended selection, each at the progression's start, and the verdict selection at the end where the work has a forecast.
 11. Every record also carries these: adding a worktree to work already under way, and branch deletion with worktree removal.
 12. Work that reaches a verdict also records the affirmation declaration, concluding a superseded progression, and merging untested code.
+13. Where the progression carries an item's work, it holds how the work went: the plan, the location, participation, confirmations, checks, tests, and the means of building and checking. A design decision goes on the item, even when made during the progression. *What happened* names it in a line, points to the item, and says what was redone where it changes work already on the branch. Each fact is written in one place.
 
 ## The state
 
@@ -213,8 +218,11 @@ Write the state line as `Open` when `new` writes the record, or as `Active` when
 - 2026-11-21, revised: an item started directly takes an implementation; checked: 86 directives, 86 kept, 0 less precise, 0 lost
 - 2026-11-22, revised: `new` writes the record `Open` and creates no branch, and the selections are made at the start; checked: 33 directives, 33 kept, 0 less precise, 0 lost
 - 2026-11-28, revised: the reply that creates a progression gives its ordinal; checked: 78 directives, 77 kept, 1 less precise, 0 lost. Left less precise, untouched by this revision: the selection interface's tool name, and the item case of concluding with no state named
+- 2026-11-29, revised: the progression holds how the work went, and points to the item for a design decision; checked: 95 directives, 93 kept, 2 less precise, 0 lost, 1 repair: the means of building and checking; re-checked: 95 directives, 91 kept, 4 less precise, 0 lost, 1 repair: what was redone, where it changes work on the branch; re-checked: 95 directives, 94 kept, 1 less precise, 0 lost. Left less precise: the engineer's words asking for an item's ordinal at creation, which the items rule carries
 
 ## History
+
+Until Sun Nov 29 2026 no rule said whether a decision made during a progression went on the progression or its item.
 
 Until Sat Nov 28 2026 the reply that created a progression gave its path and no ordinal.
 
@@ -317,3 +325,4 @@ Changed by Scott Bellware on Fri Nov 20 2026 at 12:37:58 PT
 Changed by Scott Bellware on Fri Nov 20 2026 at 18:14:21 PT
 Changed by Scott Bellware on Sun Nov 22 2026 at 14:36:10 PT
 Changed by Scott Bellware on Sat Nov 28 2026 at 11:30:40 PT
+Changed by Scott Bellware on Sun Nov 29 2026 at 09:36:20 PT

@@ -90,6 +90,12 @@ A kind the table does not name starts Open and concludes Realized, as an idea do
 
 **An item that turns into a progression takes `Progression`.** It takes it when the progression is created for it. It follows the progression: when the progression is Completed or Affirmed, the item takes its kind's concluding state. When the progression reaches any other concluding state, or is set aside, the agent asks the engineer what state the item takes. An item in Progression is a current item, and its progression is listed as current work too.
 
+**While a progression carries an item's work, the item holds what the work should produce, and the progression holds how it went.** Design and analysis go on the item. A design decision is one that would still matter after the branch is deleted, because a user would notice it. It goes on the item as a dated Settled resolution, even when it is made during the progression, in the engineer's words where the engineer stated it, noting that it came during the progression. A point that settles nothing goes in the item's body, not as a resolution. A point that is new work becomes a new item. Each fact is written in one place, and the other record points to it.
+
+**At the conclusion, the item takes a closing line** naming the progression's concluding state and its path, after the reconciliation the a-progression-runs-on-a-branch-to-a-declared-end rule asks for.
+
+**As the engineer stated it:** Make sure that information is not lost between items and progressions. Determine where new information goes.
+
 **An item started directly takes an implementation.** An item is started directly where the engineer asks to start it or do it without naming a kind, as *Do #4 unattended*. The progression created for it is an implementation, titled `Implementation — <name>`, tagged `[implementation]`, on an `implementation/<subject>` branch. A request that names a kind, as *Start #1 as an unattended feature*, creates that kind. `/item start` and `/start` keep their meaning: they make an item Active and create no progression.
 
 **As the engineer stated it:** When an item is started directly, call it an implementation rather than a featyre
@@ -224,7 +230,7 @@ Change the state line as the item reaches another word, leave the file's name as
 62. Reconcile a settled item; never regenerate it. Where one item names another as what it realizes, the named item is the source of truth. Reconcile it; never regenerate it from the work downstream.
 63. Where the engineer asks for an item to be concluded and names no state, put the concluding states the item can take to the engineer through the selection interface. Do not choose the state, and do not conclude the item before the engineer selects one. *Conclude that item* names no state. *That item is done* names one. The progressions rule asks the same for a progression concluded with no state named. *Complete that item* names its kind's concluding state.
 64. **Progression** — when a progression, such as a feature, an experiment, or an implementation, is created for an item, the item takes Progression. The progression carries the item's work, and the two records name each other. It is a current item, and its progression is listed as current work too.
-65. When the progression is Completed or Affirmed, the item takes its kind's concluding state. When it reaches another concluding state, or is set aside, ask the engineer what state the item takes.
+65. While a progression carries an item's work, the item holds what the work should produce: design and analysis. A design decision, one that would still matter after the branch is deleted, goes on the item as a dated Settled resolution, even when made during the progression, noting that. A point that settles nothing goes in the item's body, and new work becomes a new item. Each fact is written in one place, and the other record points to it. At the conclusion, the item takes a closing line naming the progression's concluding state and its path. When the progression is Completed or Affirmed, the item takes its kind's concluding state. When it reaches another concluding state, or is set aside, ask the engineer what state the item takes.
 66. An item started directly, where the engineer asks to start it or do it without naming a kind, takes an implementation: titled `Implementation — <name>`, tagged `[implementation]`, on an `implementation/<subject>` branch. A request that names a kind creates a progression of that kind. `/item start` and `/start` make an item Active and create no progression.
 
 ## Compression
@@ -260,8 +266,11 @@ Change the state line as the item reaches another word, leave the file's name as
 - 2026-11-20, revised: progression replaces implementation in the record sense, a term swap the engineer settled; not re-checked
 - 2026-11-21, revised: an item started directly takes an implementation, which the engineer settled; checked: 102 directives, 99 kept, 3 less precise, 0 lost, 1 repair: a request naming a kind creates a progression of that kind. Left less precise, neither touched by this revision: where a brainstorm's reframed points sit, and that the compressed text limits the no-code-samples directive to an item that sequences work; re-checked: 102 directives, 99 kept, 3 less precise, 0 lost, 1 repair: point 64 says what the Progression state means; re-checked: 102 directives, 100 kept, 2 less precise, 0 lost, the two left as named above
 - 2026-11-28, revised: the reply that creates an item gives its ordinal; checked: 94 directives, 90 kept, 4 less precise, 0 lost. Left less precise, untouched by this revision: where a reframed brainstorm sits, that the no-code-samples directive narrows to an item that sequences work, that a started item's progression is not called a feature, and the selection interface's tool name
+- 2026-11-29, revised: the item holds design and analysis while a progression carries its work, and takes a closing line at the conclusion; checked: 105 directives, 103 kept, 2 less precise, 0 lost. Left less precise, untouched by this revision: where a reframed brainstorm sits, and that the no-code-samples directive narrows to an item that sequences work
 
 ## History
+
+Until Sun Nov 29 2026 no rule said whether a decision made during a progression went on the item or the progression, and the item took no closing line at the conclusion.
 
 Until Sat Nov 28 2026 the reply that created an item gave its path and no ordinal.
 
@@ -392,3 +401,4 @@ Changed by Scott Bellware on Mon Nov 16 2026 at 18:36:15 PT
 Changed by Scott Bellware on Fri Nov 20 2026 at 00:22:11 PT
 Changed by Scott Bellware on Fri Nov 20 2026 at 18:14:09 PT
 Changed by Scott Bellware on Sat Nov 28 2026 at 11:30:40 PT
+Changed by Scott Bellware on Sun Nov 29 2026 at 09:36:20 PT

@@ -472,6 +472,7 @@ Trigger: When creating, starting, adding a worktree to, suspending, or concludin
 27. Branch deletion takes one confirmation from the engineer, through the selection interface. It covers the worktree removal, the kept phase branches, and the progression's branch on the remote where it was pushed. Delete the remote branch only after the upstream branch holding the work has been pushed. Do not prompt twice. Delete a squashed phase's branch with `git branch -D`, since git refuses `-d` for it.
 28. Remove the worktree first, since git refuses to delete a branch checked out in a worktree.
 29. Suspension deletes no branch and removes no worktree.
+30. Where the progression carries an item's work, reconcile the two at the conclusion, before the item takes its concluding state. Read *What happened*, carry to the item any design decision that did not reach it, as a Settled resolution noting that the progression made it, and add to the item a closing line naming the progression's concluding state and its path.
 
 ## The agent never raises the end of work with a forecast
 
@@ -1586,7 +1587,7 @@ Trigger: When creating an item, changing an item's state or content, or answerin
 62. Reconcile a settled item; never regenerate it. Where one item names another as what it realizes, the named item is the source of truth. Reconcile it; never regenerate it from the work downstream.
 63. Where the engineer asks for an item to be concluded and names no state, put the concluding states the item can take to the engineer through the selection interface. Do not choose the state, and do not conclude the item before the engineer selects one. *Conclude that item* names no state. *That item is done* names one. The progressions rule asks the same for a progression concluded with no state named. *Complete that item* names its kind's concluding state.
 64. **Progression** — when a progression, such as a feature, an experiment, or an implementation, is created for an item, the item takes Progression. The progression carries the item's work, and the two records name each other. It is a current item, and its progression is listed as current work too.
-65. When the progression is Completed or Affirmed, the item takes its kind's concluding state. When it reaches another concluding state, or is set aside, ask the engineer what state the item takes.
+65. While a progression carries an item's work, the item holds what the work should produce: design and analysis. A design decision, one that would still matter after the branch is deleted, goes on the item as a dated Settled resolution, even when made during the progression, noting that. A point that settles nothing goes in the item's body, and new work becomes a new item. Each fact is written in one place, and the other record points to it. At the conclusion, the item takes a closing line naming the progression's concluding state and its path. When the progression is Completed or Affirmed, the item takes its kind's concluding state. When it reaches another concluding state, or is set aside, ask the engineer what state the item takes.
 66. An item started directly, where the engineer asks to start it or do it without naming a kind, takes an implementation: titled `Implementation — <name>`, tagged `[implementation]`, on an `implementation/<subject>` branch. A request that names a kind creates a progression of that kind. `/item start` and `/start` make an item Active and create no progression.
 
 # The log records why work was abandoned, and never says undone work was done
@@ -1753,6 +1754,7 @@ Trigger: When creating or starting an experiment, a feature, or content, or writ
 10. Every record carries these: the working-location selection and the attended-or-unattended selection, each at the progression's start, and the verdict selection at the end where the work has a forecast.
 11. Every record also carries these: adding a worktree to work already under way, and branch deletion with worktree removal.
 12. Work that reaches a verdict also records the affirmation declaration, concluding a superseded progression, and merging untested code.
+13. Where the progression carries an item's work, it holds how the work went: the plan, the location, participation, confirmations, checks, tests, and the means of building and checking. A design decision goes on the item, even when made during the progression. *What happened* names it in a line, points to the item, and says what was redone where it changes work already on the branch. Each fact is written in one place.
 
 ## The state
 

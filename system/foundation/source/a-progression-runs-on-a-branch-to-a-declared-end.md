@@ -90,6 +90,8 @@ A progression is bounded work with a lifecycle. It runs on a branch created for 
 
 **Every progression ends in a declared state**, or is suspended, which is paused rather than ended. The words are the the-progressions-directory-holds-one-record-per-progression rule's.
 
+**Where the progression carries an item's work, the two are reconciled at the conclusion, before the item takes its concluding state.** Read the progression's *What happened*. Carry to the item, as a Settled resolution noting that the progression made it, any design decision that did not reach it. Add to the item a closing line naming the progression's concluding state and its path. Then conclude the item.
+
 **Work that reaches a verdict is affirmed only on the engineer's explicit declaration.** On affirmation its log is **copied into the project log**, so the durable record carries what it established. Where it produced implementation, the branch also merges to the upstream branch — waiting on the tests, and on specific confirmation where no test covers what was built. Observation-only work has nothing to merge, and affirmation is the log copy alone.
 
 **Work that reaches a verdict and will merge brings what master needs to conform to it.** Before it merges, its branch holds every rule its practice needs, and every other change master needs to conform to what it developed. A practice it introduced reaches master already governed, not as work left over for after the merge.
@@ -266,6 +268,7 @@ Raise no ending for work with a forecast. Leave the engineer on the upstream bra
 27. Branch deletion takes one confirmation from the engineer, through the selection interface. It covers the worktree removal, the kept phase branches, and the progression's branch on the remote where it was pushed. Delete the remote branch only after the upstream branch holding the work has been pushed. Do not prompt twice. Delete a squashed phase's branch with `git branch -D`, since git refuses `-d` for it.
 28. Remove the worktree first, since git refuses to delete a branch checked out in a worktree.
 29. Suspension deletes no branch and removes no worktree.
+30. Where the progression carries an item's work, reconcile the two at the conclusion, before the item takes its concluding state. Read *What happened*, carry to the item any design decision that did not reach it, as a Settled resolution noting that the progression made it, and add to the item a closing line naming the progression's concluding state and its path.
 
 ## The agent never raises the end of work with a forecast
 
@@ -319,8 +322,11 @@ Raise no ending for work with a forecast. Leave the engineer on the upstream bra
 - 2026-11-20, revised: content leaves out the five hinges, the participation question, the forecast, and the verdict, and its branch is `content/<subject>`; checked: 155 directives, 153 kept, 2 less precise, 0 lost. Left less precise, neither touched by this revision: that a forecast is what is expected to happen, and that work without a verdict is verified before it integrates, which the compressed text gives as a reason rather than a directive
 - 2026-11-20, revised: no forecast question is asked of a progression or a phase, which the engineer settled; checked: 126 directives, 126 kept, 0 less precise, 0 lost
 - 2026-11-22, revised: `new` writes the record `Open` and creates no branch, and the working-location and participation questions are asked at the start; checked: 63 directives, 62 kept, 1 less precise, 0 lost, 1 repair: `new` commits its log entry on `master`; re-checked: 63 directives, 62 kept, 1 less precise, 0 lost. Left less precise, untouched by this revision, as on 2026-11-07: that work without a verdict is verified before it integrates
+- 2026-11-29, revised: the item and the progression are reconciled at the conclusion; checked: 118 directives, 117 kept, 1 less precise, 0 lost. Left less precise, untouched by this revision: why the upstream copy of the record stays as first written
 
 ## History
+
+Until Sun Nov 29 2026 the conclusion changed the item's state and nothing more. It now reconciles the item and the progression first.
 
 Until Sun Nov 22 2026 `new` created the branch as well as writing the record `Open`, and the working-location and participation questions were asked when a progression was created. The engineer settled that both are asked when it is started, and `start` now creates the branch.
 
@@ -442,3 +448,4 @@ Changed by Scott Bellware on Fri Nov 20 2026 at 10:25:21 PT
 Changed by Scott Bellware on Fri Nov 20 2026 at 12:20:45 PT
 Changed by Scott Bellware on Fri Nov 20 2026 at 12:37:43 PT
 Changed by Scott Bellware on Sun Nov 22 2026 at 14:33:20 PT
+Changed by Scott Bellware on Sun Nov 29 2026 at 09:36:20 PT
