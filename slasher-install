@@ -42,7 +42,7 @@ origin=${SLASHER_ORIGIN:-https://github.com/slasher-bot}
 set_names="default content"
 
 # The packages outside every set. A project installs one by naming it.
-other_packages="imap smtp ext/ruby-lang"
+other_packages="imap smtp ext/ruby-lang ext/hugo"
 
 set_packages() {
   case $1 in
@@ -157,6 +157,9 @@ package_repository() {
   case $1 in
     ext/ruby-lang)
       printf '%s' "slasher-ruby"
+      ;;
+    ext/hugo)
+      printf '%s' "slasher-hugo"
       ;;
     *)
       printf '%s' "$1" | tr '/' '-'

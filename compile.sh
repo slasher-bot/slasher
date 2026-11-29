@@ -5,6 +5,12 @@
 # Run from the repository root:
 #
 #   ./compile.sh
+#   <path to this repository>/compile.sh <directory> <path>
+#
+# Given a directory and a path, it compiles the one package in that directory instead, such as a
+# package authored in a repository of its own, and assembles no plugin. The path is where the
+# package installs, as system/ext/hugo, and each rule's Source: line names its source under it.
+# Run it from the package's own repository, with . as the directory.
 #
 # A source rule is the authority and the only copy edited. Each package's rules file,
 # system/<package>/rules-pre-loaded.md, is regenerated, never edited. It holds every source rule under the
@@ -22,9 +28,9 @@
 # the footer appears in the rules file.
 set -e
 
-for package in system/*/; do
-  package=${package%/}
-  [ -d "$package/source" ] || continue
+compile_package() {
+  package=$1
+  installed=$2
 
   : > "$package/rules-pre-loaded.md"
   : > "$package/rules-on-demand.md"
@@ -36,7 +42,7 @@ for package in system/*/; do
     if [ -n "$trigger" ]; then rules_file="$package/rules-on-demand.md"; else rules_file="$package/rules-pre-loaded.md"; fi
     [ -s "$rules_file" ] && echo >> "$rules_file"
 
-    awk -v source="$source_rule" -v trigger="$trigger" '
+    awk -v source="$installed${source_rule#"$package"}" -v trigger="$trigger" '
       { line[NR] = $0 }
 
       END {
@@ -80,6 +86,18 @@ for package in system/*/; do
   done
 
   [ -s "$package/rules-on-demand.md" ] || rm -f "$package/rules-on-demand.md"
+}
+
+if [ -n "$1" ]; then
+  [ -d "$1/source" ] && [ -n "$2" ] || { echo "Usage: compile.sh <directory> <path>" >&2; exit 1; }
+  compile_package "${1%/}" "${2%/}"
+  exit 0
+fi
+
+for package in system/*/; do
+  package=${package%/}
+  [ -d "$package/source" ] || continue
+  compile_package "$package" "$package"
 done
 
 # The Slasher plugin in .claude/skills/slasher/ carries the skills and the session-start hooks. In

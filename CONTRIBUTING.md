@@ -8,7 +8,9 @@ How the packages are authored and published. If you only want to *use* a package
 
 **Each package also has its own repository** in the `slasher` org — `foundation`, `testing`, `git`, and so on. A grouped package's repository is its installed path with the slash flattened to a dash, so a grouped `ext/some-tool` gives `slasher/ext-some-tool`. A package may declare a different one, and the Ruby package does. Each holds a single package's files at its root. These are how a Slasher project installs a package.
 
-**One package is not authored here.** `ext/ruby-lang` moved out of this composite on 2026-08-21 and is authored in `slasher-bot/slasher-ruby` directly. Nothing splits into it, so it is not downstream-only and the rule below does not reach it. Its dependency is every package this composite holds, which is what makes installing it enough for a Ruby project. See the migration record *The Ruby package moves to `tools-ruby-lang`*.
+**Two packages are not authored here.** `ext/ruby-lang` moved out of this composite on 2026-08-21 and is authored in `slasher-bot/slasher-ruby` directly. Nothing splits into it, so it is not downstream-only and the rule below does not reach it. Its dependency is every package this composite holds, which is what makes installing it enough for a Ruby project. See the migration record *The Ruby package moves to `tools-ruby-lang`*.
+
+`ext/hugo` is authored in `slasher-bot/slasher-hugo` directly, and was never in this composite. Like the Ruby package, nothing splits into it. It has no dependency, and it compiles its rules with this repository's compiler, run from its own root: `<path to this repository>/compile.sh . system/ext/hugo`.
 
 The component repositories are **generated from this composite repo, not edited directly.** Publishing a package is a `git subtree split` that extracts one package's slice of the composite repo history and pushes it to that package's repository. Sync runs one way only: composite repo → component repositories.
 

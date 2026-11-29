@@ -18,6 +18,7 @@ Where there is ambiguity, the agent gives the engineer options, including the op
 - **Journaling.** The engineer keeps a journal in their own words. The agent reads it at the start of a session, and writes an entry only when the engineer dictates one. Journal entries can be private, and those are stored outside of the project.
 - **Content.** Authoring and editing prose content.
 - **Email.** An optional package, `imap`, fetches IMAP mail and Gmail labels into the project, with each credential kept in the macOS Keychain. Another, `smtp`, sends a message through the same account, after the engineer confirms it.
+- **Hugo.** An optional package, `ext/hugo`, builds, serves, and publishes a Hugo site from the project with the `/hugo` command. It is authored in its own repository, `slasher-hugo`.
 - **Machinery.** The installer, package sets, a session-start hook, a status line, and commands.
 
 ## Install Slasher
