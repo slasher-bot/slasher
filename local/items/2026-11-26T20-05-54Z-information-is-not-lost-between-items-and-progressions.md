@@ -1,6 +1,6 @@
 # Information is not lost between an item and its progression
 
-**State:** Progression
+**State:** Completed
 
 **Tags:** [work]
 
@@ -26,9 +26,12 @@ The implementation `2026-11-29T17-25-27Z-item-progression-split` carries this it
 - the the-progressions-directory-holds-one-record-per-progression rule: *What happened* points to the item for a design decision
 - the a-progression-runs-on-a-branch-to-a-declared-end rule: the reconciliation at the conclusion
 
+**2026-11-29 — Concluded.** The implementation `2026-11-29T17-25-27Z-item-progression-split` concluded Completed: `local/progressions/2026-11-29T17-25-27Z-item-progression-split.md`.
+
 ---
 
 Authored by Scott Bellware on Thu Nov 26 2026 at 12:05:54 PT
 Changed by Scott Bellware on Sun Nov 29 2026 at 09:24:01 PT
 Changed by Scott Bellware on Sun Nov 29 2026 at 09:25:27 PT
 Changed by Scott Bellware on Sun Nov 29 2026 at 09:30:07 PT
+Changed by Scott Bellware on Sun Nov 29 2026 at 09:42:23 PT
