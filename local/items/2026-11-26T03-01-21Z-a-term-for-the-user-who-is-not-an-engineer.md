@@ -1,12 +1,16 @@
 # A term for the user who is not an engineer
 
-**State:** Open
+**State:** Progression
 
 **Tags:** [work]
 
 **As the engineer stated it:** Find a new term for the user if not an engineer
 
 Slasher calls the person it works with the *engineer*. Find the term for that person where they are not an engineer.
+
+## Progression
+
+The implementation `2026-11-29T18-05-10Z-operator-term` carries this item's work.
 
 ## Settled
 
@@ -25,3 +29,4 @@ Authored by Scott Bellware on Wed Nov 25 2026 at 19:01:21 PT
 Changed by Scott Bellware on Sun Nov 29 2026 at 09:51:39 PT
 Changed by Scott Bellware on Sun Nov 29 2026 at 09:55:05 PT
 Changed by Scott Bellware on Sun Nov 29 2026 at 09:57:38 PT
+Changed by Scott Bellware on Sun Nov 29 2026 at 10:05:10 PT
