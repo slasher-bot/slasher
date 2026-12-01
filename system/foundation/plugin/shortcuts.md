@@ -10,8 +10,5 @@
 | `/.` | `/next` | Takes the next step |
 | `/%` | `/estimate-confidence` | Gives the agent's confidence of proceeding unattended |
 | `/!` | `/unattended` | Carries out a request on the agent's own, after a plan is accepted |
-| `/p` | `/push` | Pushes the current branch to its remote |
-| `/c` | `/commit` | Commits the work on the current branch, and pushes nothing |
-| `/cp` | `/commit-and-push` | Commits the work, then pushes the current branch |
 | `/;` | `/command-table` | Prints the command table |
 | `/sc`, `/:` | `/shortcuts` | Prints the shortcuts table |

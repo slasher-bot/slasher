@@ -30,15 +30,17 @@ Trigger: When writing or changing a Slasher command, its help, or a shortcut ali
 
 **The help's order is the table's order.** `plugin/help-order` lists the domains in the order the help and the table both follow. A domain it does not list follows, in name order. Add a new domain to it where its row belongs.
 
-**A shortcut alias changes three files together.** Change its row in `command-table-header.md` or beside its skill, its row in `plugin/shortcuts.md`, and `plugin/command-table-startup.md` where it names the alias, in the same commit. `plugin/shortcuts.md` is foundation's, and lists another package's shortcut too, as `/p`.
+**A package's shortcut rows live beside its skill, in `shortcut-rows.md`.** The shortcuts table opens with `plugin/shortcuts.md`, which holds its heading and foundation's own shortcuts. A shortcut of another package has its row beside the skill of the command it stands for, as `/p` beside `push` in the `git` package, and `/hp` beside `hugo` in the `ext/hugo` package. The plugin build joins the rows of the active packages after foundation's, in the order `plugin/help-order` lists, then in name order. A package that is absent or deactivated adds no row.
 
-**The startup table's four rows stand in `plugin/command-table-startup.md`.** The `/slasher help` row also names `/help`. The `/commands, /;` row reads *Print the list of Slasher commands*. The `/recent, /?` row takes `/recent`'s description from the help. The `/current, /'` row reads *Lists the current items, features, and experiments.* The plugin build writes the sentence below them, naming every other command, so the sentence is never written by hand. In the sentence, a shortcut alias whose name starts with a letter stands in parentheses after its command, as `/commit (/c)`. The shortcuts table, `plugin/shortcuts.md`, says which names are shortcut aliases. A shortcut alias whose name starts with no letter is left out of the sentence.
+**A shortcut alias changes three files together.** Change its row in `command-table-header.md` or beside its skill, its shortcut row in `plugin/shortcuts.md` or beside its skill, and `plugin/command-table-startup.md` where it names the alias, in the same commit.
+
+**The startup table's four rows stand in `plugin/command-table-startup.md`.** The `/slasher help` row also names `/help`. The `/commands, /;` row reads *Print the list of Slasher commands*. The `/recent, /?` row takes `/recent`'s description from the help. The `/current, /'` row reads *Lists the current items, features, and experiments.* The plugin build writes the sentence below them, naming every other command, so the sentence is never written by hand. In the sentence, a shortcut alias whose name starts with a letter stands in parentheses after its command, as `/commit (/c)`. The joined shortcuts table says which names are shortcut aliases. A shortcut alias whose name starts with no letter is left out of the sentence.
 
 **Each table is followed by the help line:** *Type /help for all of Slasher's help, or /<command> help for one command's.* The plugin build adds it.
 
 **Why:** a package that is not installed should add no row, and a row kept beside its command changes with it. The order and the wording stay consistent because one rule states them, read when a command is written, not at every session start.
 
-**How to apply:** when you write or change a command, its help, or a shortcut alias, change its row in its domain's `command-table-rows.md`, or foundation's plugin files for the top rows and the shortcuts, and run `./compile.sh` so the plugin's tables are rebuilt.
+**How to apply:** when you write or change a command, its help, or a shortcut alias, change its row in its domain's `command-table-rows.md`, its shortcut row in the `shortcut-rows.md` beside it, or foundation's plugin files for the top rows and foundation's own shortcuts, and run `./compile.sh` so the plugin's tables are rebuilt.
 
 # A command takes its subcommand first, asks when it has none, and its domain takes help
 
