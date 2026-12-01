@@ -1,8 +1,8 @@
 # A line edit walks the content paragraph by paragraph, then sentence by sentence
 
-**Trigger:** When the writer types `/prose line-edit` or `/line-edit`, or asks to work through content paragraph by paragraph
+**Trigger:** When the writer types `/prose line-edit`, `/line-edit`, or `/le`, or asks to work through content paragraph by paragraph
 
-**`/prose line-edit <content>` walks the content one paragraph at a time.** `/line-edit` is its short form, and does exactly what it does. Content is prose written for people to read, such as a file, a page, or a draft in the chat. A bare `/prose line-edit` walks the content the conversation is on. Where the words name no content, or the conversation is on none, say so, and start nothing. It judges each paragraph and each sentence by the content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence rule.
+**`/prose line-edit <content>` walks the content one paragraph at a time.** `/line-edit` is its short form, and `/le` its shortcut alias, and each does exactly what it does. Content is prose written for people to read, such as a file, a page, or a draft in the chat. A bare `/prose line-edit` walks the content the conversation is on. Where the words name no content, or the conversation is on none, say so, and start nothing. It judges each paragraph and each sentence by the content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence rule.
 
 **As the writer stated it:** Do the Both, option, but use the commend "edit" rather than "walkthrough"
 
@@ -13,6 +13,8 @@
 **As the writer later stated it:** Change "/prose edit" to "/prose line-edit". Asked what becomes of the short form `/edit`, the writer selected *Rename to /line-edit*.
 
 **As the engineer later stated it:** When doing a line-edit, show the total number of paragraphs as well as the current paragraph number. Asked for the form, the engineer gave `p4 of 12`.
+
+**As the engineer later stated it:** Add "/le" as an alias for "/prose line-edit"
 
 **The walk starts by numbering the paragraphs and their sentences.** Read the content whole, for its arc, its tone, and its intent. Number its paragraphs p1, p2, p3, and so on. A heading, a blockquote, and a code block each count as a paragraph where it stands on its own lines. Number the sentences of each paragraph s1, s2, s3, and so on, from 1 in each paragraph. A sentence is named by its paragraph and its number, as p4 s2. Say how many paragraphs there are, then show p1.
 
@@ -45,6 +47,8 @@
 
 ## History
 
+Until Mon Nov 30 2026, later that day, `/line-edit` was the one short form of `/prose line-edit`. The engineer added the shortcut alias `/le`.
+
 Until Mon Nov 30 2026 a paragraph was labelled with its number alone, as p4, and the total was said once, at the start of the walk.
 
 Until Thu Nov 19 2026 the command was `/edit`, in the REVIEW command domain. The engineer made it `/prose edit`, and kept `/edit` as its short form.
@@ -67,3 +71,4 @@ Changed by Scott Bellware on Thu Nov 19 2026 at 18:31:25 PT
 Changed by Scott Bellware on Fri Nov 20 2026 at 11:50:20 PT
 Changed by Scott Bellware on Sun Nov 29 2026 at 10:08:08 PT
 Changed by Scott Bellware on Mon Nov 30 2026 at 22:44:30 PT
+Changed by Scott Bellware on Mon Nov 30 2026 at 22:48:49 PT
