@@ -10,7 +10,6 @@ PROCESS
   /' [<n>]                         An alias of /current
   /recent                          Brief summary of recent work, and what's
                                    next
-  /?                               An alias of /recent
   /.                               An alias of /recent
   /work-status [<record>]          The status of the work under way, or of
                                    the item, feature, experiment, or
