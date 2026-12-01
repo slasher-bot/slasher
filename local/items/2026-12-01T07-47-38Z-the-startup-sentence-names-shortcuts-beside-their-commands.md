@@ -1,6 +1,6 @@
 # The startup table's sentence names shortcuts beside their commands
 
-**State:** Progression
+**State:** Completed
 **Tags:** [work]
 
 **As the engineer stated it:** Put the shortcuts next to their comand names in the startup. EG: "/?" is not printed with "/clarify". Do a gap analysis and chose which shortcuts should be printed in the startup screen.
@@ -15,7 +15,10 @@ Its work is carried by the implementation `2026-12-01T20-10-35Z-startup-symbol-s
 - **2026-12-01** — The sentence names the five shortcut aliases that start with a symbol beside their commands, as `/clarify (/?)` and `/shortcuts (/sc, /:)`. The four that stand for a subcommand stay out. `/:` prints the shortcuts table, which names them. Accepted by the engineer with the plan.
 - **2026-12-01** — The shortcuts table named `/command-table` for `/;`, where the command table named `/commands`. The engineer then removed `/command-table`, and `/commands` is the command, with `/;` its alias.
 
+The implementation `2026-12-01T20-10-35Z-startup-symbol-shortcuts` concluded Completed.
+
 ---
 
 Authored by Scott Bellware on Mon Nov 30 2026 at 23:47:38 PT
 Changed by Scott Bellware on Tue Dec 1 2026 at 12:10:35 PT
+Changed by Scott Bellware on Tue Dec 1 2026 at 12:15:28 PT

@@ -12,7 +12,7 @@ Realizes the work item `2026-12-01T07-47-38Z-the-startup-sentence-names-shortcut
 
 ## State
 
-- **State:** Active
+- **State:** Completed
 
 ## Setup
 
@@ -41,14 +41,17 @@ Realizes the work item `2026-12-01T07-47-38Z-the-startup-sentence-names-shortcut
 - The shortcut-alias test expects a symbol shortcut beside its command, alone and beside a letter shortcut. The alphabetical test expected `/:` to be left out, and now expects it.
 - The a-command-domain-carries-its-rows-of-the-command-table rule states the change, with a History line and the engineer's words from the item.
 - The 161 automated tests pass.
+- Merged to `master` as `dcec0a56`. Nothing is pushed.
 
 ## Confirmations
 
 - **2026-12-01** — Plan: Accept, selected by the engineer.
 - **2026-12-01** — Working location: Branch and worktree, selected by the engineer.
 - **2026-12-01** — Participation: Unattended, selected by the engineer. Agent's confidence 85%, risk of redo 15%, It'll work 92%, Your approval 85%, attended confidence 94%. The warning was not shown, and Attended was not recommended.
+- **2026-12-01** — Conclusion: Completed, as the accepted plan states. The work has no forecast, so no verdict question was asked.
 
 ---
 
 Authored by Scott Bellware on Tue Dec 1 2026 at 12:10:35 PT
 Changed by Scott Bellware on Tue Dec 1 2026 at 12:14:14 PT
+Changed by Scott Bellware on Tue Dec 1 2026 at 12:15:28 PT
