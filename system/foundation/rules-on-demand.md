@@ -24,9 +24,9 @@ Trigger: When writing or changing a Slasher command, its help, or a shortcut ali
 
 **A description may open with *These commands*, as the help does.** No description opens with *This command*. Keep each row in line with the help: when a domain's heading, its help command, or its description changes in the help, change its row in the same commit.
 
-**The table's top rows are foundation's.** `plugin/command-table-header.md` holds the heading and the rows that open the table: `/slasher help`, then each command with a shortcut alias, and `/next?`. Their order is `/commands, /;`, `/recent, /?`, `/current, /'`, `/work-status, /ws`, `/conclude, /cw`, `/next, /proceed, /.`, and `/next?`. A command of another package with a shortcut alias has its row beside its skill, as `/push, /p` and `/commit, /c` in the `git` package.
+**The table's top rows are foundation's.** `plugin/command-table-header.md` holds the heading and the rows that open the table: `/slasher help`, then each command with a shortcut alias, and `/next?`. Their order is `/commands, /;`, `/recent, /?, /.`, `/current, /'`, `/work-status, /ws`, `/conclude, /cw`, `/next, /proceed`, and `/next?`. A command of another package with a shortcut alias has its row beside its skill, as `/push, /p` and `/commit, /c` in the `git` package.
 
-**A row with a shortcut alias names the command first and the alias after it, as `/recent, /?`.** A command with an alias and a shortcut names the alias, then the shortcut last, as `/next, /proceed, /.`. A command with two shortcuts names both, in the order they were given, as `/shortcuts, /sc, /:`. This holds in the full table and in the startup table alike.
+**A row with a shortcut alias names the command first and the alias after it, as `/recent, /?`.** A command with an alias and a shortcut names the alias, then the shortcut last, as `/cart, /basket, /c`. A command with two shortcuts names both, in the order they were given, as `/shortcuts, /sc, /:` and `/recent, /?, /.`. This holds in the full table and in the startup table alike.
 
 **The help's order is the table's order.** `plugin/help-order` lists the domains in the order the help and the table both follow. A domain it does not list follows, in name order. Add a new domain to it where its row belongs.
 
@@ -34,7 +34,7 @@ Trigger: When writing or changing a Slasher command, its help, or a shortcut ali
 
 **A shortcut alias changes three files together.** Change its row in `command-table-header.md` or beside its skill, its shortcut row in `plugin/shortcuts.md` or beside its skill, and `plugin/command-table-startup.md` where it names the alias, in the same commit.
 
-**The startup table's four rows stand in `plugin/command-table-startup.md`.** The `/slasher help` row also names `/help`. The `/commands, /;` row reads *Print the list of Slasher commands*. The `/recent, /?` row takes `/recent`'s description from the help. The `/current, /'` row reads *Lists the current items, features, and experiments.* The plugin build writes the sentence below them, naming every other command, so the sentence is never written by hand. In the sentence, a shortcut alias whose name starts with a letter stands in parentheses after its command, as `/commit (/c)`. The joined shortcuts table says which names are shortcut aliases. A shortcut alias whose name starts with no letter is left out of the sentence.
+**The startup table's four rows stand in `plugin/command-table-startup.md`.** The `/slasher help` row also names `/help`. The `/commands, /;` row reads *Print the list of Slasher commands*. The `/recent, /?, /.` row takes `/recent`'s description from the help. The `/current, /'` row reads *Lists the current items, features, and experiments.* The plugin build writes the sentence below them, naming every other command, so the sentence is never written by hand. In the sentence, a shortcut alias whose name starts with a letter stands in parentheses after its command, as `/commit (/c)`. The joined shortcuts table says which names are shortcut aliases. A shortcut alias whose name starts with no letter is left out of the sentence.
 
 **Each table is followed by the help line:** *Type /help for all of Slasher's help, or /<command> help for one command's.* The plugin build adds it.
 
@@ -1181,7 +1181,7 @@ Source: system/foundation/source/next-takes-the-next-step-of-the-work-under-way.
 
 Trigger: When the operator types `/next`, `/next`, or `/next?`, or asks what is next
 
-1. `/next?` asks what the next step is, as the operator asking *What's next?* would. `/next` takes it, as the operator saying *proceed* would. `/proceed` and `/.` are aliases of `/next`.
+1. `/next?` asks what the next step is, as the operator asking *What's next?* would. `/next` takes it, as the operator saying *proceed* would. `/proceed` is an alias of `/next`.
 2. The work under way is any work with steps still to take: a plan's unchecked tasks, a progression's phases, an outcome's design hinges, a list of steps the agent gave, a procedure part done. Interrupted work is still under way, and `/next` resumes it where it stopped. The next step is the first not yet taken.
 3. On `/next?`, name the next step, or the step where interrupted work stopped, and what it would do, in a sentence or two, and do not take it.
 4. On `/next`, take the next step and nothing beyond it, then stop. Where the agent is suggesting an action, one its last response offered, that action is the next step.
