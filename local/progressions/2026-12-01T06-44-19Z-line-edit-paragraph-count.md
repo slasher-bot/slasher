@@ -19,6 +19,7 @@ Realizes the work item `2026-12-01T06-35-47Z-line-edit-shows-the-paragraph-count
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
 - **Progression branch:** `implementation/worktree/line-edit-paragraph-count`
+- **Base:** `a8b669c6`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-line-edit-paragraph-count`. This working tree stays on `master`.
 - **Participation:** unattended
 - **Forecast:** none given.
@@ -34,6 +35,9 @@ Realizes the work item `2026-12-01T06-35-47Z-line-edit-shows-the-paragraph-count
 
 ## What happened
 
+- The rule line-edit-walks-the-content-paragraph-by-paragraph-then-sentence-by-sentence labels each paragraph shown with its number and the total, as `p4 of 12`: at the start, on `next`, `previous`, and `p<n>`, and for each group of findings in the sentence pass. It quotes the engineer's words, and its History records the change. It carries no compressed text, so none was checked.
+- The automated suite passed: 160 test files.
+
 ## Confirmations
 
 - **2026-11-30** — Participation: Unattended, stated by the engineer in the request, *DO i2 unattended*. The participation question was not asked, so no figures were shown.
@@ -43,3 +47,4 @@ Realizes the work item `2026-12-01T06-35-47Z-line-edit-shows-the-paragraph-count
 ---
 
 Authored by Scott Bellware on Mon Nov 30 2026 at 22:44:19 PT
+Changed by Scott Bellware on Mon Nov 30 2026 at 22:46:09 PT

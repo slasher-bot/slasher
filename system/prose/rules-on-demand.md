@@ -49,9 +49,11 @@ Trigger: When the writer types `/prose line-edit` or `/line-edit`, or asks to wo
 
 **As the writer later stated it:** Change "/prose edit" to "/prose line-edit". Asked what becomes of the short form `/edit`, the writer selected *Rename to /line-edit*.
 
+**As the engineer later stated it:** When doing a line-edit, show the total number of paragraphs as well as the current paragraph number. Asked for the form, the engineer gave `p4 of 12`.
+
 **The walk starts by numbering the paragraphs and their sentences.** Read the content whole, for its arc, its tone, and its intent. Number its paragraphs p1, p2, p3, and so on. A heading, a blockquote, and a code block each count as a paragraph where it stands on its own lines. Number the sentences of each paragraph s1, s2, s3, and so on, from 1 in each paragraph. A sentence is named by its paragraph and its number, as p4 s2. Say how many paragraphs there are, then show p1.
 
-**Each paragraph is shown, then its findings, each with a suggestion.** Show the paragraph as written, then each finding: its criterion, what is wrong, and why it matters. Give each finding a suggested change, as a numbered suggestion with the original, the suggested text, and a reason, under the prose-suggest-suggests-numbered-edits-and-accept-or-reject-settles-them rule. Where the paragraph is clean, say so in a line.
+**Each paragraph is shown, then its findings, each with a suggestion.** Label the paragraph with its number and the total, as `p4 of 12`, each time it is shown: at the start, and on `next`, `previous`, and `p<n>`. Show the paragraph as written, then each finding: its criterion, what is wrong, and why it matters. Give each finding a suggested change, as a numbered suggestion with the original, the suggested text, and a reason, under the prose-suggest-suggests-numbered-edits-and-accept-or-reject-settles-them rule. Where the paragraph is clean, say so in a line.
 
 **Each suggestion is accepted, rejected, or ignored.** Ask through the selection interface, one suggestion at a time, with the options *Accept*, *Reject*, and *Ignore*.
 
@@ -65,7 +67,7 @@ Trigger: When the writer types `/prose line-edit` or `/line-edit`, or asks to wo
 - **`/prose line-edit previous`**: show the previous paragraph and its findings.
 - **`/prose line-edit p<n>`**, as `/prose line-edit p4`: show that paragraph and its findings, and make it the current one.
 - **`/prose line-edit p<n> s<n>`**, as `/prose line-edit p4 s2`: judge that sentence by the three sentence criteria, and show it with its findings and suggestions.
-- **`/prose line-edit sentences [p<n> ...]`**: judge the sentences of the paragraphs named, or of every paragraph, by the three sentence criteria. Group the findings by paragraph, and name each sentence a finding is about by its number, as p4 s2, with the sentence quoted.
+- **`/prose line-edit sentences [p<n> ...]`**: judge the sentences of the paragraphs named, or of every paragraph, by the three sentence criteria. Group the findings by paragraph, label each group with its number and the total, as `p4 of 12`, and name each sentence a finding is about by its number, as p4 s2, with the sentence quoted.
 - **`/prose line-edit print`**: print the content from p1 to the current paragraph, with every accepted change made.
 
 **After the last paragraph, ask before the sentence pass.** Ask, through the selection interface, whether to judge the sentences of every paragraph, of the paragraphs the writer names, or of none.
