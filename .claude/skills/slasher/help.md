@@ -506,6 +506,7 @@ PROSE
   /prose line-edit print           Print the content up to the current
                                    paragraph, with accepted changes made
   /line-edit                       An alias of /prose line-edit
+  /le                              An alias of /prose line-edit
 
   /prose suggest [<content>]       Suggest numbered edits to the content
   /review                          An alias of /prose suggest

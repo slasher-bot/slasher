@@ -14,6 +14,7 @@
 | `/p` | `/push` | Pushes the current branch to its remote |
 | `/c` | `/commit` | Commits the work on the current branch, and pushes nothing |
 | `/cp` | `/commit-and-push` | Commits the work, then pushes the current branch |
+| `/le` | `/prose line-edit` | Walks content paragraph by paragraph, then sentence by sentence |
 | `/a` | `/prose accept` | Accepts pending suggestions by their numbers |
 | `/r` | `/prose reject` | Rejects pending suggestions by their numbers |
 | `/?` | `/clarify` | Explains the previous answer again, from what the agent knows of the engineer's understanding |
