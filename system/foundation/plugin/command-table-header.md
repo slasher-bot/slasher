@@ -2,7 +2,7 @@
 |---|---|
 | `/slasher help` | Print the help of every Slasher command |
 | `/commands, /;` | Print this table |
-| `/recent, /?, /.` | Brief summary of recent work, and what's next. |
+| `/recent, /.` | Brief summary of recent work, and what's next. |
 | `/current, /'` | Lists the current items, then the current features and experiments. |
 | `/work-status, /ws` | The status of the work under way, or of the item, feature, experiment, or content named |
 | `/conclude, /cw` | Conclude the work under way, or the item, feature, experiment, or content named, in the concluding state you select |

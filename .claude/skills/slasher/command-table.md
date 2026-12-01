@@ -2,7 +2,7 @@
 |---|---|
 | `/slasher help` | Print the help of every Slasher command |
 | `/commands, /;` | Print this table |
-| `/recent, /?, /.` | Brief summary of recent work, and what's next. |
+| `/recent, /.` | Brief summary of recent work, and what's next. |
 | `/current, /'` | Lists the current items, then the current features and experiments. |
 | `/work-status, /ws` | The status of the work under way, or of the item, feature, experiment, or content named |
 | `/conclude, /cw` | Conclude the work under way, or the item, feature, experiment, or content named, in the concluding state you select |
@@ -39,6 +39,7 @@
 | `/language` | These commands work on language: reserving a word, ETE, Slasher's implementation of STE and its extensions, and clarifying language, often the agent's. |
 | `/prose` | These commands review content: walk it paragraph by paragraph, suggest numbered edits, or critique it whole. |
 | `/email` | These commands fetch IMAP email into the project, send a message, and list the accounts whose credentials are kept in the macOS Keychain. |
+| `/clarify, /?` | Explain the previous answer again using what the agent knows of the engineer's understanding |
 | `/pros-and-cons, /??` | Give each option of the agent's last question with its pros and cons |
 | `/ask-again, /aa` | Repeat the agent's previous multiple-choice question |
 | `/estimate-confidence, /%` | The agent's confidence of proceeding unattended from where the work stands |
