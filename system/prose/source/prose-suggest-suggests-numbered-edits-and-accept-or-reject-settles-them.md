@@ -1,6 +1,6 @@
 # `/prose suggest` suggests numbered edits to content, and accept or reject settles them
 
-**Trigger:** When the writer types `/prose suggest`, `/prose accept`, `/prose reject`, `/review`, `/accept`, or `/reject`, or asks for suggested edits to content
+**Trigger:** When the writer types `/prose suggest`, `/prose accept`, `/prose reject`, `/review`, `/accept`, `/a`, `/reject`, or `/r`, or asks for suggested edits to content
 
 **As the writer stated it:** "/edit" command. It tells the agent to suggest edits to content. "/edit accept" tells the agent to incorporate the suggest edits. "/edit reject" tells the agent to not incorporate the agent's sugested edits.
 
@@ -75,3 +75,4 @@ Changed by Scott Bellware on Mon Nov 16 2026 at 18:08:58 PT
 Changed by Scott Bellware on Thu Nov 19 2026 at 18:31:25 PT
 Changed by Scott Bellware on Fri Nov 20 2026 at 11:50:20 PT
 Changed by Scott Bellware on Sun Nov 29 2026 at 10:08:08 PT
+Changed by Scott Bellware on Mon Nov 30 2026 at 22:31:07 PT

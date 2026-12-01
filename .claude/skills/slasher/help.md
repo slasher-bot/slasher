@@ -513,9 +513,11 @@ PROSE
                                    then write it on your selection. With
                                    no numbers, every pending suggestion
   /accept                          An alias of /prose accept
+  /a                               An alias of /prose accept
   /prose reject [<n> ...]          Drop the suggestions. With no numbers,
                                    every pending suggestion
   /reject                          An alias of /prose reject
+  /r                               An alias of /prose reject
 
   /prose critique [<content>]      An overall critical review of the
                                    content, as numbered findings

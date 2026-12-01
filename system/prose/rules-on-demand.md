@@ -104,9 +104,9 @@ Trigger: When the writer types `/prose critique`, or asks for a critique of cont
 
 Source: system/prose/source/prose-reviews-content-through-its-subcommands.md
 
-Trigger: When the writer types `/prose`, `/line-edit`, `/review`, `/accept`, or `/reject`
+Trigger: When the writer types `/prose`, `/line-edit`, `/review`, `/accept`, `/a`, `/reject`, or `/r`
 
-**Trigger:** When the writer types `/prose`, `/line-edit`, `/review`, `/accept`, or `/reject`
+**Trigger:** When the writer types `/prose`, `/line-edit`, `/review`, `/accept`, `/a`, `/reject`, or `/r`
 
 **As the writer stated it:** A "/prose" command, with subcommands like "edit", "suggest", and "critique", which reviews content.
 
@@ -115,6 +115,8 @@ Trigger: When the writer types `/prose`, `/line-edit`, `/review`, `/accept`, or 
 **As the writer later selected it:** `/edit` stays as a short form of `/prose edit`, and `/review` as a short form of `/prose suggest`.
 
 **As the writer later stated it:** Change "/prose edit" to "/prose line-edit". Asked what becomes of the short form `/edit`, the writer selected *Rename to /line-edit*.
+
+**As the writer later stated it:** Make "/a" an alias of "/prose accept", and make "/r" an alias of "/prose reject"
 
 **`/prose` reviews content.** Content is prose written for people to read, such as a page, a README, an article, or a draft in the chat. Every subcommand judges it by the content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence rule.
 
@@ -127,16 +129,16 @@ Trigger: When the writer types `/prose`, `/line-edit`, `/review`, `/accept`, or 
 
 **A bare `/prose` asks which subcommand is meant**, through the selection interface, under the a-command-takes-its-subcommand-first-asks-when-it-has-none-and-its-domain-takes-help rule.
 
-**Four short forms do exactly what their subcommands do,** and pass their words on unchanged:
+**Six short forms do exactly what their subcommands do,** and pass their words on unchanged:
 
 - `/line-edit` is `/prose line-edit`.
 - `/review` is `/prose suggest`. `/review accept` and `/review reject` are `/prose accept` and `/prose reject`.
-- `/accept` is `/prose accept`.
-- `/reject` is `/prose reject`.
+- `/accept`, and its shortcut alias `/a`, are `/prose accept`.
+- `/reject`, and its shortcut alias `/r`, are `/prose reject`.
 
 **Suggestions share one numbering in a session.** A suggestion that `/prose line-edit` makes and one that `/prose suggest` makes are numbered in the same sequence, so `/accept 3` names one suggestion, whichever subcommand made it.
 
-**`/prose` is the PROSE command domain.** `/prose help` prints its help. `/line-edit help`, `/review help`, `/accept help`, and `/reject help` say that the command takes no `help`, name `/prose help`, and do nothing more. Claude Code's built-in code-review command also takes `/review`. Where it does, the writer types `/slasher:review`.
+**`/prose` is the PROSE command domain.** `/prose help` prints its help. `/line-edit help`, `/review help`, `/accept help`, `/a help`, `/reject help`, and `/r help` say that the command takes no `help`, name `/prose help`, and do nothing more. Claude Code's built-in code-review command also takes `/review`. Where it does, the writer types `/slasher:review`.
 
 **Why:** the acts of working on content belong together, under one name the writer can ask for help on. The short forms keep the commands the writer already types.
 
@@ -146,9 +148,9 @@ Trigger: When the writer types `/prose`, `/line-edit`, `/review`, `/accept`, or 
 
 Source: system/prose/source/prose-suggest-suggests-numbered-edits-and-accept-or-reject-settles-them.md
 
-Trigger: When the writer types `/prose suggest`, `/prose accept`, `/prose reject`, `/review`, `/accept`, or `/reject`, or asks for suggested edits to content
+Trigger: When the writer types `/prose suggest`, `/prose accept`, `/prose reject`, `/review`, `/accept`, `/a`, `/reject`, or `/r`, or asks for suggested edits to content
 
-**Trigger:** When the writer types `/prose suggest`, `/prose accept`, `/prose reject`, `/review`, `/accept`, or `/reject`, or asks for suggested edits to content
+**Trigger:** When the writer types `/prose suggest`, `/prose accept`, `/prose reject`, `/review`, `/accept`, `/a`, `/reject`, or `/r`, or asks for suggested edits to content
 
 **As the writer stated it:** "/edit" command. It tells the agent to suggest edits to content. "/edit accept" tells the agent to incorporate the suggest edits. "/edit reject" tells the agent to not incorporate the agent's sugested edits.
 
