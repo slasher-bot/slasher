@@ -140,9 +140,9 @@ fi
 
 # The startup table the session-start read prints: its own rows, then a sentence naming, in
 # alphabetical order, every command whose name the startup rows leave out, then the help line.
-# A shortcut alias whose name starts with no letter is left out of the sentence too. A shortcut
-# alias whose name starts with a letter, as the shortcuts table lists it, stands in parentheses
-# after its row's command, as `/commit (/c)`, rather than as a command of its own.
+# A shortcut alias, as the shortcuts table lists it, stands in parentheses after its row's
+# command, as `/commit (/c)` and `/clarify (/?)`, rather than as a command of its own. A name that
+# starts with no letter and is not a shortcut alias is left out.
 if [ -f "$plugin/command-table-startup.md" ] && [ -f "$plugin/command-table.md" ]; then
   startup=$(cat "$plugin/command-table-startup.md")
   shown=$(printf '%s\n' "$startup" | awk -F'|' 'NR > 2 { print $2 }' | tr ',' '\n' | tr -d ' `')
@@ -164,7 +164,7 @@ if [ -f "$plugin/command-table-startup.md" ] && [ -f "$plugin/command-table.md" 
         name = cell[i]
         gsub(/`/, "", name); sub(/^[[:space:]]+/, "", name); sub(/[[:space:]]+$/, "", name)
         key = name; gsub(/ /, "", key)
-        if (name !~ /^\/[A-Za-z]/) continue
+        if (name !~ /^\/[A-Za-z]/ && !(key in is_shortcut)) continue
         if ((key in is_shortcut) && command != "") {
           aliases = aliases (aliases == "" ? "" : ", ") name
         } else if (command == "") {

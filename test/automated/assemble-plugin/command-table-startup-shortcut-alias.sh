@@ -44,6 +44,7 @@ cat > "$system/foundation/plugin/shortcuts.md" <<'TABLE'
 | Shortcut | Command | Does |
 |---|---|---|
 | `/sc`, `/:` | `/some-cart` | Some cart |
+| `/?` | `/some-receipt` | Some receipt |
 TABLE
 
 printf 'some-cart\nsome-receipt\n' > "$system/foundation/plugin/help-order"
@@ -55,9 +56,9 @@ skill() {
 }
 
 skill some-store some-cart '| `/some-cart, /sc, /:` | Some cart |'
-skill some-store some-receipt '| `/some-receipt, /some-invoice` | Some receipt |'
+skill some-store some-receipt '| `/some-receipt, /some-invoice, /?` | Some receipt |'
 
-control_sentence='The other commands are `/some-cart (/sc)`, `/some-invoice`, and `/some-receipt`.'
+control_sentence='The other commands are `/some-cart (/sc, /:)`, `/some-invoice`, and `/some-receipt (/?)`.'
 
 # Actuation ------------------------------------------------------------------
 
@@ -67,6 +68,6 @@ control_sentence='The other commands are `/some-cart (/sc)`, `/some-invoice`, an
 
 sentence=$(grep '^The other commands are ' "$project/.claude/skills/slasher/command-table-startup.md" 2>/dev/null || true)
 
-[ "$sentence" = "$control_sentence" ] || fail "Names a shortcut alias in parentheses after its command" "sentence:" "$sentence"
+[ "$sentence" = "$control_sentence" ] || fail "Names each shortcut alias in parentheses after its command, whatever its first character" "sentence:" "$sentence"
 
 echo "0 failed, 0 aborted"

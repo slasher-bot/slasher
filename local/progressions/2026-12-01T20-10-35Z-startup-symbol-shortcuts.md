@@ -19,6 +19,7 @@ Realizes the work item `2026-12-01T07-47-38Z-the-startup-sentence-names-shortcut
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
 - **Progression branch:** `implementation/worktree/startup-symbol-shortcuts`
+- **Base:** `a5119063`, from `master`
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-startup-symbol-shortcuts`. This working tree stays on `master`.
 - **Participation:** unattended
 - **Forecast:** none given.
@@ -36,6 +37,11 @@ Realizes the work item `2026-12-01T07-47-38Z-the-startup-sentence-names-shortcut
 
 ## What happened
 
+- The plugin build keeps a name that starts with a symbol where the shortcuts table lists it as a shortcut alias. The startup sentence now reads `/clarify (/?)`, `/estimate-confidence (/%)`, `/pros-and-cons (/??)`, `/shortcuts (/sc, /:)`, and `/unattended (/!)`.
+- The shortcut-alias test expects a symbol shortcut beside its command, alone and beside a letter shortcut. The alphabetical test expected `/:` to be left out, and now expects it.
+- The a-command-domain-carries-its-rows-of-the-command-table rule states the change, with a History line and the engineer's words from the item.
+- The 161 automated tests pass.
+
 ## Confirmations
 
 - **2026-12-01** — Plan: Accept, selected by the engineer.
@@ -45,3 +51,4 @@ Realizes the work item `2026-12-01T07-47-38Z-the-startup-sentence-names-shortcut
 ---
 
 Authored by Scott Bellware on Tue Dec 1 2026 at 12:10:35 PT
+Changed by Scott Bellware on Tue Dec 1 2026 at 12:14:14 PT
