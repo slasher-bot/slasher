@@ -57,7 +57,7 @@ skill() {
 skill some-store some-cart '| `/some-cart, /sc, /:` | Some cart |'
 skill some-store some-receipt '| `/some-receipt, /some-invoice` | Some receipt |'
 
-control_sentence='The other commands are `/some-cart (/sc)`, `/some-receipt`, and `/some-invoice`.'
+control_sentence='The other commands are `/some-cart (/sc)`, `/some-invoice`, and `/some-receipt`.'
 
 # Actuation ------------------------------------------------------------------
 
