@@ -12,7 +12,7 @@ Realizes the work item `2026-12-01T06-35-47Z-line-edit-shows-the-paragraph-count
 
 ## State
 
-- **State:** Active
+- **State:** Completed
 
 ## Setup
 
@@ -43,8 +43,10 @@ Realizes the work item `2026-12-01T06-35-47Z-line-edit-shows-the-paragraph-count
 - **2026-11-30** — Participation: Unattended, stated by the engineer in the request, *DO i2 unattended*. The participation question was not asked, so no figures were shown.
 - **2026-11-30** — Working location: Branch and worktree, selected by the engineer.
 - **2026-11-30** — Plan: Accept, selected by the engineer.
+- **2026-11-30** — Conclusion: Completed, as the accepted plan states. The work has no forecast, so no verdict question was asked.
 
 ---
 
 Authored by Scott Bellware on Mon Nov 30 2026 at 22:44:19 PT
+Changed by Scott Bellware on Mon Nov 30 2026 at 22:46:09 PT
 Changed by Scott Bellware on Mon Nov 30 2026 at 22:46:09 PT
