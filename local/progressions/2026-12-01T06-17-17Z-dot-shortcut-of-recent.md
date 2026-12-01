@@ -19,6 +19,7 @@ Realizes the work item `2026-12-01T05-54-54Z-dot-becomes-the-shortcut-of-recent`
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
 - **Progression branch:** `implementation/worktree/dot-shortcut-of-recent`
+- **Base:** `0fc6baff`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-dot-shortcut-of-recent`. This working tree stays on `master`.
 - **Participation:** unattended
 - **Forecast:** none given.
@@ -37,6 +38,13 @@ Realizes the work item `2026-12-01T05-54-54Z-dot-becomes-the-shortcut-of-recent`
 
 ## What happened
 
+- `/.` is an alias of `/recent`. Its skill loads the recent-report rule.
+- `/?` stays an alias of `/recent`, so `/recent` has two shortcuts, `/?` and `/.`, until the clarify item gives `/?` its new use.
+- `/next` has no shortcut. `/proceed` stays its alias.
+- The shortcuts table, the full command table's and the startup table's rows, the PROCESS help, and the `/process` skill name the change.
+- The rules next-takes-the-next-step-of-the-work-under-way and a-command-domain-carries-its-rows-of-the-command-table name the change, with a History line each. The first carries a compressed text, revised and not re-checked, as earlier shortcut changes were.
+- The automated suite passed: 160 test files.
+
 ## Confirmations
 
 - **2026-11-30** — Participation: Unattended, stated by the engineer in the request, *Do i3 unattended*. The participation question was not asked, so no figures were shown.
@@ -46,3 +54,4 @@ Realizes the work item `2026-12-01T05-54-54Z-dot-becomes-the-shortcut-of-recent`
 ---
 
 Authored by Scott Bellware on Mon Nov 30 2026 at 22:17:17 PT
+Changed by Scott Bellware on Mon Nov 30 2026 at 22:19:19 PT
