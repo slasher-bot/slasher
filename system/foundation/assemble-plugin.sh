@@ -89,7 +89,7 @@ if [ -f "$plugin/help-header.md" ] && [ -f "$plugin/help-order" ]; then
   } > "$plugin/help.md"
 fi
 
-# The command table /command-table prints: the header's rows, then each skill's rows in the order
+# The command table /commands prints: the header's rows, then each skill's rows in the order
 # help-order lists, then the rows of any skill the list does not name, in name order, then the
 # help line. A skill carries its domain's rows in command-table-rows.md, so a package that is not
 # active adds none.
