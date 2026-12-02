@@ -1,6 +1,6 @@
 # An articles, reports, or contents list or collection
 
-**State:** Open
+**State:** Progression
 **Tags:** [work]
 
 **As the engineer stated it:** An articles/reports/contents list or collection
@@ -39,6 +39,8 @@ The agent proposed this in answer to the engineer's request for a facility nativ
 
 **The name.** The record is a *list*. `/list` was an alias of `/item list`, and was discontinued on Wed Dec 2 2026 so that it can name this record. *Collection* was proposed first, and was set aside because it also names the brainstorm collection file.
 
+**Progression:** `2026-12-02T23-32-19Z-the-list`, the implementation that builds it.
+
 ## Settled
 
 - **2026-12-02** — The record and its command domain are named *list*, `/list`, not *collection*. **As the engineer stated it:** In i1, change "collection" to "list"
@@ -59,3 +61,4 @@ Authored by Scott Bellware on Wed Dec 2 2026 at 11:24:19 PT
 Changed by Scott Bellware on Wed Dec 2 2026 at 14:16:40 PT
 Changed by Scott Bellware on Wed Dec 2 2026 at 15:12:16 PT
 Changed by Scott Bellware on Wed Dec 2 2026 at 15:21:45 PT
+Changed by Scott Bellware on Wed Dec 2 2026 at 15:32:19 PT
