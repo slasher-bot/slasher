@@ -42,9 +42,20 @@ The agent proposed this in answer to the engineer's request for a facility nativ
 ## Settled
 
 - **2026-12-02** — The record and its command domain are named *list*, `/list`, not *collection*. **As the engineer stated it:** In i1, change "collection" to "list"
+- **2026-12-02** — The proposal is accepted, as amended by the resolutions below. **As the engineer stated it:** Yes
+- **2026-12-02** — A list's name gives way to a command. `/list <name>` reads a first word that is one of `/list`'s subcommands as that subcommand, as every Slasher command does, so a list named *add* is not printed by `/list add`. **As the engineer stated it:** Commands have precedence throughout Slasher
+- **2026-12-02** — One line of a list is an **entry**. **As the engineer stated it:** Entry
+- **2026-12-02** — A list concludes when the operator says it is done, not when it is empty. **As the engineer stated it:** When the user say it is done
+- **2026-12-02** — The list belongs in the `foundation` package. **As the engineer stated it:** Foundation
+
+## Out of Scope / Deferred
+
+- **`/list start`** — what it creates is not settled, and it is not built with the rest. **As the engineer stated it:** Nothing yet. I will address that in the future
+- **The name of the finished section** — how a list gives its finished section its own name, such as *Published*, is not settled.
 
 ---
 
 Authored by Scott Bellware on Wed Dec 2 2026 at 11:24:19 PT
 Changed by Scott Bellware on Wed Dec 2 2026 at 14:16:40 PT
 Changed by Scott Bellware on Wed Dec 2 2026 at 15:12:16 PT
+Changed by Scott Bellware on Wed Dec 2 2026 at 15:21:45 PT
