@@ -1,6 +1,6 @@
 # An articles, reports, or contents list or collection
 
-**State:** Progression
+**State:** Completed
 **Tags:** [work]
 
 **As the engineer stated it:** An articles/reports/contents list or collection
@@ -49,6 +49,9 @@ The agent proposed this in answer to the engineer's request for a facility nativ
 - **2026-12-02** — One line of a list is an **entry**. **As the engineer stated it:** Entry
 - **2026-12-02** — A list concludes when the operator says it is done, not when it is empty. **As the engineer stated it:** When the user say it is done
 - **2026-12-02** — The list belongs in the `foundation` package. **As the engineer stated it:** Foundation
+- **2026-12-02** — Made during Implementation — The list, by the agent, under unattended work. `add`, `move`, `top`, `link`, and `done` act on the current list: the list last printed, created, or changed in the session, and where there is none, the agent asks which. An entry is named by its number, as `3`, or as `e3`. A bare `/list` asks which list to print. A done entry carries its date in square brackets after its title, as `[Tue Dec 1 2026]`, and the Done section holds the most recently done first. A list's entry gives a record's path from the project root. `/lists` has a row of its own in the command table.
+
+**Concluded:** Implementation — The list is Completed, `local/progressions/2026-12-02T23-32-19Z-the-list.md`.
 
 ## Out of Scope / Deferred
 
@@ -62,3 +65,4 @@ Changed by Scott Bellware on Wed Dec 2 2026 at 14:16:40 PT
 Changed by Scott Bellware on Wed Dec 2 2026 at 15:12:16 PT
 Changed by Scott Bellware on Wed Dec 2 2026 at 15:21:45 PT
 Changed by Scott Bellware on Wed Dec 2 2026 at 15:32:19 PT
+Changed by Scott Bellware on Wed Dec 2 2026 at 15:40:08 PT
