@@ -35,9 +35,9 @@ Trigger: When reviewing or editing content, as with `/prose`, `/line-edit`, or `
 
 Source: system/prose/source/line-edit-walks-the-content-paragraph-by-paragraph-then-sentence-by-sentence.md
 
-Trigger: When the writer types `/prose line-edit`, `/line-edit`, or `/le`, or asks to work through content paragraph by paragraph
+Trigger: When the writer types `/prose line-edit`, `/line-edit`, `/le`, or `/>`, or asks to work through content paragraph by paragraph
 
-**Trigger:** When the writer types `/prose line-edit`, `/line-edit`, or `/le`, or asks to work through content paragraph by paragraph
+**Trigger:** When the writer types `/prose line-edit`, `/line-edit`, `/le`, or `/>`, or asks to work through content paragraph by paragraph
 
 **`/prose line-edit <content>` walks the content one paragraph at a time.** `/line-edit` is its short form, and `/le` its shortcut alias, and each does exactly what it does. Content is prose written for people to read, such as a file, a page, or a draft in the chat. A bare `/prose line-edit` walks the content the conversation is on. Where the words name no content, or the conversation is on none, say so, and start nothing. It judges each paragraph and each sentence by the content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence rule.
 
@@ -53,6 +53,10 @@ Trigger: When the writer types `/prose line-edit`, `/line-edit`, or `/le`, or as
 
 **As the engineer later stated it:** Add "/le" as an alias for "/prose line-edit"
 
+**As the engineer later stated it:** Create a new shortcut "/n" for "/line-edit next" in the prose
+
+**As the engineer later stated it:** Replace "/n" with "/>"
+
 **The walk starts by numbering the paragraphs and their sentences.** Read the content whole, for its arc, its tone, and its intent. Number its paragraphs p1, p2, p3, and so on. A heading, a blockquote, and a code block each count as a paragraph where it stands on its own lines. Number the sentences of each paragraph s1, s2, s3, and so on, from 1 in each paragraph. A sentence is named by its paragraph and its number, as p4 s2. Say how many paragraphs there are, then show p1.
 
 **Each paragraph is shown, then its findings, each with a suggestion.** Label the paragraph with its number and the total, as `p4 of 12`, each time it is shown: at the start, and on `next`, `previous`, and `p<n>`. Show the paragraph as written, then each finding: its criterion, what is wrong, and why it matters. Give each finding a suggested change, as a numbered suggestion with the original, the suggested text, and a reason, under the prose-suggest-suggests-numbered-edits-and-accept-or-reject-settles-them rule. Where the paragraph is clean, say so in a line.
@@ -65,7 +69,7 @@ Trigger: When the writer types `/prose line-edit`, `/line-edit`, or `/le`, or as
 
 **Subcommands move the walk:**
 
-- **`/prose line-edit next`**: show the next paragraph and its findings.
+- **`/prose line-edit next`**: show the next paragraph and its findings. `/>` is its shortcut alias, and does exactly what it does.
 - **`/prose line-edit previous`**: show the previous paragraph and its findings.
 - **`/prose line-edit p<n>`**, as `/prose line-edit p4`: show that paragraph and its findings, and make it the current one.
 - **`/prose line-edit p<n> s<n>`**, as `/prose line-edit p4 s2`: judge that sentence by the three sentence criteria, and show it with its findings and suggestions.
@@ -108,9 +112,9 @@ Trigger: When the writer types `/prose critique`, or asks for a critique of cont
 
 Source: system/prose/source/prose-reviews-content-through-its-subcommands.md
 
-Trigger: When the writer types `/prose`, `/line-edit`, `/le`, `/review`, `/accept`, `/a`, `/reject`, or `/r`
+Trigger: When the writer types `/prose`, `/line-edit`, `/le`, `/>`, `/review`, `/accept`, `/a`, `/reject`, or `/r`
 
-**Trigger:** When the writer types `/prose`, `/line-edit`, `/le`, `/review`, `/accept`, `/a`, `/reject`, or `/r`
+**Trigger:** When the writer types `/prose`, `/line-edit`, `/le`, `/>`, `/review`, `/accept`, `/a`, `/reject`, or `/r`
 
 **As the writer stated it:** A "/prose" command, with subcommands like "edit", "suggest", and "critique", which reviews content.
 
@@ -124,6 +128,10 @@ Trigger: When the writer types `/prose`, `/line-edit`, `/le`, `/review`, `/accep
 
 **As the engineer later stated it:** Add "/le" as an alias for "/prose line-edit"
 
+**As the engineer later stated it:** Create a new shortcut "/n" for "/line-edit next" in the prose
+
+**As the engineer later stated it:** Replace "/n" with "/>"
+
 **`/prose` reviews content.** Content is prose written for people to read, such as a page, a README, an article, or a draft in the chat. Every subcommand judges it by the content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence rule.
 
 **Its subcommands:**
@@ -135,16 +143,17 @@ Trigger: When the writer types `/prose`, `/line-edit`, `/le`, `/review`, `/accep
 
 **A bare `/prose` asks which subcommand is meant**, through the selection interface, under the a-command-takes-its-subcommand-first-asks-when-it-has-none-and-its-domain-takes-help rule.
 
-**Seven short forms do exactly what their subcommands do,** and pass their words on unchanged:
+**Eight short forms do exactly what their subcommands do,** and pass their words on unchanged:
 
 - `/line-edit`, and its shortcut alias `/le`, are `/prose line-edit`.
+- `/>` is `/prose line-edit next`.
 - `/review` is `/prose suggest`. `/review accept` and `/review reject` are `/prose accept` and `/prose reject`.
 - `/accept`, and its shortcut alias `/a`, are `/prose accept`.
 - `/reject`, and its shortcut alias `/r`, are `/prose reject`.
 
 **Suggestions share one numbering in a session.** A suggestion that `/prose line-edit` makes and one that `/prose suggest` makes are numbered in the same sequence, so `/accept 3` names one suggestion, whichever subcommand made it.
 
-**`/prose` is the PROSE command domain.** `/prose help` prints its help. `/line-edit help`, `/le help`, `/review help`, `/accept help`, `/a help`, `/reject help`, and `/r help` say that the command takes no `help`, name `/prose help`, and do nothing more. Claude Code's built-in code-review command also takes `/review`. Where it does, the writer types `/slasher:review`.
+**`/prose` is the PROSE command domain.** `/prose help` prints its help. `/line-edit help`, `/le help`, `/> help`, `/review help`, `/accept help`, `/a help`, `/reject help`, and `/r help` say that the command takes no `help`, name `/prose help`, and do nothing more. Claude Code's built-in code-review command also takes `/review`. Where it does, the writer types `/slasher:review`.
 
 **Why:** the acts of working on content belong together, under one name the writer can ask for help on. The short forms keep the commands the writer already types.
 

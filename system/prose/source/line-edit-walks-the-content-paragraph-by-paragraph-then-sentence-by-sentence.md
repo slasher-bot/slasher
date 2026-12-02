@@ -1,6 +1,6 @@
 # A line edit walks the content paragraph by paragraph, then sentence by sentence
 
-**Trigger:** When the writer types `/prose line-edit`, `/line-edit`, or `/le`, or asks to work through content paragraph by paragraph
+**Trigger:** When the writer types `/prose line-edit`, `/line-edit`, `/le`, or `/>`, or asks to work through content paragraph by paragraph
 
 **`/prose line-edit <content>` walks the content one paragraph at a time.** `/line-edit` is its short form, and `/le` its shortcut alias, and each does exactly what it does. Content is prose written for people to read, such as a file, a page, or a draft in the chat. A bare `/prose line-edit` walks the content the conversation is on. Where the words name no content, or the conversation is on none, say so, and start nothing. It judges each paragraph and each sentence by the content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence rule.
 
@@ -16,6 +16,10 @@
 
 **As the engineer later stated it:** Add "/le" as an alias for "/prose line-edit"
 
+**As the engineer later stated it:** Create a new shortcut "/n" for "/line-edit next" in the prose
+
+**As the engineer later stated it:** Replace "/n" with "/>"
+
 **The walk starts by numbering the paragraphs and their sentences.** Read the content whole, for its arc, its tone, and its intent. Number its paragraphs p1, p2, p3, and so on. A heading, a blockquote, and a code block each count as a paragraph where it stands on its own lines. Number the sentences of each paragraph s1, s2, s3, and so on, from 1 in each paragraph. A sentence is named by its paragraph and its number, as p4 s2. Say how many paragraphs there are, then show p1.
 
 **Each paragraph is shown, then its findings, each with a suggestion.** Label the paragraph with its number and the total, as `p4 of 12`, each time it is shown: at the start, and on `next`, `previous`, and `p<n>`. Show the paragraph as written, then each finding: its criterion, what is wrong, and why it matters. Give each finding a suggested change, as a numbered suggestion with the original, the suggested text, and a reason, under the prose-suggest-suggests-numbered-edits-and-accept-or-reject-settles-them rule. Where the paragraph is clean, say so in a line.
@@ -28,7 +32,7 @@
 
 **Subcommands move the walk:**
 
-- **`/prose line-edit next`**: show the next paragraph and its findings.
+- **`/prose line-edit next`**: show the next paragraph and its findings. `/>` is its shortcut alias, and does exactly what it does.
 - **`/prose line-edit previous`**: show the previous paragraph and its findings.
 - **`/prose line-edit p<n>`**, as `/prose line-edit p4`: show that paragraph and its findings, and make it the current one.
 - **`/prose line-edit p<n> s<n>`**, as `/prose line-edit p4 s2`: judge that sentence by the three sentence criteria, and show it with its findings and suggestions.
@@ -46,6 +50,8 @@
 **How to apply:** on `/prose line-edit <content>`, number the paragraphs and their sentences, say how many paragraphs there are, and show p1 with its findings and suggestions. Ask for each suggestion whether to accept, reject, or ignore it. On each subcommand, move the walk and show the paragraph or the sentence with its findings, or judge its sentences, or print the content so far.
 
 ## History
+
+Until Wed Dec 2 2026 `/prose line-edit next` had no shortcut alias. The engineer added `/>`.
 
 Until Mon Nov 30 2026, later that day, `/line-edit` was the one short form of `/prose line-edit`. The engineer added the shortcut alias `/le`.
 
@@ -72,3 +78,4 @@ Changed by Scott Bellware on Fri Nov 20 2026 at 11:50:20 PT
 Changed by Scott Bellware on Sun Nov 29 2026 at 10:08:08 PT
 Changed by Scott Bellware on Mon Nov 30 2026 at 22:44:30 PT
 Changed by Scott Bellware on Mon Nov 30 2026 at 22:48:49 PT
+Changed by Scott Bellware on Wed Dec 2 2026 at 12:26:42 PT

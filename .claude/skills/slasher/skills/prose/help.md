@@ -15,6 +15,7 @@ PROSE
                                    paragraph, with accepted changes made
   /line-edit                       An alias of /prose line-edit
   /le                              An alias of /prose line-edit
+  />                               An alias of /prose line-edit next
 
   /prose suggest [<content>]       Suggest numbered edits to the content
   /review                          An alias of /prose suggest
