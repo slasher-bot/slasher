@@ -252,7 +252,7 @@ Trigger: When starting a phase of an experiment or a feature, or when the operat
 
 Source: system/foundation/source/a-printed-list-of-records-is-formatted-as-a-table-or-as-a-list-of-rows.md
 
-Trigger: When the operator asks for a list of records, as with `/item list`, `/list`, `/items`, `/current`, `/features`, `/experiments`, `/contents`, or `/notes`
+Trigger: When the operator asks for a list of records, as with `/item list`, `/items`, `/current`, `/features`, `/experiments`, `/contents`, or `/notes`
 
 1. When the operator asks for a list of records, render it as a table where every field is short, and as rows where a field runs to a sentence. A table presents the fields in headed columns. Rows present one record to a line, with its fields in sequence and no columns. A list is called a table only where it is formatted as columns.
 2. This applies to any record type. That includes items, progression records, log entries, loop records, work session records, migration records, journal entries, and commits.
