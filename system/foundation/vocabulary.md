@@ -130,6 +130,7 @@ A word taken out of use with **nothing in its place**. This is not a substitutio
 - 2026-11-05, revised: each entry's STE note is left out of the compressed text, at the engineer's direction; it matters only when a word is reserved or an entry written, and the full text keeps it
 - 2026-11-15, revised: the *Slasher project* substitution, and "consuming project" replaced with it in two entries, a swap of one term for another the engineer settled
 - 2026-11-20, revised: the *progression* and *progression record* entries, and the *progression* substitution; checked: 125 directives, 99 kept, 5 less precise, 21 lost, 2 repairs, both in the new entries; re-checked: 125 directives, 101 kept, 6 less precise, 18 lost. The directives not kept were left out by earlier revisions at the engineer's direction, the opening lines and the STE notes, or are reasons, and are left as they are
+- 2026-12-02, revised: the *list* and *entry* entries; checked: 87 directives, 69 kept, 1 less precise, 17 lost. The new entries are kept but for their STE notes. Every directive not kept was left out by an earlier revision at the engineer's direction, the opening lines, the STE notes, and the `escape` and discontinuation background, and is left as it is
 
 ## History
 

@@ -116,6 +116,7 @@
 ## Compression
 
 - 2026-11-22, compressed: written with the rule; checked: 40 directives, 40 kept, 0 less precise, 0 lost
+- 2026-12-02, revised: the mapping takes an entry's done date in a list; checked: 41 directives, 40 kept, 1 less precise, 0 lost. Left less precise: the compressed text hands the a-time-value-carries-minutes-and-seconds rule only when a time carries seconds, not a time's precision in general
 
 ## History
 
