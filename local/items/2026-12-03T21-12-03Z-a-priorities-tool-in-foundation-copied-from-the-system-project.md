@@ -1,6 +1,6 @@
 # A priorities tool in the foundation package, copied from the system project
 
-**State:** Open
+**State:** Progression
 **Tags:** [work]
 
 **As the engineer stated it:** A priorities and priority management tool for the foundation package that is copied from the system project. If there is no list called "Priorities", then create one, and record which file it is so that the priorities commands can work on it. If there is a priorities list, then prompt the user whether to use it, or to create a new one. If there are already many priorities lists, then ask the user which is the one to use with the priorities commands, or whether to create a new one.
@@ -60,6 +60,8 @@ The first proposal, with the resolutions settled on 2026-12-03 applied. The engi
 5. Add *Priorities list* to the `foundation` vocabulary.
 6. Compile, rebuild the plugin, run the automated tests, and check each changed compressed text with fresh agents.
 
+**Progression:** `2026-12-03T22-25-07Z-priorities`, the implementation that builds it.
+
 ## Settled
 
 - **2026-12-03** — `/priority new <title>` adds one entry to the Priorities list, as `/priority add` does. `/priority` followed by words that are no subcommand does the same. Where the project has no Priorities list, the command creates one before it adds the entry. **As the engineer stated it:** It creates an individual priority. A bare "/priority" with non-subcommand text does the same. If there is no underlying priorities item, then one is created.
@@ -73,3 +75,4 @@ Changed by Scott Bellware on Thu Dec 3 2026 at 14:17:40 PT
 Changed by Scott Bellware on Thu Dec 3 2026 at 14:20:25 PT
 Changed by Scott Bellware on Thu Dec 3 2026 at 14:21:51 PT
 Changed by Scott Bellware on Thu Dec 3 2026 at 14:24:12 PT
+Changed by Scott Bellware on Thu Dec 3 2026 at 14:25:07 PT
