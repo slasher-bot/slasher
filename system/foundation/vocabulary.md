@@ -133,7 +133,7 @@ A word taken out of use with **nothing in its place**. This is not a substitutio
 - 2026-11-15, revised: the *Slasher project* substitution, and "consuming project" replaced with it in two entries, a swap of one term for another the engineer settled
 - 2026-11-20, revised: the *progression* and *progression record* entries, and the *progression* substitution; checked: 125 directives, 99 kept, 5 less precise, 21 lost, 2 repairs, both in the new entries; re-checked: 125 directives, 101 kept, 6 less precise, 18 lost. The directives not kept were left out by earlier revisions at the engineer's direction, the opening lines and the STE notes, or are reasons, and are left as they are
 - 2026-12-02, revised: the *list* and *entry* entries; checked: 87 directives, 69 kept, 1 less precise, 17 lost. The new entries are kept but for their STE notes. Every directive not kept was left out by an earlier revision at the engineer's direction, the opening lines, the STE notes, and the `escape` and discontinuation background, and is left as it is
-- 2026-12-03, revised: the *Priorities list* entry
+- 2026-12-03, revised: the *Priorities list* entry; checked: 187 directives, 124 kept, 17 less precise, 46 lost. The new entry is kept but for its STE note. Every directive not kept was left out by an earlier revision at the engineer's direction, the opening lines, the STE notes, and the `escape` and discontinuation background, and is left as it is
 
 ## History
 
@@ -189,4 +189,4 @@ Changed by Scott Bellware on Sun Nov 15 2026 at 23:45:04 PT
 Changed by Scott Bellware on Fri Nov 20 2026 at 00:24:53 PT
 Changed by Scott Bellware on Sun Nov 29 2026 at 10:08:08 PT
 Changed by Scott Bellware on Wed Dec 2 2026 at 15:34:53 PT
-Changed by Scott Bellware on Thu Dec 3 2026 at 14:31:40 PT
+Changed by Scott Bellware on Thu Dec 3 2026 at 14:30:17 PT
