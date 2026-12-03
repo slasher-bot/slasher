@@ -36,7 +36,12 @@ The agent proposed this at the engineer's request. The engineer asked for it to 
 1. How the list is marked: a `[priorities]` tag on the list, which the agent recommends, or a setting in the machine's project registry.
 2. `/priority new`: the system project makes it an alias of `add`, while `/list new` creates a list. Keep the alias, or drop it so that `new` means one thing.
 
+## Settled
+
+- **2026-12-03** — `/priority new <title>` adds one entry to the Priorities list, as `/priority add` does. `/priority` followed by words that are no subcommand does the same. Where the project has no Priorities list, the command creates one before it adds the entry. **As the engineer stated it:** It creates an individual priority. A bare "/priority" with non-subcommand text does the same. If there is no underlying priorities item, then one is created.
+
 ---
 
 Authored by Scott Bellware on Thu Dec 3 2026 at 13:12:03 PT
 Changed by Scott Bellware on Thu Dec 3 2026 at 14:17:40 PT
+Changed by Scott Bellware on Thu Dec 3 2026 at 14:20:25 PT
