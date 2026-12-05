@@ -87,11 +87,15 @@ Trigger: When the operator types `/list` or `/lists`, or creates or changes an i
 
 **As the engineer later stated it:** In i1, change "collection" to "list"
 
+**As the engineer later stated it:** It needs to be a "Completed" list. The rules that control the display need to be updated so that completed entries are move to the Completed list.
+
+**As the engineer later stated it:** Yes, "/list complete"
+
 **A list is an item tagged `[list]` that holds entries in priority order.** It lives in `slasher/local/items/` and is an item in every way the the-items-directory-holds-one-file-per-item rule says: a file named with the ISO-8601-UTC prefix, a `# <title>`, a `**State:**` line, a `**Tags:**` line, and a provenance footer. Its body is a numbered list, and an entry's number is its priority, 1 first. Reorder the entries to change their priority.
 
 **An entry is one line of a list.** It is a title, and, where a record carries its work, an em dash and that record's path from the project root, in backticks. An entry may name no record. A list holds its own priority, so the items' `**Priority:**` lines play no part in it.
 
-**A `## Done` section below the entries holds the finished ones.** Each is numbered, most recently done first, and carries its done date in square brackets after its title, in the date format, as `[Tue Dec 1 2026]`. An entry moved to the Done section leaves the numbered entries above, and the entries below it move up.
+**A `## Completed` section below the entries holds the finished ones.** Each is numbered, most recently completed first, and carries its completion date in square brackets after its title, in the date format, as `[Tue Dec 1 2026]`. An entry moved to the Completed section leaves the numbered entries above, and the entries below it move up.
 
 ```
 # Checkout pages to write
@@ -103,7 +107,7 @@ Trigger: When the operator types `/list` or `/lists`, or creates or changes an i
 2. The receipt email
 3. The payment page — `slasher/local/items/2026-11-30T09-12-44Z-the-payment-page.md`
 
-## Done
+## Completed
 
 1. The shipping options [Tue Dec 1 2026] — `slasher/local/items/2026-11-28T16-02-10Z-the-shipping-options.md`
 
@@ -119,7 +123,7 @@ Authored by …
 1. A list starts Open.
 2. It concludes Completed when the operator says it is done. It does not conclude because it holds no entries.
 3. It takes the states every item that changes state takes: Deferred, Suspended, Discontinued, Obsolete, Superseded, and Abandoned.
-4. Write a log entry when a list is created and at each change of its state, as for any item. Adding, reordering, linking, or finishing an entry writes no log entry. The provenance footer records each of those changes.
+4. Write a log entry when a list is created and at each change of its state, as for any item. Adding, reordering, linking, or completing an entry writes no log entry. The provenance footer records each of those changes.
 
 ## The commands
 
@@ -131,7 +135,7 @@ Authored by …
 - **`/list move <n> to <m>`** moves entry *n* to position *m*, and the entries between them move up or down by one.
 - **`/list top <n>`** moves entry *n* to position 1.
 - **`/list link <n> <record>`** gives entry *n* the path of the record the words name. A path already there is replaced.
-- **`/list done <n> [<date>]`** moves entry *n* to the Done section, with the date given, or today's date where none is given.
+- **`/list complete <n> [<date>]`** moves entry *n* to the Completed section, with the date given, or today's date where none is given.
 - **`/lists`** lists the Open and Active lists.
 - **`/list help`** prints the LIST help. `/lists help` says that the command takes no `help`, names `/list help`, and does nothing more.
 
@@ -141,7 +145,7 @@ Authored by …
 
 1. The words name a list the way `/open` names a record: by its ordinal from the list of records printed last, as `i3`, by its file name prefix, by its path, or by words from its title.
 2. Where the words match one list, use it. Where they match more than one, ask which through the selection interface. Where they match none, say so, and change nothing.
-3. **The current list** is the list last printed, created, or changed in the session. `add`, `move`, `top`, `link`, and `done` act on it.
+3. **The current list** is the list last printed, created, or changed in the session. `add`, `move`, `top`, `link`, and `complete` act on it.
 4. Where there is no current list, ask which list is meant, through the selection interface, before acting.
 5. An entry is named by its number, as `3`, or by its number with the prefix `e`, as `e3`. The number is its position as the list now stands.
 
@@ -150,8 +154,8 @@ Authored by …
 **A list prints as its entries, not as a list of records.** The a-printed-list-of-records-is-formatted-as-a-table-or-as-a-list-of-rows rule's date and SHA columns do not reach it.
 
 1. Print the title, then a table of the entries: the entry's number with the prefix `e`, as `e1`, its title, and the `**State:**` of the record it names. An entry that names no record leaves the state empty.
-2. Under the heading *Done*, print the finished entries as a second table: the done date as the list holds it, as `Tue Dec 1 2026`, and the title.
-3. Where the list holds no entries, print *No entries.* in place of the first table. Where nothing is done, print no Done heading.
+2. Under the heading *Completed*, print the finished entries as a second table: the completion date as the list holds it, as `Tue Dec 1 2026`, and the title.
+3. Where the list holds no entries, print *No entries.* in place of the first table. Where no entry is completed, print no Completed heading.
 4. After each change to a list, print the list as it now stands.
 
 **`/lists` prints a table of the Open and Active lists**, oldest first: its ordinal, as `i2`, its short date, its title, and its state. Where there is none, print *No current list.*
@@ -1351,13 +1355,13 @@ Trigger: When the operator types `/priorities`, `/ps`, or `/priority`
 
 ## The commands
 
-- **`/priorities`** prints the Priorities list's entries, as `/list` prints a list, and leaves out the Done section. **`/ps`** is its shortcut alias.
+- **`/priorities`** prints the Priorities list's entries, as `/list` prints a list, and leaves out the Completed section. **`/ps`** is its shortcut alias.
 - **`/priority add <title> [at <n>]`** adds an entry, at the bottom or at position *n*. **`/priority new <title> [at <n>]`** does the same.
 - **`/priority <title>`**, where the first word is no subcommand, adds the words as an entry at the bottom, as `add` does, and asks nothing.
 - **`/priority move <n> to <m>`** moves entry *n* to position *m*.
 - **`/priority top <n>`** moves entry *n* to position 1.
 - **`/priority link <n> <record>`** gives entry *n* the path of the record the words name.
-- **`/priority done <n> [<date>]`** moves entry *n* to the Done section, with the date given, or today's.
+- **`/priority complete <n> [<date>]`** moves entry *n* to the Completed section, with the date given, or today's.
 - A bare **`/priority`** prints the Priorities list, as `/priorities` does.
 - **`/priority help`** prints the PRIORITY help. `/priorities help` and `/ps help` say that the command takes no `help`, name `/priority help`, and do nothing more.
 
@@ -1681,7 +1685,7 @@ Trigger: When creating an item, changing an item's state or content, or answerin
 17. The tag set is open.
 18. An item may carry several tags.
 19. Tags are the ordinary square-bracket tags every working-state artifact takes (see the a-record-may-be-categorized-with-square-bracket-tags rule).
-20. `[note]` and `[work]` mean what their rules say: the notes rule, and the work-item section below. `[list]` holds entries in priority order, with a Done section of the entries that are finished, under the a-list-is-an-item-that-holds-entries-in-priority-order rule.
+20. `[note]` and `[work]` mean what their rules say: the notes rule, and the work-item section below. `[list]` holds entries in priority order, with a Completed section of the entries that are finished, under the a-list-is-an-item-that-holds-entries-in-priority-order rule.
 21. Create an item as a kind by tagging it with the kind's name. A kind needs no description beyond its name. A kind this rule does not list is as good as one it does. An item created with no kind is tagged `[idea]`.
 22. `[idea]` is a thought proposed and not yet settled. An idea proposes something new. `[improvement]` is a proposed change to something that already exists, not yet settled, and concludes Realized when the change exists. `[correction]` is a proposed change that puts right something that exists and is wrong. It carries `[correction]`, `[work]`, and `[rework]` together, and concludes `Corrected` when the fix exists. An improvement changes something that is not wrong. `[rework]` is work to redo something already produced that turned out wrong, and carries `[rework]`, `[work]`, and `[correction]` together. Of the two, the first tag names which was asked for. `[design]` is settled direction, as dated Settled resolutions. `[plan]` is a sequence of work, as checkbox tasks stating behavior, with no code.
 23. `[aspiration]` is an outcome hoped for, written only where one was asked for. `[goal]` is an outcome the project means to reach, which other items serve, open until reached or given up.

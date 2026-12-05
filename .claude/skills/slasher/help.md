@@ -76,9 +76,9 @@ ITEMS
   /item new list.
 
 LIST
-  A list holds entries in priority order, with a Done section of the
-  entries that are finished. Each entry may name the record that carries
-  its work.
+  A list holds entries in priority order, with a Completed section of
+  the entries that are finished. Each entry may name the record that
+  carries its work.
 
   /list new <title>                Create a list
   /list <list>                     Print the list, and make it the current
@@ -89,8 +89,8 @@ LIST
   /list move <n> to <m>            Move entry n to position m
   /list top <n>                    Move entry n to the top
   /list link <n> <record>          Name the record that carries entry n
-  /list done <n> [<date>]          Move entry n to the Done section, with
-                                   the date given or today's
+  /list complete <n> [<date>]      Move entry n to the Completed section,
+                                   with the date given or today's
   /lists                           List the Open and Active lists
   /list help                       Print this command's help
 
@@ -98,8 +98,8 @@ PRIORITY
   These commands act on the Priorities list without naming it. The
   Priorities list is the list tagged [priorities-list].
 
-  /priorities, /ps                 Print the priorities, without the Done
-                                   section
+  /priorities, /ps                 Print the priorities, without the
+                                   Completed section
   /priority add <title> [at <n>]   Add an entry, at the bottom or at
                                    position n
   /priority <title>                Add an entry at the bottom, as
@@ -108,8 +108,8 @@ PRIORITY
   /priority move <n> to <m>        Move entry n to position m
   /priority top <n>                Move entry n to the top
   /priority link <n> <record>      Name the record that carries entry n
-  /priority done <n> [<date>]      Move entry n to the Done section, with
-                                   the date given or today's
+  /priority complete <n> [<date>]  Move entry n to the Completed section,
+                                   with the date given or today's
   /priority help                   Print this command's help
 
 FEATURES

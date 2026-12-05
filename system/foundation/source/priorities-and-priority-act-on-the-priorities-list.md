@@ -12,13 +12,13 @@
 
 ## The commands
 
-- **`/priorities`** prints the Priorities list's entries, as `/list` prints a list, and leaves out the Done section. **`/ps`** is its shortcut alias.
+- **`/priorities`** prints the Priorities list's entries, as `/list` prints a list, and leaves out the Completed section. **`/ps`** is its shortcut alias.
 - **`/priority add <title> [at <n>]`** adds an entry, at the bottom or at position *n*. **`/priority new <title> [at <n>]`** does the same.
 - **`/priority <title>`**, where the first word is no subcommand, adds the words as an entry at the bottom, as `add` does, and asks nothing.
 - **`/priority move <n> to <m>`** moves entry *n* to position *m*.
 - **`/priority top <n>`** moves entry *n* to position 1.
 - **`/priority link <n> <record>`** gives entry *n* the path of the record the words name.
-- **`/priority done <n> [<date>]`** moves entry *n* to the Done section, with the date given, or today's.
+- **`/priority complete <n> [<date>]`** moves entry *n* to the Completed section, with the date given, or today's.
 - A bare **`/priority`** prints the Priorities list, as `/priorities` does.
 - **`/priority help`** prints the PRIORITY help. `/priorities help` and `/ps help` say that the command takes no `help`, name `/priority help`, and do nothing more.
 
@@ -41,6 +41,10 @@ Before acting, find the list, in this order:
 
 **How to apply:** on `/priorities`, `/ps`, or `/priority`, find the Priorities list by its tag, or as the steps above say, then act on it as the `/list` subcommand of the same name does.
 
+## History
+
+Until Sat Dec 5 2026 `/priority done <n>` moved an entry to the list's Done section, which `/priorities` left out. The list rule now names the section *Completed* and its subcommand `complete`, and this rule follows it.
+
 Related:
 
 - the a-list-is-an-item-that-holds-entries-in-priority-order rule — the list, its entries, and how it prints
@@ -50,3 +54,4 @@ Related:
 ---
 
 Authored by Scott Bellware on Thu Dec 3 2026 at 14:27:06 PT
+Changed by Scott Bellware on Sat Dec 5 2026 at 09:17:35 PT
