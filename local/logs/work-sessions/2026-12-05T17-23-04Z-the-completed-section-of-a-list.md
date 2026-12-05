@@ -1,6 +1,6 @@
 # Work Session — The Completed section of a list
 
-This work session started with a change of wording in the heading `/current` prints above the progressions. It turned to the section of a list that holds its finished entries, which was named *Done*. The engineer recorded a work item to name it *Completed*, settled the two questions it left open, and had it built unattended. The section was named Completed in the rules, the commands, and the installer. The work session ended with a second work item built unattended: a query of the priorities creates no Priorities list.
+This work session started with a change of wording in the heading `/current` prints above the progressions. It turned to the section of a list that holds its finished entries, which was named *Done*. The engineer recorded a work item to name it *Completed*, settled the two questions it left open, and had it built unattended. The section was named Completed in the rules, the commands, and the installer. A second work item followed: a query of the priorities creates no Priorities list. The work session ended with a third: `/brainstorm into <record>` writes a brainstorm into a record that already exists.
 
 This is the communicable record of the work session, its guided tour. The durable records it points to are the source of truth.
 
@@ -39,12 +39,19 @@ The engineer asked for i3 to be done unattended, and accepted the agent's plan. 
 
 - **query** — of the priorities, a command that prints the Priorities list and changes nothing: `/priorities`, `/ps`, or a bare `/priority`.
 
+## 6. Brainstorming into a record
+
+Asked to explain i1, which held only the words *An argument to "/brainstorm [<record>]"*, the agent named four open questions. The engineer settled them: the record follows the keyword `into`, the points go at the end of the record's body, the record may be an item or a progression record, and `into` takes no kind. The settled resolutions are on the item `2026-12-03T03-22-00Z-an-argument-to-brainstorm-names-a-record`.
+
+The engineer asked for i1 to be done unattended, and accepted the agent's plan. The agent decided the rest: a record that has concluded is not named, the points sit under a heading `## Brainstorm, <date>`, the record keeps its state and takes no log entry, and `into` takes no text. The rule's shortened text was checked by a fresh lister and checker, repaired in three places, and re-checked with every instruction kept. The progression is `2026-12-05T17-56-13Z-brainstorm-into`, merged to `master`.
+
 ## Takeaways
 
 - A list's finished entries sit in a Completed section, the word a work item concludes with.
 - A change to a norm that records already written carry is a migration, and in a Slasher project the installer carries it out.
 - Quoting the engineer in a package rule leaves out the name of a Slasher project.
 - A command that only prints a record does not create it.
+- A keyword tells a record apart from free text where both can follow a command.
 
 ## Glossary
 
@@ -53,10 +60,10 @@ The engineer asked for i3 to be done unattended, and accepted the agent's plan. 
 
 ## Where the durable records live
 
-- Rules: the a-list-is-an-item-that-holds-entries-in-priority-order rule, the priorities-and-priority-act-on-the-priorities-list rule, the the-items-directory-holds-one-file-per-item rule, and the a-printed-list-of-records-is-formatted-as-a-table-or-as-a-list-of-rows rule, in `foundation`.
+- Rules: the a-list-is-an-item-that-holds-entries-in-priority-order rule, the priorities-and-priority-act-on-the-priorities-list rule, the the-items-directory-holds-one-file-per-item rule, the a-printed-list-of-records-is-formatted-as-a-table-or-as-a-list-of-rows rule, and the brainstorming-records-points-as-they-are-said-and-organizes-them-at-the-end rule, in `foundation`.
 - Vocabulary: *list*, in `foundation`'s vocabulary.
-- Items: `2026-12-05T05-39-40Z-action-lists-have-a-completed-list-not-a-done-list`, `2026-12-05T17-08-52Z-querying-priorities-creates-no-list`.
-- Progressions: `2026-12-05T17-16-58Z-completed-list`, `2026-12-05T17-29-20Z-priorities-query`.
+- Items: `2026-12-03T03-22-00Z-an-argument-to-brainstorm-names-a-record`, `2026-12-05T05-39-40Z-action-lists-have-a-completed-list-not-a-done-list`, `2026-12-05T17-08-52Z-querying-priorities-creates-no-list`.
+- Progressions: `2026-12-05T17-16-58Z-completed-list`, `2026-12-05T17-29-20Z-priorities-query`, `2026-12-05T17-56-13Z-brainstorm-into`.
 - Migration: `2026-12-05T17-17-18Z-list-done-sections-become-completed`.
 - Loop record: `2026-12-05T17-20-04Z-completed-list`.
 - Code: `system/foundation/install.sh`, and the test `test/automated/install-list-completed.sh`.
@@ -66,3 +73,4 @@ The engineer asked for i3 to be done unattended, and accepted the agent's plan. 
 
 Authored by Scott Bellware on Sat Dec 5 2026 at 09:23:04 PT
 Changed by Scott Bellware on Sat Dec 5 2026 at 09:38:04 PT
+Changed by Scott Bellware on Sat Dec 5 2026 at 10:04:52 PT
