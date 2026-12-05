@@ -8,8 +8,10 @@
 ## Settled
 
 - **2026-12-05** — The `/list done` subcommand is renamed `/list complete`, to match the Completed section. Decided by the engineer.
+- **2026-12-05** — Lists already written with a `## Done` section are changed to the `## Completed` heading, as a migration, planned in a migration record. Decided by the engineer.
 
 ---
 
 Authored by Scott Bellware on Fri Dec 4 2026 at 21:39:40 PT
 Changed by Scott Bellware on Sat Dec 5 2026 at 09:05:20 PT
+Changed by Scott Bellware on Sat Dec 5 2026 at 09:07:26 PT
