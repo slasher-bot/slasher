@@ -12,7 +12,7 @@ Realizes the work item `2026-12-03T03-22-00Z-an-argument-to-brainstorm-names-a-r
 
 ## State
 
-- **State:** Active
+- **State:** Completed
 
 ## Setup
 
@@ -38,13 +38,23 @@ Realizes the work item `2026-12-03T03-22-00Z-an-argument-to-brainstorm-names-a-r
 9. Compile, rebuild the plugin, and run the automated tests. Commit each step on the branch.
 10. Conclude the implementation Completed, and conclude the item Completed. The merge to `master` and the branch deletion wait for the engineer's selection.
 
+## What happened
+
+- The brainstorming rule states `/brainstorm into <record>`: the destination is an item or a progression record that has not concluded, named as `/open` names a record. At the end, the reframed points and the operator's words are added at the end of its body, under `## Brainstorm, <date>`. The record keeps its state and takes no log entry. A resumed brainstorm adds its next version after the earlier one.
+- `/brainstorm` and its help name `into <record>`.
+- The rule's compressed text took five points. A fresh lister found 75 directives. A fresh checker found 71 kept, 4 less precise, and 0 lost, and three repairs followed. A fresh re-check found all 75 kept.
+- The design decisions made during the work are on the item, as a Settled resolution.
+- No script changed, so no test was written. The automated tests pass: 162.
+
 ## Confirmations
 
 - **2026-12-05** — Plan: Accept, selected by the engineer.
 - **2026-12-05** — Participation: Unattended, stated by the engineer in the request. No participation question was asked.
 - **2026-12-05** — Working location: Branch only, selected by the agent. The branch keeps the partial work off `master`, and no other work runs alongside to need a worktree.
+- **2026-12-05** — Conclusion: Completed, as the accepted plan states. The work has no forecast, so no verdict question was asked.
 
 ---
 
 Authored by Scott Bellware on Sat Dec 5 2026 at 09:56:13 PT
 Changed by Scott Bellware on Sat Dec 5 2026 at 09:57:51 PT
+Changed by Scott Bellware on Sat Dec 5 2026 at 10:01:33 PT
