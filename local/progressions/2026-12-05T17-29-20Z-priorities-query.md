@@ -12,7 +12,7 @@ Realizes the work item `2026-12-05T17-08-52Z-querying-priorities-creates-no-list
 
 ## State
 
-- **State:** Active
+- **State:** Completed
 
 ## Setup
 
@@ -34,13 +34,23 @@ Realizes the work item `2026-12-05T17-08-52Z-querying-priorities-creates-no-list
 5. Compile, rebuild the plugin, and run the automated tests. Commit each step on the branch.
 6. Conclude the implementation Completed, and conclude the item Completed. The merge to `master` and the branch deletion wait for the engineer's selection.
 
+## What happened
+
+- The priorities-and-priority-act-on-the-priorities-list rule names a query: `/priorities`, `/ps`, or a bare `/priority`. Where no list backs a query, it prints *There are no recorded priorities.* and creates nothing. A command that changes the list still creates it.
+- Where lists titled *Priorities* carry no tag, a query still asks which to use, and offers no new list. Where the operator declines them, it prints the same line.
+- No command, help text, or script changed, since the commands load the rule and follow it.
+- The design decisions made during the work are on the item, as a Settled resolution.
+- The automated tests pass: 162.
+
 ## Confirmations
 
 - **2026-12-05** — Plan: Accept, selected by the engineer.
 - **2026-12-05** — Participation: Unattended, stated by the engineer in the request. No participation question was asked.
 - **2026-12-05** — Working location: Branch only, selected by the agent. The branch keeps the partial work off `master`, and no other work runs alongside to need a worktree.
+- **2026-12-05** — Conclusion: Completed, as the accepted plan states. The work has no forecast, so no verdict question was asked.
 
 ---
 
 Authored by Scott Bellware on Sat Dec 5 2026 at 09:29:20 PT
 Changed by Scott Bellware on Sat Dec 5 2026 at 09:30:49 PT
+Changed by Scott Bellware on Sat Dec 5 2026 at 09:32:05 PT
