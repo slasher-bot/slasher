@@ -19,6 +19,7 @@ Realizes the work item `2026-12-05T17-08-52Z-querying-priorities-creates-no-list
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
 - **Progression branch:** `implementation/priorities-query`
+- **Base:** `689b31c8`, from `master`
 - **Working location:** the branch only. This working tree switches to it, and back at the conclusion.
 - **Participation:** unattended
 - **Forecast:** none given.
@@ -42,3 +43,4 @@ Realizes the work item `2026-12-05T17-08-52Z-querying-priorities-creates-no-list
 ---
 
 Authored by Scott Bellware on Sat Dec 5 2026 at 09:29:20 PT
+Changed by Scott Bellware on Sat Dec 5 2026 at 09:30:49 PT
