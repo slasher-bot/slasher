@@ -1,9 +1,11 @@
 # An argument to `/brainstorm` names a record
 
-**State:** Open
+**State:** Progression
 **Tags:** [work]
 
 **As the engineer stated it:** An argument to "/brainstorm [<record>]"
+
+**Progression:** `2026-12-05T17-56-13Z-brainstorm-into`, the implementation that builds it.
 
 ## Settled
 
@@ -16,3 +18,4 @@
 
 Authored by Scott Bellware on Wed Dec 2 2026 at 19:22:00 PT
 Changed by Scott Bellware on Sat Dec 5 2026 at 09:46:56 PT
+Changed by Scott Bellware on Sat Dec 5 2026 at 09:56:13 PT
