@@ -19,6 +19,7 @@ Realizes the work item `2026-12-05T05-39-40Z-action-lists-have-a-completed-list-
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
 - **Progression branch:** `implementation/completed-list`
+- **Base:** `aaeee359`, from `master`
 - **Working location:** the branch only. This working tree switches to it, and back at the conclusion.
 - **Participation:** unattended
 - **Forecast:** none given.
@@ -45,3 +46,4 @@ Realizes the work item `2026-12-05T05-39-40Z-action-lists-have-a-completed-list-
 ---
 
 Authored by Scott Bellware on Sat Dec 5 2026 at 09:16:58 PT
+Changed by Scott Bellware on Sat Dec 5 2026 at 09:17:18 PT
