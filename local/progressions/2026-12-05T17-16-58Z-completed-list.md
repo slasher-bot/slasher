@@ -12,7 +12,7 @@ Realizes the work item `2026-12-05T05-39-40Z-action-lists-have-a-completed-list-
 
 ## State
 
-- **State:** Active
+- **State:** Completed
 
 ## Setup
 
@@ -37,13 +37,26 @@ Realizes the work item `2026-12-05T05-39-40Z-action-lists-have-a-completed-list-
 8. Compile, rebuild the plugin, and run the automated tests. Commit each step on the branch.
 9. Conclude the implementation Completed, and conclude the item Completed. The merge to `master` and the branch deletion wait for the engineer's selection.
 
+## What happened
+
+- The list rule names a list's `## Completed` section and its *Completed* heading, and `/list complete <n>` moves an entry there. The priorities rule names `/priority complete <n>`, and `/priorities` leaves out the Completed section.
+- The items rule and the `foundation` vocabulary name the Completed section.
+- The list, priority, priorities, and ps commands, their help, their command table rows, and the root `README.md`'s `/list` row name the Completed section and the `complete` subcommand.
+- The list rule quotes the engineer's words from the item, leaving out the sentences that name a Slasher project, which a package rule does not name.
+- `install.sh` changes the `## Done` heading of each list in a project to `## Completed`, tested by `install-list-completed.sh`. The loop record is `2026-12-05T17-20-04Z-completed-list`.
+- The migration record is `2026-12-05T17-17-18Z-list-done-sections-become-completed`.
+- The design decisions made during the work are on the item, as a Settled resolution.
+- The automated tests pass: 162.
+
 ## Confirmations
 
 - **2026-12-05** — Plan: Accept, selected by the engineer.
 - **2026-12-05** — Participation: Unattended, stated by the engineer in the request. No participation question was asked.
 - **2026-12-05** — Working location: Branch only, selected by the agent. The branch keeps the partial work off `master`, and no other work runs alongside to need a worktree.
+- **2026-12-05** — Conclusion: Completed, as the accepted plan states. The work has no forecast, so no verdict question was asked.
 
 ---
 
 Authored by Scott Bellware on Sat Dec 5 2026 at 09:16:58 PT
 Changed by Scott Bellware on Sat Dec 5 2026 at 09:17:18 PT
+Changed by Scott Bellware on Sat Dec 5 2026 at 09:21:25 PT

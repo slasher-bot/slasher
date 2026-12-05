@@ -17,7 +17,14 @@ This migration changes the `## Done` section of each list to `## Completed`, in 
 ## What is true in between
 
 Until a Slasher project's packages are refreshed, its lists keep their `## Done` sections, and its rules name Done. After the refresh, the installer changes the headings in the same run that brings the new rules. No content is duplicated or unavailable.
+## What happened
+
+1. The list rule, the priorities rule, the items rule, and the `foundation` vocabulary name the Completed section, and `/list complete` and `/priority complete`.
+2. The commands, their help, their command table rows, and the root `README.md`'s `/list` row match the rules.
+3. `install.sh` changes a list's `## Done` heading to `## Completed`, tested by `install-list-completed.sh`.
+4. No list in this repository needed to change.
 
 ---
 
 Authored by Scott Bellware on Sat Dec 5 2026 at 09:17:18 PT
+Changed by Scott Bellware on Sat Dec 5 2026 at 09:21:25 PT
