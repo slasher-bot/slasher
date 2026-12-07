@@ -24,7 +24,7 @@ control_start_text() {
 
 Slasher: Human in the Loop Harness
 
-The operator decides. The agent generates. Humanity rules.
+The operator decides. The agent generates. The human rules.
 
 Copyright © 2026 Scott Bellware
 Eventide Common Interest License
