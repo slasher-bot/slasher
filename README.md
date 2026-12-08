@@ -4,7 +4,7 @@
 
 The engineer decides. The agent generates. The human rules.
 
-The engineer sets the agent's autonomy and can change it at any point. The engineer can take over or hand the work to the agent entirely, and everything in-between. The agent knows where the decisions are, states its plan and approach, as well as its confidence to work unattended, and waits for the engineer's decision. As the engineer gets more confident, and the agent is exposed to more exemplary work, the engineer can give the agent more autonomy.
+The engineer sets the agent's autonomy and can change it at any point. The engineer can take over or hand the work to the agent entirely, and everything in-between. The agent knows where the decisions are, states its plan and approach, as well as its confidence to work unattended, and waits for the engineer's decision. As the agent gets more exposure to exemplary work and the engineer gets more comfortable with the agent's decisions, the engineer can give the agent more autonomy. At every step, the engineer can pull back on the reins or give the agent more free rein.
 
 Decisions and moves are logged automatically by the agent, producing a wealth of event data and contextual data about how the work is done. Slasher provides support for engineer's logs or journals, for teams that are familiar with work logging, and even provides private journal entries.
 
