@@ -4,7 +4,11 @@
 
 The engineer decides. The agent generates. The human rules.
 
-Where there is ambiguity, the agent gives the engineer options, including the option to take over.
+The engineer sets the agent's autonomy and can change it at any point, from taking over to handing the work to the agent entirely. The agent knows where the decisions are, states its plan and approach, as well as its confidence to work unattended, and waits for the engineer's decision.
+
+Decisions and moves are logged automatically by the agent, producing a wealth of event data and contextual data about how the work is done. Slasher provides support for engineer's logs or journals, for teams that are familiar with work logging, and even provides private journal entries.
+
+Slasher supports an evidence-based process, but doesn't require it or force it on an engineer. In fact, an engineer can choose a rigorous test-driven approach for some work, and a totally free-form approach for other work. It's the engineer's choice.
 
 ## What Slasher Offers
 
