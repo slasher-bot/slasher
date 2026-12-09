@@ -4,11 +4,15 @@
 
 The engineer decides. The agent generates. The human rules.
 
+Slasher isn't mainly about code generation. It shapes the flow of work from idea through implementation, attended or unattended, and gathers the facts and thoughts around it. Beyond coding, it provides tools for organizing work, brainstorming, communication, prose editing, and journaling.
+
 The engineer sets the agent's autonomy and can change it at any point. The engineer can take over or hand the work to the agent entirely, and everything in-between. The agent knows where the decisions are, states its plan and approach, as well as its confidence to work unattended, and waits for the engineer's decision. As the agent gets more exposure to exemplary work and the engineer gets more comfortable with the agent's decisions, the engineer can give the agent more autonomy. At every step, the engineer can pull back on the reins or give the agent more free rein.
 
 Decisions and moves are logged automatically by the agent, producing a wealth of event data and contextual data about how the work is done. Slasher provides support for engineer's logs or journals, for teams that are familiar with work logging, and even provides private journal entries.
 
-Slasher supports an evidence-based process, but doesn't require it or force it on an engineer. An engineer can choose a rigorous test-driven approach for some work, and a totally free-form approach for other work. It's the engineer's choice.
+Slasher supports an evidence-based process, but doesn't require it or force it on an engineer. An engineer can choose a rigorous test-driven approach for some work, and a totally free-form approach for other work. It's the engineer's choice. Slasher's most opinionated feature, Design By Efferent, is an agent-involved variant of test-driven development. It's opt-in, and it can be deactivated.
+
+Slasher's rules are written in prose, and a project can adjust or override them with local rules of its own. The tools Slasher uses to optimize its own rules before release also work on a project's local rules, to shrink their context load.
 
 ## What Slasher Offers
 
