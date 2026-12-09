@@ -14,6 +14,8 @@ Slasher supports an evidence-based process, but doesn't require it or force it o
 
 Slasher's rules are written in prose, and a project can adjust or override them with local rules of its own. The tools Slasher uses to optimize its own rules before release also work on a project's local rules, to shrink their context load.
 
+Slasher's most opinionated feature is its agent-involved variant of test-driven development: Design By Efferent. But it's opt-in, and it can be deactivated, or adjusted with local rules, which are stored in prose. The tools that Slasher uses to optimize its own rules before release can also be used on your local rules to shrink their context load.
+
 ## What Slasher Offers
 
 - **Rules that direct the agent's behavior.** Rules are written in prose, one rule per file. Most are pre-loaded at the start of every session. The rest load on demand, at the moment the agent takes the act they govern, such as writing a commit message.
