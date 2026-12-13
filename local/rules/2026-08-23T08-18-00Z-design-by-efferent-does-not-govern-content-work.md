@@ -6,9 +6,9 @@
 
 ## Code in this project is held to it less strictly
 
-**Design By Efferent applies less strictly to the code of Slasher itself than to a consuming project's code.** The hinges still run for this project's scripts, but where a hinge's ceremony would cost more than the decision is worth here, the engineer may set it aside, and the agent does not hold the work to it. A consuming project is held to the method in full.
+**Design By Efferent applies less strictly to the code of Slasher itself than to a consuming project's code.** The hinges still run for this project's scripts, but where a hinge's ceremony would cost more than the decision is worth here, the operator may set it aside, and the agent does not hold the work to it. A consuming project is held to the method in full.
 
-**As the engineer stated it:** Design by efferent doesn't apply as strictly to the work on Slasher itself. It applies more to consuming projects.
+**As the operator stated it:** Design by efferent doesn't apply as strictly to the work on Slasher itself. It applies more to consuming projects.
 
 ## Why a rule and not a mechanism
 
@@ -20,7 +20,7 @@
 
 **Two items would make it unnecessary**, and both are now settled:
 
-- *Design By Efferent is an `ext/` package* — if DBE leaves the default distribution, a content project does not install it, and nothing has to say it does not govern. **Abandoned 2026-08-25**, the engineer being undecided whether the core of Slasher should be without the method. **That question was settled later the same day: the core keeps the method.** So this item will not retire the rule, and the abandonment is now a decision rather than a deferral.
+- *Design By Efferent is an `ext/` package* — if DBE leaves the default distribution, a content project does not install it, and nothing has to say it does not govern. **Abandoned 2026-08-25**, the operator being undecided whether the core of Slasher should be without the method. **That question was settled later the same day: the core keeps the method.** So this item will not retire the rule, and the abandonment is now a decision rather than a deferral.
 - *A content project does not start with Design By Efferent active* — the parked question this rule answers with a rule rather than a mechanism. **Realized 2026-08-25** by the `content` package set and the package-set declaration.
 
 **Neither settlement retires this rule, and the reason is which project each reaches.** They settle what a **content project** installs and activates. This rule governs content work **in this repository**, where the `default` set holds design-by-efferent and it is active. The retirement condition below was written loosely, and this is what it missed.
@@ -37,9 +37,9 @@
 
 **Why:** DBE's five hinges are a design method for a unit of code. An article has no actuation, no observation of an effect, and no controls. Running the loop over prose would be the ceremony the method exists to discontinue, reached from the other side — form performed where the thing it is for is absent.
 
-The method's spine is not code-specific: the engineer decides where a decision bears weight and the agent generates the rest. Whether that half has a content equivalent is an open question and this rule does not answer it.
+The method's spine is not code-specific: the operator decides where a decision bears weight and the agent generates the rest. Whether that half has a content equivalent is an open question and this rule does not answer it.
 
-**How to apply:** when the work is content, write it. Do not put the five hinges to the engineer, do not open a loop record, and do not ask attended or unattended.
+**How to apply:** when the work is content, write it. Do not put the five hinges to the operator, do not open a loop record, and do not ask attended or unattended.
 
 Where a piece of work is both — a rule that governs content, a script that builds a site — DBE governs the code half and this rule reaches the prose. Suspend this rule and log it if this repository declares a set that leaves the method out, or if the core question is answered the other way.
 
@@ -51,12 +51,12 @@ Where a piece of work is both — a rule that governs content, a script that bui
 2. Writing the scripts and rules that govern content is not content work. Design By Efferent governs it.
 3. When the work is content, write it.
 4. Do not run content work through the five hinges: actuation, observation, controls, implementation, and naming.
-5. Do not put the five hinges to the engineer, do not open a loop record, settle no actuation before the work, and do not ask attended or unattended.
+5. Do not put the five hinges to the operator, do not open a loop record, settle no actuation before the work, and do not ask attended or unattended.
 6. Where a piece of work is both, such as a rule that governs content or a script that builds a site, Design By Efferent governs the code half and this rule reaches the prose.
 
 ## Code in this project
 
-1. Design By Efferent applies less strictly to Slasher's own code than to a consuming project's. The engineer may set a hinge's ceremony aside here. A consuming project is held to the method in full.
+1. Design By Efferent applies less strictly to Slasher's own code than to a consuming project's. The operator may set a hinge's ceremony aside here. A consuming project is held to the method in full.
 
 ## The package stays active
 
@@ -108,3 +108,4 @@ Changed by Scott Bellware on Thu Oct 29 2026 at 11:02:45 PT
 Changed by Scott Bellware on Fri Nov 6 2026 at 20:47:18 PT
 Changed by Scott Bellware on Tue Nov 10 2026 at 18:57:51 PT
 Changed by Scott Bellware on Sat Nov 14 2026 at 16:42:17 PT
+Changed by Scott Bellware on Sun Dec 13 2026 at 13:47:23 PT

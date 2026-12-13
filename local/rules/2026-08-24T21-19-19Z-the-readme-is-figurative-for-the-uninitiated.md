@@ -2,7 +2,7 @@
 
 **This project's `README.md` is outward-facing prose.** Its reader has not read Slasher's rules, does not hold its vocabulary, and is deciding whether the system is worth their attention. **It is written for that reader**, and it reaches for a figure where a figure is what lands.
 
-**As the engineer stated it:** the README is often figurative — explaining to the uninitiated. That's why it can sometimes appear to contradict Waytide's rules.
+**As the operator stated it:** the README is often figurative — explaining to the uninitiated. That's why it can sometimes appear to contradict Waytide's rules.
 
 **So an apparent contradiction with a rule is not a defect there**, and it is not reported as one.
 
@@ -12,7 +12,7 @@
 
 **It does not reach a rule file, a record, a commit message, an artifact under `local/`, or the agent's answers.** Those are read by someone who has the vocabulary, or who is about to be bound by it, and the `language` package governs them unchanged.
 
-**A package's own `README.md` is not settled here.** Each is read by an engineer choosing whether to install that package, which is the same position, and each is also the package's own summary of its rules. This rule was written for the root document and does not claim the others.
+**A package's own `README.md` is not settled here.** Each is read by an operator choosing whether to install that package, which is the same position, and each is also the package's own summary of its rules. This rule was written for the root document and does not claim the others.
 
 ## What is deliberately given up
 
@@ -30,7 +30,7 @@
 
 **Why:** the terminology is the conveyable output of this work, and a reader who does not have it yet cannot be conveyed to in it. A README written strictly to the vocabulary would define its terms before it could describe anything, which puts the cost of the whole glossary in front of the first paragraph. The reader has not decided to pay it, and that decision is what the README is for.
 
-The rule exists because the alternative is an agent auditing the README against binding prose every time it reads one, and reporting the same findings the engineer has already declined. That happened, which is what occasioned this.
+The rule exists because the alternative is an agent auditing the README against binding prose every time it reads one, and reporting the same findings the operator has already declined. That happened, which is what occasioned this.
 
 **How to apply:** write the root `README.md` for a reader who holds none of Slasher's terms. Use a figure where it explains better than the exact word does.
 
@@ -85,3 +85,4 @@ Changed by Scott Bellware on Tue Oct 27 2026 at 13:33:49 PT
 Changed by Scott Bellware on Tue Oct 27 2026 at 13:39:53 PT
 Changed by Scott Bellware on Thu Oct 29 2026 at 11:02:45 PT
 Changed by Scott Bellware on Fri Nov 6 2026 at 20:47:18 PT
+Changed by Scott Bellware on Sun Dec 13 2026 at 13:47:23 PT

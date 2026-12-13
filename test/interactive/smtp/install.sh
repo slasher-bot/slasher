@@ -5,7 +5,7 @@
 #
 #   test/interactive/smtp/install.sh
 #
-# Run from the repository root. The engineer runs it, since it fetches every
+# Run from the repository root. The operator runs it, since it fetches every
 # package from its published repository over the network.
 set -e
 

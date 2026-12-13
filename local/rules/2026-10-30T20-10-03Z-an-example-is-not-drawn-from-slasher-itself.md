@@ -2,11 +2,11 @@
 
 **An example in help text, documentation, or an explanation is drawn from some other project, never from Slasher's own work.** A branch named for a Slasher feature, or a record from this repository, explains the system by pointing at the system. A reader then has to tell the thing being described from the example describing it.
 
-**As the engineer stated it:** avoid using Waytide's own scenarios for examples. Self-referential examples are confusing.
+**As the operator stated it:** avoid using Waytide's own scenarios for examples. Self-referential examples are confusing.
 
 **Every example is drawn from one ordinary software project: a checkout, with a cart, a payment, and a receipt.** It is understood without knowing anything about Slasher, and one project used everywhere means the reader learns it once.
 
-**As the engineer stated it:** use the checkout, etc example for all examples.
+**As the operator stated it:** use the checkout, etc example for all examples.
 
 **What this does not reach.** A record of Slasher's own work names that work, because it is the record's subject and not an example. A log entry, an item, or a progression record about Slasher is not an example of anything.
 
@@ -31,3 +31,4 @@ Until Fri Oct 30 2026 this rule offered an upload with retries beside the checko
 Authored by Scott Bellware on Fri Oct 30 2026 at 13:10:03 PT
 Changed by Scott Bellware on Fri Oct 30 2026 at 13:17:48 PT
 Changed by Scott Bellware on Fri Nov 6 2026 at 20:47:18 PT
+Changed by Scott Bellware on Sun Dec 13 2026 at 13:47:23 PT

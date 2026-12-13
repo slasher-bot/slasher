@@ -12,11 +12,11 @@
 
 **As the writer later stated it:** Make "/a" an alias of "/prose accept", and make "/r" an alias of "/prose reject"
 
-**As the engineer later stated it:** Add "/le" as an alias for "/prose line-edit"
+**As the operator later stated it:** Add "/le" as an alias for "/prose line-edit"
 
-**As the engineer later stated it:** Create a new shortcut "/n" for "/line-edit next" in the prose
+**As the operator later stated it:** Create a new shortcut "/n" for "/line-edit next" in the prose
 
-**As the engineer later stated it:** Replace "/n" with "/>"
+**As the operator later stated it:** Replace "/n" with "/>"
 
 **`/prose` reviews content.** Content is prose written for people to read, such as a page, a README, an article, or a draft in the chat. Every subcommand judges it by the content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence rule.
 
@@ -70,3 +70,4 @@ Changed by Scott Bellware on Sun Nov 29 2026 at 10:08:08 PT
 Changed by Scott Bellware on Mon Nov 30 2026 at 22:31:07 PT
 Changed by Scott Bellware on Mon Nov 30 2026 at 22:48:49 PT
 Changed by Scott Bellware on Wed Dec 2 2026 at 12:26:42 PT
+Changed by Scott Bellware on Sun Dec 13 2026 at 13:47:23 PT

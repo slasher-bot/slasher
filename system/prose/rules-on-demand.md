@@ -49,13 +49,13 @@ Trigger: When the writer types `/prose line-edit`, `/line-edit`, `/le`, or `/>`,
 
 **As the writer later stated it:** Change "/prose edit" to "/prose line-edit". Asked what becomes of the short form `/edit`, the writer selected *Rename to /line-edit*.
 
-**As the engineer later stated it:** When doing a line-edit, show the total number of paragraphs as well as the current paragraph number. Asked for the form, the engineer gave `p4 of 12`.
+**As the operator later stated it:** When doing a line-edit, show the total number of paragraphs as well as the current paragraph number. Asked for the form, the operator gave `p4 of 12`.
 
-**As the engineer later stated it:** Add "/le" as an alias for "/prose line-edit"
+**As the operator later stated it:** Add "/le" as an alias for "/prose line-edit"
 
-**As the engineer later stated it:** Create a new shortcut "/n" for "/line-edit next" in the prose
+**As the operator later stated it:** Create a new shortcut "/n" for "/line-edit next" in the prose
 
-**As the engineer later stated it:** Replace "/n" with "/>"
+**As the operator later stated it:** Replace "/n" with "/>"
 
 **The walk starts by numbering the paragraphs and their sentences.** Read the content whole, for its arc, its tone, and its intent. Number its paragraphs p1, p2, p3, and so on. A heading, a blockquote, and a code block each count as a paragraph where it stands on its own lines. Number the sentences of each paragraph s1, s2, s3, and so on, from 1 in each paragraph. A sentence is named by its paragraph and its number, as p4 s2. Say how many paragraphs there are, then show p1.
 
@@ -126,11 +126,11 @@ Trigger: When the writer types `/prose`, `/line-edit`, `/le`, `/>`, `/review`, `
 
 **As the writer later stated it:** Make "/a" an alias of "/prose accept", and make "/r" an alias of "/prose reject"
 
-**As the engineer later stated it:** Add "/le" as an alias for "/prose line-edit"
+**As the operator later stated it:** Add "/le" as an alias for "/prose line-edit"
 
-**As the engineer later stated it:** Create a new shortcut "/n" for "/line-edit next" in the prose
+**As the operator later stated it:** Create a new shortcut "/n" for "/line-edit next" in the prose
 
-**As the engineer later stated it:** Replace "/n" with "/>"
+**As the operator later stated it:** Replace "/n" with "/>"
 
 **`/prose` reviews content.** Content is prose written for people to read, such as a page, a README, an article, or a draft in the chat. Every subcommand judges it by the content-is-judged-by-named-criteria-for-each-paragraph-and-each-sentence rule.
 

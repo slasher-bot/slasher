@@ -8,7 +8,7 @@ The rule packages live at the top level of `system/`: `system/foundation/`, `sys
 
 Read `system/foundation/` first. It defines the system. The rules override default behavior where they conflict. Explicit user instructions still win.
 
-**The session-start notice is printed by the harness, not by you — do not print one.** A `SessionStart` hook in the Slasher plugin, `.claude/skills/slasher/`, runs `system/foundation/session-start.sh`. It prints the startup display ahead of the notice. `compile.sh` assembles the plugin here, and `.claude/settings.json` carries only the status line. That script reads the package directories actually present and emits the `Slasher installed at system/ — N packages: …` notice. The startup display's last line, after it, tells the engineer the rules load on the first prompt, or to type `/load`, the skill of the `load rules` command. That command asks for the read instruction the hook carries to be acted on now.
+**The session-start notice is printed by the harness, not by you — do not print one.** A `SessionStart` hook in the Slasher plugin, `.claude/skills/slasher/`, runs `system/foundation/session-start.sh`. It prints the startup display ahead of the notice. `compile.sh` assembles the plugin here, and `.claude/settings.json` carries only the status line. That script reads the package directories actually present and emits the `Slasher installed at system/ — N packages: …` notice. The startup display's last line, after it, tells the operator the rules load on the first prompt, or to type `/load`, the skill of the `load rules` command. That command asks for the read instruction the hook carries to be acted on now.
 
 `system/foundation/statusline.sh` keeps the system's presence in the status line for the rest of the session. It sits beside the working directory, the branch, and any uncommitted, untracked, or unpushed work. Neither can be silenced.
 
@@ -42,3 +42,4 @@ Changed by Scott Bellware on Wed Oct 21 2026 at 09:37:27 PT
 Changed by Scott Bellware on Tue Nov 3 2026 at 15:52:10 PT
 Changed by Scott Bellware on Wed Nov 4 2026 at 18:22:34 PT
 Changed by Scott Bellware on Sun Nov 15 2026 at 23:44:56 PT
+Changed by Scott Bellware on Sun Dec 13 2026 at 13:47:23 PT

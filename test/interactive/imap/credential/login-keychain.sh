@@ -5,7 +5,7 @@
 #
 #   test/interactive/imap/credential/login-keychain.sh
 #
-# Run from the repository root. The engineer runs it, since it writes to
+# Run from the repository root. The operator runs it, since it writes to
 # their login keychain, and macOS may ask them to allow access.
 set -e
 

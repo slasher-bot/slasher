@@ -6,7 +6,7 @@
 
 **A merge to some other branch does not release the hold.** An experiment's upstream branch is not always `master`, and a feature's is not either. Each may merge into another topic branch, and the foundation a-progression-runs-on-a-branch-to-a-declared-end rule says so. That merge concludes the work against its own upstream. It does not put the content on `master`, so it licenses no publish. The publish waits for `master`, however many merges that takes.
 
-**The work also has to have concluded.** Work that reaches a verdict is **affirmed**, which the engineer declares. Work without a verdict is **completed**, and has no affirmation. Whether the work reaches a verdict is asked at its end, of work with a forecast, whatever its kind, as the foundation a-progression-runs-on-a-branch-to-a-declared-end rule states. Reaching `master` and reaching a concluded state are two conditions, and a publish waits for the two.
+**The work also has to have concluded.** Work that reaches a verdict is **affirmed**, which the operator declares. Work without a verdict is **completed**, and has no affirmation. Whether the work reaches a verdict is asked at its end, of work with a forecast, whatever its kind, as the foundation a-progression-runs-on-a-branch-to-a-declared-end rule states. Reaching `master` and reaching a concluded state are two conditions, and a publish waits for the two.
 
 ## The publish is never offered
 
@@ -16,9 +16,9 @@
 
 **This is the publishing case of the foundation a-progression-runs-on-a-branch-to-a-declared-end rule's instruction** that the agent never raises the end of work that reaches a verdict. An offer to publish reaches the same place by a longer route. A publish requires a merge, and a merge requires the ending.
 
-**Report what is settled and what is open, and stop there.** The engineer signals when the work is done.
+**Report what is settled and what is open, and stop there.** The operator signals when the work is done.
 
-**What the never-offer instruction reaches is the agent's own text**, and it cannot reach more than that. The harness has a channel of its own — the grey suggestion the tab key completes — which predicts the engineer's next message from the conversation. On 2026-08-23 it suggested publishing a package while a feature branch was open, drawn from the engineer's own earlier messages in the same session, at a moment when the rule forbids the agent from raising it.
+**What the never-offer instruction reaches is the agent's own text**, and it cannot reach more than that. The harness has a channel of its own — the grey suggestion the tab key completes — which predicts the operator's next message from the conversation. On 2026-08-23 it suggested publishing a package while a feature branch was open, drawn from the operator's own earlier messages in the same session, at a moment when the rule forbids the agent from raising it.
 
 **That is not a violation and it is not a loophole.** No rule here binds the harness, and the instruction is not weakened by a channel it was never able to govern. It is recorded so a later reader does not take the suggestion for the agent's offer, and does not conclude from it that the instruction failed.
 
@@ -28,17 +28,17 @@ Where a progression's own question or intent is about publishing, put the except
 
 **The never-offer instruction does not reach that case.** A progression whose question or intent is about publishing has publishing as its subject, so raising it is the work rather than an offer. What is forbidden is raising it where the progression is about something else.
 
-**Slasher carries no version numbers**, and this rule asks for none. The `versioning` package's the-next-version-is-put-to-the-engineer-never-decided-by-the-agent rule governs a consuming project that versions its packages. It does not govern this project, which versions nothing.
+**Slasher carries no version numbers**, and this rule asks for none. The `versioning` package's the-next-version-is-put-to-the-operator-never-decided-by-the-agent rule governs a consuming project that versions its packages. It does not govern this project, which versions nothing.
 
 **Why:** an experiment can be refuted, and its branch is deleted on confirmation. A feature can be abandoned. A publish is neither reversible nor confirmable after the fact, since a component repository's `master` is what a consuming project pulls.
 
 `master` is the line rather than any upstream branch, because a topic branch that merges into another topic branch has not reached the main line. The content still sits where it can be abandoned wholesale. `master` is the one state every consuming project's install is taken against.
 
-Forbidding the offer is what keeps the rule from being worked around. The act was already forbidden. An agent that names the publish as the next step presses toward the merge and the ending a publish needs, which is a state change the engineer did not ask for. It arrives at the moment the agent's view of the work is narrowest.
+Forbidding the offer is what keeps the rule from being worked around. The act was already forbidden. An agent that names the publish as the next step presses toward the merge and the ending a publish needs, which is a state change the operator did not ask for. It arrives at the moment the agent's view of the work is narrowest.
 
 **How to apply:** merge the work to `master` first. Then publish the affected packages, following `CONTRIBUTING.md`. Do not publish from an experiment branch, a feature branch, or any other topic branch.
 
-Never offer a publish while an experiment or a feature is open. Never name one as an action, an option, a next step, or a reason something else cannot happen yet. Wait for the engineer.
+Never offer a publish while an experiment or a feature is open. Never name one as an action, an option, a next step, or a reason something else cannot happen yet. Wait for the operator.
 
 ## Compressed
 
@@ -47,7 +47,7 @@ Never offer a publish while an experiment or a feature is open. Never name one a
 1. Publish only after the work merges to `master`. A commit, or a merge to any other branch, does not license a publish.
 2. An experiment and a feature never publish. Neither is `master`.
 3. An experiment's or a feature's upstream may be another topic branch. A merge into it concludes the work against that upstream, but puts nothing on `master` and licenses no publish. The publish waits for `master`, however many merges that takes.
-4. The work must also have concluded: work that reaches a verdict is affirmed, which the engineer declares, and work without one is completed and has no affirmation, whatever the kind. Whether the work reaches a verdict is asked at its end.
+4. The work must also have concluded: work that reaches a verdict is affirmed, which the operator declares, and work without one is completed and has no affirmation, whatever the kind. Whether the work reaches a verdict is asked at its end.
 5. A publish waits for both conditions: reaching `master` and reaching a concluded state.
 6. Merge the work to `master` first. Then publish the affected packages, following `CONTRIBUTING.md`.
 7. Do not publish from an experiment branch, a feature branch, or any other topic branch.
@@ -58,7 +58,7 @@ Never offer a publish while an experiment or a feature is open. Never name one a
 2. Do not offer it in any form: as an action, a next step, in a state summary, as an option among others, or as a precondition or reason something else cannot happen yet.
 3. Do not write what the work is blocked on where the block is that the work has not concluded.
 4. Do not raise the end of work that reaches a verdict by way of a publish.
-5. Report what is settled and what is open, and stop. Wait for the engineer to signal that the work is done.
+5. Report what is settled and what is open, and stop. Wait for the operator to signal that the work is done.
 6. The instruction reaches only the agent's own text. A harness suggestion, such as the grey text the tab key completes, is not the agent's offer, not a violation of this rule, and not a loophole. It does not weaken the instruction.
 
 ## The exception
@@ -66,7 +66,7 @@ Never offer a publish while an experiment or a feature is open. Never name one a
 1. Where a progression's own question or intent is about publishing, put the exception through the selection UI and record it as a confirmation in its record.
 2. Nothing else licenses a publish from a topic branch.
 3. In that progression, raising the publish is the work, not a forbidden offer. Raising it in a progression about something else stays forbidden.
-4. Slasher carries no version numbers, and this rule asks for none. The `versioning` package's the-next-version-is-put-to-the-engineer-never-decided-by-the-agent rule governs a consuming project that versions its packages. It does not govern this project, which versions nothing.
+4. Slasher carries no version numbers, and this rule asks for none. The `versioning` package's the-next-version-is-put-to-the-operator-never-decided-by-the-agent rule governs a consuming project that versions its packages. It does not govern this project, which versions nothing.
 
 ## Compression
 
@@ -103,3 +103,4 @@ Changed by Scott Bellware on Thu Oct 29 2026 at 22:42:15 PT
 Changed by Scott Bellware on Fri Nov 6 2026 at 20:47:18 PT
 Changed by Scott Bellware on Sun Nov 8 2026 at 21:36:25 PT
 Changed by Scott Bellware on Sun Nov 8 2026 at 21:36:32 PT
+Changed by Scott Bellware on Sun Dec 13 2026 at 13:47:23 PT

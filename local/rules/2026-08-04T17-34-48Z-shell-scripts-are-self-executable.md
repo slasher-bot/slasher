@@ -2,14 +2,14 @@
 
 Every shell script in this repository is **runnable as itself** — `./report-direct-package-commits.sh`, never `sh report-direct-package-commits.sh`.
 
-**A script is not required to carry `.sh`, and one does not.** `slasher-install`, then named `install`, dropped it on 2026-08-23. A script is a command, and `./slasher-install` reads as one where `./slasher-install.sh` reads as a file being run. What this rule asks for is the bit and the shebang, and neither depends on the name. Where the text below says `.sh`, read it as *shell script*. Two things together make it so, and each is required: the bit and the shebang, below. **One script is documented with an `sh` prefix even so**, because the copy an engineer runs is not the file this repository holds. The delivery section states when that applies and why the bit is set on it regardless.
+**A script is not required to carry `.sh`, and one does not.** `slasher-install`, then named `install`, dropped it on 2026-08-23. A script is a command, and `./slasher-install` reads as one where `./slasher-install.sh` reads as a file being run. What this rule asks for is the bit and the shebang, and neither depends on the name. Where the text below says `.sh`, read it as *shell script*. Two things together make it so, and each is required: the bit and the shebang, below. **One script is documented with an `sh` prefix even so**, because the copy an operator runs is not the file this repository holds. The delivery section states when that applies and why the bit is set on it regardless.
 
 - **The executable bit is set**, and it is set at the moment the file is created rather than the moment someone notices. Git records the bit in the file's mode, so the check is `git ls-files -s` reporting **`100755`** rather than `100644`.
 - **The file opens with a shebang** naming the interpreter — `#!/bin/sh` for every script here. Without it the bit alone leaves the interpreter to the invoking shell.
 
 **This reaches every shell script Slasher ships**, which is what makes it a rule about the system rather than about one repository's tidiness. Three kinds of script are authored here and they are covered alike:
 
-- **The tools at the root** — `report-direct-package-commits.sh` and `compile.sh` are authoring tools, run by whoever maintains Slasher, in this repository. **`slasher-install` sits beside them and is not one**: a consuming project fetches it, which is what makes it the one script here an engineer runs from somewhere other than a clone of this repository. That is the whole reason the delivery section below exists.
+- **The tools at the root** — `report-direct-package-commits.sh` and `compile.sh` are authoring tools, run by whoever maintains Slasher, in this repository. **`slasher-install` sits beside them and is not one**: a consuming project fetches it, which is what makes it the one script here an operator runs from somewhere other than a clone of this repository. That is the whole reason the delivery section below exists.
 - **The scripts inside the packages**, and `foundation`'s in particular — `install.sh`, `update-packages.sh`, `session-start.sh`, `startup-display.sh`, `statusline.sh`, and `read-consuming-projects.sh`, and each `install-dependencies.sh` a package carries. These are **installed into every consuming project** and run there, so a missing executable bit committed here arrives broken on every machine that installs the package. That is the case where the cost is not local, and it is the reason the rule is worth having rather than assuming.
 - **The tests in `test/`** — `test/automated/` and `test/interactive/`, run from this repository's root.
 
@@ -19,7 +19,7 @@ Every shell script in this repository is **runnable as itself** — `./report-di
 
 **Why the two are stated together.** Each is useless alone. A shebang without the bit is a comment. The bit without a shebang runs the file under whatever shell happens to invoke it. That is how a script written for `sh` gets run by something else, and fails somewhere in its middle.
 
-**A script's own documentation depends on it.** Every script in this repository opens with a **usage line** — the command an engineer types, in the script's own header. That line is a claim about how the file is invoked, and it is false for a script that is not executable. So the convention is not cosmetic tidiness. It is the thing that keeps each script's header true.
+**A script's own documentation depends on it.** Every script in this repository opens with a **usage line** — the command an operator types, in the script's own header. That line is a claim about how the file is invoked, and it is false for a script that is not executable. So the convention is not cosmetic tidiness. It is the thing that keeps each script's header true.
 
 ## The usage line names the command. The command follows where the script is run from
 
@@ -35,13 +35,13 @@ Three forms are in use, and which one is correct is not a matter of taste:
 
 Any string containing a slash already says that. So `slasher/system/foundation/update-packages.sh` is exactly as self-executing as `./report-direct-package-commits.sh`. Neither names an interpreter, and `./` is simply what a path looks like when the file is in the current directory.
 
-**A script nobody types carries an Invocation block instead.** `session-start.sh`, `startup-display.sh`, and `statusline.sh` are wired into `.claude/settings.json` by `install.sh` and run by the harness, so a usage line would name a command no engineer issues. Each records its invocation anyway, and says why: a script whose invocation is not written down is one nobody can reproduce when the wiring breaks.
+**A script nobody types carries an Invocation block instead.** `session-start.sh`, `startup-display.sh`, and `statusline.sh` are wired into `.claude/settings.json` by `install.sh` and run by the harness, so a usage line would name a command no operator issues. Each records its invocation anyway, and says why: a script whose invocation is not written down is one nobody can reproduce when the wiring breaks.
 
 ## The bit is always set. The usage line follows how the script is delivered
 
 **Every shell script here carries the bit, without exception.** A script fetched with `curl` is committed `100755` exactly like the rest, and nothing below relaxes that. What varies is only the **usage line**, and it varies because the bit does not survive every delivery.
 
-- **`git clone` and `git subtree` carry the file's mode.** A script that reaches an engineer either way arrives executable and is invoked as itself, naming no interpreter — as `./name.sh` or in the path form, whichever the section above gives it. Every script here but the `curl`-fetched one is in this case.
+- **`git clone` and `git subtree` carry the file's mode.** A script that reaches an operator either way arrives executable and is invoked as itself, naming no interpreter — as `./name.sh` or in the path form, whichever the section above gives it. Every script here but the `curl`-fetched one is in this case.
 - **`curl` carries content and not file metadata.** An HTTP response body is bytes. The mode is a filesystem attribute and is not in it, so `curl` writes a new file at the default permissions and the copy is **never** executable, whatever the original's mode. A script delivered this way takes a usage line of **`sh name.sh`**, in its own header and everywhere its install is documented.
 
 **`slasher-install` is the only script in that second case**, being the one a project fetches before it has anything installed to deliver it. Its usage line is `sh slasher-install`, and the root `README.md` matches. It was `install` until 2026-11-12, renamed so a download into a project cannot overwrite a file of the project's own, and `install-all.sh` until 2026-08-23.
@@ -83,7 +83,7 @@ Where the script is run by the harness rather than by a person, record its invoc
 
 ## The usage line
 
-1. Every script opens with a usage line in its header, naming the command an engineer types.
+1. Every script opens with a usage line in its header, naming the command an operator types.
 2. Write the command from the directory it is typed in.
 3. Write `./name.sh` for a script in the directory the command is typed in, as the tools at this repository's root are.
 4. Write the path form, as in `slasher/system/foundation/update-packages.sh`, for a packaged script, run from a consuming project's root, and for the tests.
@@ -141,3 +141,4 @@ Changed by Scott Bellware on Fri Nov 6 2026 at 20:47:18 PT
 Changed by Scott Bellware on Thu Nov 12 2026 at 11:48:58 PT
 Changed by Scott Bellware on Tue Nov 17 2026 at 11:43:35 PT
 Changed by Scott Bellware on Fri Nov 20 2026 at 11:59:37 PT
+Changed by Scott Bellware on Sun Dec 13 2026 at 13:47:23 PT

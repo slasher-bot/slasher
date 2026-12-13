@@ -5,7 +5,7 @@ argument-hint: "[<package set> | <package>...]"
 disable-model-invocation: true
 ---
 
-The engineer typed `/install $ARGUMENTS`.
+The operator typed `/install $ARGUMENTS`.
 
 This skill loads no rule. It is the command that puts the rules into a project, so it runs where they are not yet installed. Work from the project root, the directory the session is in.
 

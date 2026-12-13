@@ -6,9 +6,9 @@
 #
 #   test/interactive/smtp/send.sh <name> <address>
 #
-# Run from the repository root. The engineer runs it, since it sends a real
+# Run from the repository root. The operator runs it, since it sends a real
 # message over the network, through the account stored under <name>, to
-# <address>. Name an address the engineer reads, and look for the message
+# <address>. Name an address the operator reads, and look for the message
 # there afterward: its subject names the time it was sent.
 set -e
 
