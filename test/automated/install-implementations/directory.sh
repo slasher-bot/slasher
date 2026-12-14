@@ -1,7 +1,7 @@
 #!/bin/sh
 # Usage:
 #
-#   test/automated/install-progressions/item-state.sh
+#   test/automated/install-implementations/directory.sh
 #
 # Run from the repository root.
 set -e
@@ -22,18 +22,18 @@ trap 'rm -rf "$project" "$home"' EXIT
 installer="$(pwd)/system/foundation/install.sh"
 local_dir="$project/slasher/local"
 
-mkdir -p "$local_dir/items"
-control_item="$local_dir/items/2026-01-01T00-00-00Z-some-idea.md"
-printf '# Some idea\n\n**State:** Implementation\n\n**Tags:** [idea]\n' > "$control_item"
+control_record=2026-01-01T00-00-00Z-some-feature.md
+mkdir -p "$local_dir/progressions"
+printf '# Feature — Some feature\n' > "$local_dir/progressions/$control_record"
 
 # Actuation ------------------------------------------------------------------
 
 (cd "$project" && HOME="$home" sh "$installer" agents-md) > /dev/null
 
-# Changes an item's Implementation state line to Progression
+# Moves progressions/ to implementations/
 
-state=$(grep '\*\*State:\*\*' "$control_item")
+[ -f "$local_dir/implementations/2026-01-01T00-00-00Z-some-feature.md" ] || fail "Moves progressions/ to implementations/" "found:" "$(ls "$local_dir")"
 
-[ "$state" = "**State:** Progression" ] || fail "Changes an item's Implementation state line to Progression" "found:" "$state"
+[ ! -e "$local_dir/progressions" ] || fail "Moves progressions/ to implementations/" "progressions/ is still present"
 
 echo "0 failed, 0 aborted"

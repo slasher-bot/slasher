@@ -4,7 +4,7 @@
 
 ## Source and destination
 
-- **Source:** names such as `2026-01-01T00-00-00Z-the-cart-keeps-its-contents-OPEN.md`, in `local/items/` and `local/progressions/`, and the `foundation` rules that require the suffix.
+- **Source:** names such as `2026-01-01T00-00-00Z-the-cart-keeps-its-contents-OPEN.md`, in `local/items/` and `local/implementations/`, and the `foundation` rules that require the suffix.
 - **Destination:** names such as `2026-01-01T00-00-00Z-the-cart-keeps-its-contents.md`, in the same directories, and rules that say a name carries no state.
 - **Repositories:** this one, the `foundation` component repository it publishes to, and each Slasher project that installs `foundation`. No Slasher project is named here.
 
@@ -15,7 +15,7 @@
 3. `foundation` is compiled and published from `master`, following `CONTRIBUTING.md`.
 4. Each Slasher project updates its packages with `/package update`, or installs Slasher. `install.sh` renames its items and progression records.
 
-**How a Slasher project's records are renamed:** `install.sh` takes the last dash and the upper-case word before `.md` off each name in `slasher/local/items/` and `slasher/local/progressions/`. A record moves only where the name without the state is free. Where it is taken, or two names differ only in their state, it renames neither and says so. The content of a record does not change. The migration runs after the older ones, which find a record by its suffix.
+**How a Slasher project's records are renamed:** `install.sh` takes the last dash and the upper-case word before `.md` off each name in `slasher/local/items/` and `slasher/local/implementations/`. A record moves only where the name without the state is free. Where it is taken, or two names differ only in their state, it renames neither and says so. The content of a record does not change. The migration runs after the older ones, which find a record by its suffix.
 
 ## What is true in between
 

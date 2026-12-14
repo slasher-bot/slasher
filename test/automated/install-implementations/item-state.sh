@@ -1,7 +1,7 @@
 #!/bin/sh
 # Usage:
 #
-#   test/automated/install-progressions/journal.sh
+#   test/automated/install-implementations/item-state.sh
 #
 # Run from the repository root.
 set -e
@@ -22,17 +22,18 @@ trap 'rm -rf "$project" "$home"' EXIT
 installer="$(pwd)/system/foundation/install.sh"
 local_dir="$project/slasher/local"
 
-mkdir -p "$local_dir/journal/some-writer" "$local_dir/implementations"
-control_entry="$local_dir/journal/some-writer/2026-01-01-some-entry.md"
-control_text='Features and experiments are a single record type under implementations/.'
-printf '%s\n' "$control_text" > "$control_entry"
+mkdir -p "$local_dir/items"
+control_item="$local_dir/items/2026-01-01T00-00-00Z-some-idea.md"
+printf '# Some idea\n\n**State:** Progression\n\n**Tags:** [idea]\n' > "$control_item"
 
 # Actuation ------------------------------------------------------------------
 
 (cd "$project" && HOME="$home" sh "$installer" agents-md) > /dev/null
 
-# Leaves a journal entry as written
+# Changes an item's Progression state line to Implementation
 
-[ "$(cat "$control_entry")" = "$control_text" ] || fail "Leaves a journal entry as written" "found:" "$(cat "$control_entry")"
+state=$(grep '\*\*State:\*\*' "$control_item")
+
+[ "$state" = "**State:** Implementation" ] || fail "Changes an item's Progression state line to Implementation" "found:" "$state"
 
 echo "0 failed, 0 aborted"

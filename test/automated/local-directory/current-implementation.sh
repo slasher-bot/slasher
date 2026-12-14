@@ -1,7 +1,7 @@
 #!/bin/sh
 # Usage:
 #
-#   test/automated/local-directory/current-progression.sh
+#   test/automated/local-directory/current-implementation.sh
 #
 # Run from the repository root.
 set -e
@@ -31,23 +31,23 @@ cat > "$registry" <<TOML
 path = "$project"
 local = "$records"
 TOML
-cp system/foundation/current-progression.sh "$project/slasher/system/foundation/"
-mkdir -p "$records/progressions"
-cat > "$records/progressions/2026-01-01T00-00-00Z-some-cart.md" <<'RECORD'
+cp system/foundation/current-implementation.sh "$project/slasher/system/foundation/"
+mkdir -p "$records/implementations"
+cat > "$records/implementations/2026-01-01T00-00-00Z-some-cart.md" <<'RECORD'
 # Feature — Some cart
 
 - **State:** Active
-- **Progression branch:** `feature/some-cart`
+- **Implementation branch:** `feature/some-cart`
 RECORD
 
 (cd "$project" && git init -q && git add . && git -c user.name=some -c user.email=some@example.com commit -q -m "Some commit" && git branch feature/some-cart)
 
 # Actuation ------------------------------------------------------------------
 
-branch=$(cd "$project" && SLASHER_REGISTRY="$registry" slasher/system/foundation/current-progression.sh)
+branch=$(cd "$project" && SLASHER_REGISTRY="$registry" slasher/system/foundation/current-implementation.sh)
 
-# Where the progression is recorded in the relocated directory
+# Where the implementation is recorded in the relocated directory
 
-[ "$branch" = "feature/some-cart" ] || fail "Prints the progression's branch" "branch: $branch"
+[ "$branch" = "feature/some-cart" ] || fail "Prints the implementation's branch" "branch: $branch"
 
 echo "0 failed, 0 aborted"

@@ -4,7 +4,7 @@
 
 ## Source and destination
 
-- **Within this repository**, in `local/items/` and `local/progressions/`. The records stay where they are. Their `**State:**` lines, their filename suffixes, and one tag change.
+- **Within this repository**, in `local/items/` and `local/implementations/`. The records stay where they are. Their `**State:**` lines, their filename suffixes, and one tag change.
 - **The design items:** a design starts and stays Recorded. The eleven items tagged `[design]` alone take Recorded: eight Realized, two Abandoned, and one Superseded. Each takes a dated addition naming the state it held, so the earlier state is kept in the record.
 - **The item tagged both `[idea]` and `[design]`** keeps Realized, since the idea has primacy.
 - **The work-item tag:** the one item tagged `[work-item]` is tagged `[work]`, the tag's name since 2026-10-29. It keeps Done.

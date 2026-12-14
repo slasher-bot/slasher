@@ -39,7 +39,7 @@ The source and the destination are the same records, in place, in two repositori
 - Increments 1 and 2 went as planned.
 - Increment 3 changed 448 records under `local/`: work session titles, the six journal entries' datetime lines, and footer lines. Footer lines that stop at the hour stayed as written.
 - Increment 4 changed 167 files: 3,019 footer lines and 35 History lines.
-- Two kinds of line were not converted. One footer line in `local/progressions/2026-08-14T19-57-24Z-diary-test.md` names no zone, so it fits no named format. The files under `scratch/` are neither records nor rules, and were left as they were.
+- Two kinds of line were not converted. One footer line in `local/implementations/2026-08-14T19-57-24Z-diary-test.md` names no zone, so it fits no named format. The files under `scratch/` are neither records nor rules, and were left as they were.
 - Increment 5: the automated suite passed, 152 test files.
 
 ---

@@ -1,7 +1,7 @@
 #!/bin/sh
 # Usage:
 #
-#   test/automated/install-progressions/item-line.sh
+#   test/automated/install-implementations/journal.sh
 #
 # Run from the repository root.
 set -e
@@ -22,18 +22,17 @@ trap 'rm -rf "$project" "$home"' EXIT
 installer="$(pwd)/system/foundation/install.sh"
 local_dir="$project/slasher/local"
 
-mkdir -p "$local_dir/items"
-control_item="$local_dir/items/2026-01-01T00-00-00Z-some-idea.md"
-printf '# Some idea\n\n**State:** Realized\n\n**Implementation:** `2026-01-01T00-00-01Z-some-feature`\n' > "$control_item"
+mkdir -p "$local_dir/journal/some-writer" "$local_dir/progressions"
+control_entry="$local_dir/journal/some-writer/2026-01-01-some-entry.md"
+control_text='Features and experiments are a single record type under progressions/.'
+printf '%s\n' "$control_text" > "$control_entry"
 
 # Actuation ------------------------------------------------------------------
 
 (cd "$project" && HOME="$home" sh "$installer" agents-md) > /dev/null
 
-# Changes an item's Implementation line to Progression
+# Leaves a journal entry as written
 
-line=$(grep '^\*\*Progression:\*\*' "$control_item" || true)
-
-[ "$line" = '**Progression:** `2026-01-01T00-00-01Z-some-feature`' ] || fail "Changes an item's Implementation line to Progression" "found:" "$(cat "$control_item")"
+[ "$(cat "$control_entry")" = "$control_text" ] || fail "Leaves a journal entry as written" "found:" "$(cat "$control_entry")"
 
 echo "0 failed, 0 aborted"

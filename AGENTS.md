@@ -14,7 +14,7 @@ Read `system/foundation/` first. It defines the system. The rules override defau
 
 In a Slasher project `install.sh` places the plugin and the equivalent `.claude/settings.json`. Here in the source both are committed like this file.
 
-The `local/` directory holds this project's own working state. That is `logs/`, `items/`, `progressions/`, and `migration/`. They are worked with as their conventions describe, not read as binding rules at session start. **`logs/` groups the contemporaneous, historical records** — `logs/log/`, `logs/loops/`, and `logs/work-sessions/` — which sat directly under `local/` until 2026-08-18. **The deferred queue is gone** — work postponed mid-task is an ordinary item carrying a `**Waits for:**` line, and the queue's convention, its reserved tag, its session-start print, and its command were all suspended on 2026-08-25.
+The `local/` directory holds this project's own working state. That is `logs/`, `items/`, `implementations/`, and `migration/`. They are worked with as their conventions describe, not read as binding rules at session start. **`logs/` groups the contemporaneous, historical records** — `logs/log/`, `logs/loops/`, and `logs/work-sessions/` — which sat directly under `local/` until 2026-08-18. **The deferred queue is gone** — work postponed mid-task is an ordinary item carrying a `**Waits for:**` line, and the queue's convention, its reserved tag, its session-start print, and its command were all suspended on 2026-08-25.
 
 **`local/journal/` is the exception, and it is read.** The `journal` package's the-journal-is-read-at-the-start-of-a-session-with-the-rules rule directs the read, after the rules and the vocabularies, oldest entry first. It binds nothing — see that package's a-journal-entry-is-read-and-never-followed rule. It was `local/diary/` until 2026-08-18, and the package that governs it was `diary`. Records already written keep that word, since a rename does not reach a historical record.
 
@@ -43,3 +43,4 @@ Changed by Scott Bellware on Tue Nov 3 2026 at 15:52:10 PT
 Changed by Scott Bellware on Wed Nov 4 2026 at 18:22:34 PT
 Changed by Scott Bellware on Sun Nov 15 2026 at 23:44:56 PT
 Changed by Scott Bellware on Sun Dec 13 2026 at 13:47:23 PT
+Changed by Scott Bellware on Mon Dec 14 2026 at 12:04:12 PT
