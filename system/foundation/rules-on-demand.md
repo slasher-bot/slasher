@@ -409,7 +409,7 @@ A list of items takes the ordinal, a kind column, and no SHA columns:
 6. Where none of its kind is current, print the one line *No current feature.* or *No current experiment.* in place of the rows.
 7. Below the list, under the heading *Other features* or *Other experiments*, print the count of each state other than Open, Active, and Suspended that some record of the kind holds, as one comma-separated sentence: `34 Completed, 1 Abandoned`. Order the states from the largest count to the smallest.
 8. A number given to the command does not change these counts.
-9. `/implementations`, and its alias `/implementations`, lists the current implementations of every kind, as `/features` lists the features, and takes the number *n* and `current` as `/features` takes them. Where none is current, print *No current implementation.* Its counts sit under the heading *Other implementations*.
+9. `/implementations` lists the current implementations of every kind, as `/features` lists the features, and takes the number *n* and `current` as `/features` takes them. Where none is current, print *No current implementation.* Its counts sit under the heading *Other implementations*.
 10. `/contents`, and `/content list`, lists the current content, as `/features` lists the features, and takes the number *n* and `current` as `/features` takes them. Where none is current, print *No current content.* Its counts sit under the heading *Other content*.
 
 ## The notes command

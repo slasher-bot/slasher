@@ -118,7 +118,7 @@ A list of items takes the ordinal, a kind column, and no SHA columns:
 
 **Where none of its kind is current, the list is one line:** *No current feature.* for `/features`, and *No current experiment.* for `/experiments`.
 
-**`/implementations` lists the current implementations of every kind, and `/implementations` is its alias.** It is what `/features` is, for every kind at once: a letter ordinal, the date, the title, and the state in each row, the number and `current` as `/features` takes them, the one line *No current implementation.* where none is current, and the counts under the heading *Other implementations*.
+**`/implementations` lists the current implementations of every kind.** It is what `/features` is, for every kind at once: a letter ordinal, the date, the title, and the state in each row, the number and `current` as `/features` takes them, the one line *No current implementation.* where none is current, and the counts under the heading *Other implementations*.
 
 **`/contents` lists the current content, and `/content list` does the same.** It is what `/features` is, for the content kind: a letter ordinal, the date, the title, and the state in each row, the number and `current` as `/features` takes them, the one line *No current content.* where none is current, and the counts under the heading *Other content*. The content-is-an-implementation-without-the-steps-that-serve-only-code rule governs the content kind.
 
@@ -228,7 +228,7 @@ A list of items takes the ordinal, a kind column, and no SHA columns:
 6. Where none of its kind is current, print the one line *No current feature.* or *No current experiment.* in place of the rows.
 7. Below the list, under the heading *Other features* or *Other experiments*, print the count of each state other than Open, Active, and Suspended that some record of the kind holds, as one comma-separated sentence: `34 Completed, 1 Abandoned`. Order the states from the largest count to the smallest.
 8. A number given to the command does not change these counts.
-9. `/implementations`, and its alias `/implementations`, lists the current implementations of every kind, as `/features` lists the features, and takes the number *n* and `current` as `/features` takes them. Where none is current, print *No current implementation.* Its counts sit under the heading *Other implementations*.
+9. `/implementations` lists the current implementations of every kind, as `/features` lists the features, and takes the number *n* and `current` as `/features` takes them. Where none is current, print *No current implementation.* Its counts sit under the heading *Other implementations*.
 10. `/contents`, and `/content list`, lists the current content, as `/features` lists the features, and takes the number *n* and `current` as `/features` takes them. Where none is current, print *No current content.* Its counts sit under the heading *Other content*.
 
 ## The notes command
@@ -290,6 +290,7 @@ A list of items takes the ordinal, a kind column, and no SHA columns:
 - 2026-11-28, revised: the ordinal a creating reply gives names the record until another list is printed; checked: 82 directives, 81 kept, 1 less precise, 0 lost, 1 repair: which list the ordinal comes from; re-checked: 82 directives, 82 kept, 0 less precise, 0 lost
 - 2026-12-04, revised: the heading names *features* and *experiments* in the plural, in the engineer's words, a swap of one term for another the engineer settled; not re-checked
 - 2026-12-14, revised: *implementation* replaces *progression*, a swap of one term for another the operator settled; not re-checked
+- 2026-12-14, revised: `/implementations` is named once, not as its own alias; not re-checked
 
 ## History
 
@@ -434,3 +435,4 @@ Changed by Scott Bellware on Sun Nov 29 2026 at 10:08:08 PT
 Changed by Scott Bellware on Wed Dec 2 2026 at 14:18:44 PT
 Changed by Scott Bellware on Fri Dec 4 2026 at 13:56:59 PT
 Changed by Scott Bellware on Mon Dec 14 2026 at 12:04:12 PT
+Changed by Scott Bellware on Mon Dec 14 2026 at 14:01:17 PT
