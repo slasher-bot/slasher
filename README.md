@@ -6,22 +6,6 @@ The engineer decides. The agent generates. The human rules.
 
 The engineer chooses how much the agent does on its own and how rigorous the process is. Slasher helps shape the flow of work from idea through implementation, attended or unattended, and gathers the facts and thoughts around it.
 
-The agent records a wealth of data as plain text files committed with a project's code. The more that the work progresses, the more data that the agent learns from, and the better it is at meeting the engineer's expectations.
-
-Slasher's rules are written in prose and committed alongside a project's code. A project's local rules can override Slasher's own rules. Organizations and engineers can create their own packages of rules and distribute them via Slasher's own Git-based packaging system.
-
-Beyond coding, Slasher provides tools for organizing work, brainstorming, communication, prose editing, and journaling.
-
-## Working with Slasher
-
-**Autonomy.** The engineer sets the agent's autonomy and can change it at any time, from taking over completely to handing the work to the agent entirely, and everything in-between. The agent knows where the decision points are, and checks in with the engineer, stating its plan, its approach, and its confidence in doing the work on its own. As the agent comes closer to the engineer's expectations, and the engineer gets more comfortable with the agent's decisions, the engineer can give it more autonomy. At every step, the engineer can pull back on the reins or give the agent more freedom.
-
-**Records.** The agent records its decisions and its progress in plain text committed with the project. It records them with a level of detail that the engineer chooses. Those records, along with examples of good work, are what the agent learns from. The more it has of both, the closer it comes to the engineer's expectations. Engineers can keep journals too, committed with the project like the other records, or kept separate from it.
-
-**Process.** Slasher supports a proof-and-evidence based process, but doesn't force it on an engineer. An engineer can choose a rigorous test-driven approach for some work, and a free-form approach for other work. Slasher's most opinionated feature, Design By Efferent, is an agent-assisted variant of test-driven development adapted to agentic coding. It's opt-in, can be used only where it's needed, and can even be deactivated entirely.
-
-**Rules and packages.** Slasher's rules are written in prose, with minimal Python and Bash scripts where necessary. Local rules can override Slasher's rules or record a team's standards. Packages are plain Git, so individuals and teams can create and share their own packages of rules and plugins. The tools Slasher uses to optimize its own rules also work on custom rules, so they consume a minimum of context. When a rules change requires a change to a project's content, Slasher runs a migration after a package update. Custom packages get the same tools. The Slasher plugin is installed from Slasher's marketplace, then hands off to plain old Git for updates and refreshes.
-
 ## What Slasher Offers
 
 - **Human in the loop, or fully automated.** When a task starts, the engineer chooses how much autonomy the agent has. The engineer also chooses how rigorous the process is.
@@ -38,6 +22,32 @@ Beyond coding, Slasher provides tools for organizing work, brainstorming, commun
 - **Journaling:** the engineer's own journal, which the agent reads at the start of a session. Private entries are kept outside the project.
 - **Hugo:** the optional `ext/hugo` package builds, serves, and publishes a Hugo site with the `/hugo` command.
 - Packages for language, testing, git, and versioning.
+
+## Working with Slasher
+
+**Capture.** An idea or a piece of work is recorded as it comes up, as an item, with `/work`, `/item`, or `/brainstorm`. Nothing has to be acted on right away.
+
+**Start.** When the engineer is ready, an item becomes a feature, an experiment, or content, on its own branch or worktree, with `/feature start`, `/content start`, or `/experiment start`. The engineer chooses where it runs and how much the agent does on its own.
+
+**Work.** The agent states its plan, its approach, and its confidence, and stops at decision points for the engineer to decide. `/next` takes the next step, `/%` asks for the agent's confidence, and `/unattended` lets the agent carry on alone.
+
+**Record.** Decisions and moves log themselves as the work goes. The engineer can add decisions, notes, and journal entries with `/decision`, `/note`, and `/journal`. All are committed with the project. Private journal entries can be saved outside the project.
+
+**Catch up.** `/current` lists the open work, `/recent` says what was recently done and what's next, and `/work-status` reports on the work under way.
+
+**Conclude.** `/conclude` finishes the work in the state the engineer selects. `/c` commits, and `/cp` commits and pushes.
+
+See [Commands](#commands) for the full list.
+
+## How Slasher Works
+
+**Autonomy.** The engineer sets the agent's autonomy and can change it at any time, from taking over completely to handing the work to the agent entirely, and everything in-between. The agent knows where the decision points are, and checks in with the engineer, stating its plan, its approach, and its confidence in doing the work on its own. As the agent comes closer to the engineer's expectations, and the engineer gets more comfortable with the agent's decisions, the engineer can give it more autonomy. At every step, the engineer can pull back on the reins or give the agent more freedom.
+
+**Records.** The agent records its decisions and its progress in plain text committed with the project. It records them with a level of detail that the engineer chooses. Those records, along with examples of good work, are what the agent learns from. The more it has of both, the closer it comes to the engineer's expectations. Engineers can keep journals too, committed with the project like the other records, or kept separate from it.
+
+**Process.** Slasher supports a proof-and-evidence based process, but doesn't force it on an engineer. An engineer can choose a rigorous test-driven approach for some work, and a free-form approach for other work. Slasher's most opinionated feature, Design By Efferent, is an agent-assisted variant of test-driven development adapted to agentic coding. It's opt-in, can be used only where it's needed, and can even be deactivated entirely.
+
+**Rules and packages.** Slasher's rules are written in prose, with minimal Python and Bash scripts where necessary. Local rules can override Slasher's rules or record a team's standards. Packages are plain Git, so individuals and teams can create and share their own packages of rules and plugins. The tools Slasher uses to optimize its own rules also work on custom rules, so they consume a minimum of context. When a rules change requires a change to a project's content, Slasher runs a migration after a package update. Custom packages get the same tools. The Slasher plugin is installed from Slasher's marketplace, then hands off to plain old Git for updates and refreshes.
 
 ## Commands
 
