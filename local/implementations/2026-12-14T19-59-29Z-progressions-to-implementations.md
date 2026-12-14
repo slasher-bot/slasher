@@ -12,7 +12,7 @@ Realizes the work item `2026-12-14T19-55-36Z-rename-progressions-to-implementati
 
 ## State
 
-- **State:** Active
+- **State:** Completed
 
 ## Setup
 
@@ -58,7 +58,9 @@ Realizes the work item `2026-12-14T19-55-36Z-rename-progressions-to-implementati
 - **2026-12-14** — Participation: Unattended, selected by the operator. Agent's confidence 45%, risk of redo 55%, It'll work 75%, Your approval 45%, attended confidence 80%. The warning was shown, and Attended was recommended.
 - **2026-12-14** — Plan: Revise, selected by the operator: remove the progression commands, rather than keep them as aliases.
 - **2026-12-14** — Plan: Accept, selected by the operator.
+- **2026-12-14** — Conclusion: Completed, as the accepted plan states. The work has no forecast, so no verdict question was asked.
 
 ---
 
 Authored by Scott Bellware on Mon Dec 14 2026 at 11:59:29 PT
+Changed by Scott Bellware on Mon Dec 14 2026 at 12:06:48 PT
