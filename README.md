@@ -4,32 +4,40 @@
 
 The engineer decides. The agent generates. The human rules.
 
-Slasher isn't mainly about code generation. It shapes the flow of work from idea through implementation, attended or unattended, and gathers the facts and thoughts around it. Beyond coding, it provides tools for organizing work, brainstorming, communication, prose editing, and journaling.
+The engineer chooses how much the agent does on its own and how rigorous the process is. Slasher helps shape the flow of work from idea through implementation, attended or unattended, and gathers the facts and thoughts around it.
 
-The engineer sets the agent's autonomy and can change it at any point. The engineer can take over or hand the work to the agent entirely, and everything in-between. The agent knows where the decisions are, states its plan and approach, as well as its confidence to work unattended, and waits for the engineer's decision. As the agent gets more exposure to exemplary work and the engineer gets more comfortable with the agent's decisions, the engineer can give the agent more autonomy. At every step, the engineer can pull back on the reins or give the agent more free rein.
+The agent records a wealth of data as plain text files committed with a project's code. The more that the work progresses, the more data that the agent learns from, and the better it is at meeting the engineer's expectations.
 
-Decisions and moves are logged automatically by the agent, producing a wealth of event data and contextual data about how the work is done. Slasher provides support for engineer's logs or journals, for teams that are familiar with work logging, and even provides private journal entries.
+Slasher's rules are written in prose and committed alongside a project's code. A project's local rules can override Slasher's own rules. Organizations and engineers can create their own packages of rules and distribute them via Slasher's own Git-based packaging system.
 
-Slasher supports an evidence-based process, but doesn't require it or force it on an engineer. An engineer can choose a rigorous test-driven approach for some work, and a totally free-form approach for other work. It's the engineer's choice. Slasher's most opinionated feature, Design By Efferent, is an agent-involved variant of test-driven development. It's opt-in, and it can be deactivated.
+Beyond coding, Slasher provides tools for organizing work, brainstorming, communication, prose editing, and journaling.
 
-Slasher's rules are written in prose, and a project can adjust or override them with local rules of its own. The tools Slasher uses to optimize its own rules before release also work on a project's local rules, to shrink their context load.
+## Working with Slasher
 
-Slasher's most opinionated feature is its agent-involved variant of test-driven development: Design By Efferent. But it's opt-in, and it can be deactivated, or adjusted with local rules, which are stored in prose. The tools that Slasher uses to optimize its own rules before release can also be used on your local rules to shrink their context load.
+**Autonomy.** The engineer sets the agent's autonomy and can change it at any time, from taking over completely to handing the work to the agent entirely, and everything in-between. The agent knows where the decision points are, and checks in with the engineer, stating its plan, its approach, and its confidence in doing the work on its own. As the agent comes closer to the engineer's expectations, and the engineer gets more comfortable with the agent's decisions, the engineer can give it more autonomy. At every step, the engineer can pull back on the reins or give the agent more freedom.
+
+**Records.** The agent records its decisions and its progress in plain text committed with the project. It records them with a level of detail that the engineer chooses. Those records, along with examples of good work, are what the agent learns from. The more it has of both, the closer it comes to the engineer's expectations. Engineers can keep journals too, committed with the project like the other records, or kept separate from it.
+
+**Process.** Slasher supports a proof-and-evidence based process, but doesn't force it on an engineer. An engineer can choose a rigorous test-driven approach for some work, and a free-form approach for other work. Slasher's most opinionated feature, Design By Efferent, is an agent-assisted variant of test-driven development adapted to agentic coding. It's opt-in, can be used only where it's needed, and can even be deactivated entirely.
+
+**Rules and packages.** Slasher's rules are written in prose, with minimal Python and Bash scripts where necessary. Local rules can override Slasher's rules or record a team's standards. Packages are plain Git, so individuals and teams can create and share their own packages of rules and plugins. The tools Slasher uses to optimize its own rules also work on custom rules, so they consume a minimum of context. When a rules change requires a change to a project's content, Slasher runs a migration after a package update. Custom packages get the same tools. The Slasher plugin is installed from Slasher's marketplace, then hands off to plain old Git for updates and refreshes.
 
 ## What Slasher Offers
 
-- **Rules that direct the agent's behavior.** Rules are written in prose, one rule per file. Most are pre-loaded at the start of every session. The rest load on demand, at the moment the agent takes the act they govern, such as writing a commit message.
+- **Human in the loop, or fully automated.** When a task starts, the engineer chooses how much autonomy the agent has. The engineer also chooses how rigorous the process is.
+- **Skills and commands.** Skills and slash commands support each step of the work: recording ideas and decisions, planning, starting tasks, taking next steps, and reviewing what was done.
+- **Design By Efferent.** The agent stops at pivotal decision points and gives the engineer options. It keeps what matters in test-driven development, without dragging its misunderstood mechanics into the era of agents.
 - **Work that records itself.** Detailed event logs recorded for every step and decision about ideas, features, experiments, designs, plans, and just about every aspect of a project.
-- **Commands for the work.** Slash commands record items and decisions, start features and experiments, take the next step, and say what was recently done. `/help` lists them all.
-- **A design method with the engineer in control at decision points.** Design By Efferent: the agent stops at the decisions that matter and offers options, never a single proposal.
-- **Human in the loop, or fully automated.** When a feature or experiment starts, the engineer chooses how much autonomy the agent is given.
-- **Domain conventions.** Packages for language, testing, git, and versioning.
-- **Project-local rules.** A project's own rules and terms sit beside Slasher's, and take precedence over them.
-- **Journaling.** The engineer keeps a journal in their own words. The agent reads it at the start of a session, and writes an entry only when the engineer dictates one. Journal entries can be private, and those are stored outside of the project.
-- **Content.** Authoring and editing prose content.
-- **Email.** An optional package, `imap`, fetches IMAP mail and Gmail labels into the project, with each credential kept in the macOS Keychain. Another, `smtp`, sends a message through the same account, after the engineer confirms it.
-- **Hugo.** An optional package, `ext/hugo`, builds, serves, and publishes a Hugo site from the project with the `/hugo` command. It is authored in its own repository, `slasher-hugo`.
-- **Machinery.** The installer, package sets, a session-start hook, a status line, and commands.
+- **Plain text rules written in prose.** Rules are written in prose in text files, one rule per file. Most are pre-loaded at the start of every session. The rest load on demand, at the moment the agent needs them.
+- **Project-local rules.** A project's own rules live with its code, written in prose like Slasher's, and take precedence over them. They can record a team's standards, or change how Slasher behaves.
+
+### Extras
+
+- **Content:** authoring and editing prose content.
+- **Email:** the optional `imap` and `smtp` packages fetch and send mail, with credentials kept in the macOS Keychain.
+- **Journaling:** the engineer's own journal, which the agent reads at the start of a session. Private entries are kept outside the project.
+- **Hugo:** the optional `ext/hugo` package builds, serves, and publishes a Hugo site with the `/hugo` command.
+- Packages for language, testing, git, and versioning.
 
 ## Commands
 
