@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/commit-and-push-command`
+- **Implementation branch:** `feature/commit-and-push-command`
 - **Base:** `293ae6c5`, from `master`, the commit holding this record as first written
 - **Working location:** branch only, chosen when the feature was created.
 - **Participation:** unattended, chosen when the feature was created.

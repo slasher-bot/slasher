@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/harmonized-states`
+- **Implementation branch:** `feature/worktree/harmonized-states`
 - **Base:** `a2fbf5dd`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-harmonized-states`, chosen at the start.
 - **Participation:** unattended, chosen at the start. It covers the code. The rules and skills are content work, which Design By Efferent does not govern in this project.

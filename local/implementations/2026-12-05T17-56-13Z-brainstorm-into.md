@@ -18,7 +18,7 @@ Realizes the work item `2026-12-03T03-22-00Z-an-argument-to-brainstorm-names-a-r
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/brainstorm-into`
+- **Implementation branch:** `implementation/brainstorm-into`
 - **Base:** `94733a03`, from `master`
 - **Working location:** the branch only. This working tree switches to it, and back at the conclusion.
 - **Participation:** unattended

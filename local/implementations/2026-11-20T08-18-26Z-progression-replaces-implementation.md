@@ -18,7 +18,7 @@ Realizes the work item `2026-11-20T07-31-09Z-progression-replaces-implementation
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/progression-replaces-implementation`
+- **Implementation branch:** `feature/worktree/progression-replaces-implementation`
 - **Base:** `1e2c263d`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-progression-replaces-implementation`
 - **Participation:** unattended, stated by the engineer in the request. The question was not asked.

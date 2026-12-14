@@ -54,7 +54,7 @@ Each decision is a dated Settled resolution in the work item, with a log entry:
 
 ## Where the durable records live
 
-- `local/progressions/`: the two progression records named above.
+- `local/implementations/`: the two progression records named above.
 - `local/items/`: the begin, start, end, conclude work item.
 - `local/migration/`: the Done-to-Completed migration record.
 - `local/logs/log/`: an entry for each settled resolution and each change of state.

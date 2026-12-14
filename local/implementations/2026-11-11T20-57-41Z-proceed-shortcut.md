@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/proceed-shortcut`
+- **Implementation branch:** `feature/worktree/proceed-shortcut`
 - **Base:** `ad28176f`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-proceed-shortcut`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

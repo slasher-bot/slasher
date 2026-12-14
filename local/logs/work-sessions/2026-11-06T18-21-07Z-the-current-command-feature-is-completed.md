@@ -45,7 +45,7 @@ The engineer asked to conclude the feature. The item received a dated Settled se
 ## Where the durable records live
 
 - Item: `local/items/2026-11-06T18-10-47Z-the-current-command-lists-items-and-progressions`
-- Feature record: `local/progressions/2026-11-06T18-13-34Z-current-command`
+- Feature record: `local/implementations/2026-11-06T18-13-34Z-current-command`
 - Rule: the a-printed-list-of-records-is-formatted-as-a-table-or-as-a-list-of-rows rule
 - Log entries: `local/logs/log/`, from `2026-11-06T18-10-47Z` to `2026-11-06T18-21-03Z`
 - Commits: "The current command lists items and implementations", "The current command feature is complete", and the merge of `feature/worktree/current-command`

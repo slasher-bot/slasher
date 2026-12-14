@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/fetch-file-store-project`
+- **Implementation branch:** `feature/fetch-file-store-project`
 - **Base:** `9932ddb8`, from `master`, the commit holding this record as first written
 - **Working location:** branch only, chosen at the start.
 - **Participation:** unattended, chosen at the start.

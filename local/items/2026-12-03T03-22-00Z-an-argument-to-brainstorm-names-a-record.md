@@ -5,7 +5,7 @@
 
 **As the engineer stated it:** An argument to "/brainstorm [<record>]"
 
-**Progression:** `2026-12-05T17-56-13Z-brainstorm-into`, the implementation that builds it.
+**Implementation:** `2026-12-05T17-56-13Z-brainstorm-into`, the implementation that builds it.
 
 ## Settled
 

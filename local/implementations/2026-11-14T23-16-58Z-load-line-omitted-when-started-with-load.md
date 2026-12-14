@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/load-line-omitted-when-started-with-load`
+- **Implementation branch:** `feature/worktree/load-line-omitted-when-started-with-load`
 - **Base:** `8f140228`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-load-line-omitted-when-started-with-load`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

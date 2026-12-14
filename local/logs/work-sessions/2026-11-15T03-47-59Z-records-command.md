@@ -40,7 +40,7 @@ The rule a-reply-that-writes-a-record-ends-with-the-records-path now says that `
 ## Where the durable records live
 
 - `local/items/`: the merged idea, Realized, and the two ideas it superseded.
-- `local/progressions/`: the records command progression record.
+- `local/implementations/`: the records command progression record.
 - `local/logs/log/`: an entry for each change of state and each settled resolution.
 - `system/foundation/skills/records/` and the rule a-reply-that-writes-a-record-ends-with-the-records-path.
 

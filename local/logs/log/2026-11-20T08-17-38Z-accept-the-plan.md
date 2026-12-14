@@ -11,7 +11,7 @@ The question, put through the selection interface:
 > 3. Create the branch feature/worktree/progression-replaces-implementation in a worktree at ../slasher-feature-worktree-progression-replaces-implementation.
 > 4. Write the install.sh tests first. Write one test for each change: the directory, the item state line, the branch line in records that have not concluded, the Implementation line in items, the paths in items, the record text, and the file names.
 > 5. Implement each change in install.sh, so that its test passes.
-> 6. Change the status line script and every other script to read progressions/ and the Progression branch line. Update their tests.
+> 6. Change the status line script and every other script to read implementations/ and the Progression branch line. Update their tests.
 > 7. Rename the rules. Change their text only where implementation means the record.
 > 8. Add progression and progression record to the foundation vocabulary, with the substitution.
 > 9. Change the skills, their help, and the command table.

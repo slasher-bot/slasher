@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/private-session`
+- **Implementation branch:** `feature/worktree/private-session`
 - **Base:** `c5d951cf`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-private-session`.
 - **Participation:** unattended.

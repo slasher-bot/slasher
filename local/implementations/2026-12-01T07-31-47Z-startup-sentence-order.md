@@ -18,7 +18,7 @@ Realizes the work item `2026-12-01T07-29-59Z-the-startup-sentence-lists-the-othe
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** none. The work is built on `master`.
+- **Implementation branch:** none. The work is built on `master`.
 - **Working location:** the current branch, `master`. Nothing is created, and there is nothing to merge.
 - **Participation:** unattended
 - **Forecast:** none given.

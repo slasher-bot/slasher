@@ -18,7 +18,7 @@ Resolves the item `2026-11-16T05-27-01Z-package-refresh-contests-control-of-a-pr
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/agents-md-bootstrap`
+- **Implementation branch:** `feature/worktree/agents-md-bootstrap`
 - **Base:** `f8c0ebf3`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-agents-md-bootstrap`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

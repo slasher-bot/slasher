@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/process-question-log`
+- **Implementation branch:** `feature/worktree/process-question-log`
 - **Base:** `47291ea`, from `master`
 - **Working location:** branch and worktree, chosen at the start. The worktree is `../waytide-feature-worktree-process-question-log`, and the main working tree stays on `master`.
 - **Participation:** unattended, chosen at the start.

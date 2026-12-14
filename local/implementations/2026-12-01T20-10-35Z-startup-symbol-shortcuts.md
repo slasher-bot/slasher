@@ -18,7 +18,7 @@ Realizes the work item `2026-12-01T07-47-38Z-the-startup-sentence-names-shortcut
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/startup-symbol-shortcuts`
+- **Implementation branch:** `implementation/worktree/startup-symbol-shortcuts`
 - **Base:** `a5119063`, from `master`
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-startup-symbol-shortcuts`. This working tree stays on `master`.
 - **Participation:** unattended

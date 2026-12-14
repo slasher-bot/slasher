@@ -18,7 +18,7 @@ Realizes the item `2026-11-17T07-48-33Z-package-update-runs-the-installers-migra
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/update-runs-migrations`
+- **Implementation branch:** `feature/worktree/update-runs-migrations`
 - **Base:** `b9741890`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-update-runs-migrations`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

@@ -18,7 +18,7 @@ Realizes the correction item `2026-11-22T02-01-04Z-location-and-participation-ar
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/questions-asked-at-start`
+- **Implementation branch:** `implementation/worktree/questions-asked-at-start`
 - **Base:** `3354fa7e`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-questions-asked-at-start`. The main working tree stays on `master`.
 - **Participation:** unattended, as the engineer asked.

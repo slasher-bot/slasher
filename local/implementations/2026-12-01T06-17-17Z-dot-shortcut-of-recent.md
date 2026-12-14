@@ -18,7 +18,7 @@ Realizes the work item `2026-12-01T05-54-54Z-dot-becomes-the-shortcut-of-recent`
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/dot-shortcut-of-recent`
+- **Implementation branch:** `implementation/worktree/dot-shortcut-of-recent`
 - **Base:** `0fc6baff`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-dot-shortcut-of-recent`. This working tree stays on `master`.
 - **Participation:** unattended

@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/status-line-second-line`
+- **Implementation branch:** `feature/worktree/status-line-second-line`
 - **Base:** `882f6f13`, from `master`
 - **Working location:** branch and worktree, chosen at the start. The worktree is `../slasher-feature-worktree-status-line-second-line`, and the main working tree stays on `master`.
 - **Participation:** attended, chosen at the start.

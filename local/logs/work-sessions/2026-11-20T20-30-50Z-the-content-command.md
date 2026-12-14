@@ -42,8 +42,8 @@ The review at `/content complete` is offered only where the `prose` package is a
 ## Where the durable records live
 
 - The work item: `local/items/2026-11-20T06-40-24Z-content-items.md`
-- The feature: `local/progressions/2026-11-20T20-17-39Z-content-command.md`
-- The status-readiness feature: `local/progressions/2026-11-20T19-19-26Z-status-readiness.md`
+- The feature: `local/implementations/2026-11-20T20-17-39Z-content-command.md`
+- The status-readiness feature: `local/implementations/2026-11-20T19-19-26Z-status-readiness.md`
 - The content rule: `system/foundation/source/content-is-a-progression-without-the-steps-that-serve-only-code.md`
 - The line-edit rule: `system/prose/source/line-edit-walks-the-content-paragraph-by-paragraph-then-sentence-by-sentence.md`
 - The skills: `system/foundation/skills/content/` and `contents/`

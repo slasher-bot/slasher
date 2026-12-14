@@ -18,7 +18,7 @@ The work changes a rule and no script, so it is content work, and runs through n
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/phase-commits-squashed`
+- **Implementation branch:** `feature/worktree/phase-commits-squashed`
 - **Base:** `06be9e05`, from `master`, the commit that adds this record
 - **Working location:** branch and worktree, chosen at the start. The worktree is `../slasher-feature-worktree-phase-commits-squashed`, and the main working tree stays on `master`.
 - **Participation:** none asked. The work is content work.

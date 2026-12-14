@@ -5,7 +5,7 @@
 
 **As the engineer stated it:** Private documents
 
-**Progression:** `2026-11-13T06-10-36Z-private-documents`
+**Implementation:** `2026-11-13T06-10-36Z-private-documents`
 
 ---
 

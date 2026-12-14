@@ -18,7 +18,7 @@ Realizes the item `2026-11-16T05-06-34Z-a-projects-local-directory-can-be-locate
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/relocatable-local-directory`
+- **Implementation branch:** `feature/worktree/relocatable-local-directory`
 - **Base:** `ac090d9c`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-relocatable-local-directory`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

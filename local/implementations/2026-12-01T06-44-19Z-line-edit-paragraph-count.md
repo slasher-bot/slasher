@@ -18,7 +18,7 @@ Realizes the work item `2026-12-01T06-35-47Z-line-edit-shows-the-paragraph-count
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/line-edit-paragraph-count`
+- **Implementation branch:** `implementation/worktree/line-edit-paragraph-count`
 - **Base:** `a8b669c6`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-line-edit-paragraph-count`. This working tree stays on `master`.
 - **Participation:** unattended

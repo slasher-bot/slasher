@@ -34,7 +34,7 @@ The engineer declared the test affirmed, and confirmed that it concludes the imp
 ## Where the durable records live
 
 - The work item: `local/items/2026-11-21T01-46-33Z-threaded-replies.md`
-- The implementation: `local/progressions/2026-11-21T03-46-06Z-threaded-replies.md`
+- The implementation: `local/implementations/2026-11-21T03-46-06Z-threaded-replies.md`
 - The loop record: `local/logs/loops/2026-11-21T03-58-14Z-threaded-replies.md`
 - The test: `test/automated/imap/fetch-threaded-reply.sh`
 - The email configuration: `local/email/slasher-email.toml`

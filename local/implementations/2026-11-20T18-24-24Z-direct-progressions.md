@@ -18,7 +18,7 @@ Realizes the idea `2026-11-20T04-43-41Z-progressions-are-created-and-started-dir
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/direct-progressions`
+- **Implementation branch:** `feature/worktree/direct-progressions`
 - **Base:** `c0cf73a6`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-direct-progressions`
 - **Participation:** unattended, stated by the engineer in the request. The question was not asked.

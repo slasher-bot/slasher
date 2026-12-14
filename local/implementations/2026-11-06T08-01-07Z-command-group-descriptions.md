@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/command-group-descriptions`
+- **Implementation branch:** `feature/command-group-descriptions`
 - **Base:** `db8f478`, from `master`
 - **Working location:** branch only, chosen at the start. The working tree switches back to `master` at the conclusion.
 - **Participation:** not asked. The work is help text, which is content, and the design-by-efferent-does-not-govern-content-work local rule leaves content work out of the loop.

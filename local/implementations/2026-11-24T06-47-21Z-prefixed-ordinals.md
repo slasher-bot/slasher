@@ -18,7 +18,7 @@ Realizes the work item `2026-11-24T02-53-34Z-items-and-progressions-are-referred
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/prefixed-ordinals`
+- **Implementation branch:** `implementation/worktree/prefixed-ordinals`
 - **Base:** `fb7cb0e4`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-prefixed-ordinals`. The main working tree stays on `master`.
 - **Participation:** unattended, as the engineer asked.

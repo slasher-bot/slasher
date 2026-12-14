@@ -18,7 +18,7 @@ Realizes the problem `2026-11-20T04-20-12Z-an-unrecorded-session-withholds-answe
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/unrecorded-session-answers`
+- **Implementation branch:** `feature/worktree/unrecorded-session-answers`
 - **Base:** `d5131a0c`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-unrecorded-session-answers`
 - **Participation:** unattended, stated by the engineer in the request. The question was not asked.

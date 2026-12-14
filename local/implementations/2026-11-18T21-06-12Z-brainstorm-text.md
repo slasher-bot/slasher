@@ -18,7 +18,7 @@ Realizes the item `2026-11-18T20-51-08Z-a-brainstorm-line-takes-a-single-input-a
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** none. The work is built on `master`.
+- **Implementation branch:** none. The work is built on `master`.
 - **Base:** `e62ff034`, from `master`
 - **Working location:** the current branch, `master`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

@@ -28,7 +28,7 @@
 - **2026-11-15** — *Conclude* replaces *finish*, as in *a piece of work concluded*. **As the engineer stated it:** "Use conclude instead of finish"
 - **2026-11-15** — Goals, aspirations, designs, notes, and brainstorms keep starting Recorded. Designs, notes, and brainstorms stay Recorded. **As the engineer stated it:** "It stays as it is"
 
-**Progression:** `2026-11-14T23-32-59Z-begin-start-end-conclude-harmonized`
+**Implementation:** `2026-11-14T23-32-59Z-begin-start-end-conclude-harmonized`
 
 ---
 

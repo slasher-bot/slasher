@@ -22,7 +22,7 @@ Registries at more than one level, which the item has not settled, are out of sc
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/base-and-system-projects`
+- **Implementation branch:** `feature/worktree/base-and-system-projects`
 - **Base:** `88604797`, from `master`
 - **Working location:** branch and worktree, chosen at the start. The worktree is `../slasher-feature-worktree-base-and-system-projects`, and the main working tree stays on `master`.
 - **Participation:** attended, chosen at the start, through outcome 5. Unattended from outcome 6, at the engineer's direction.

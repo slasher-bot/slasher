@@ -16,7 +16,7 @@
 
 - **Tags:** [experiment]
 - **Upstream branch:** `master`
-- **Progression branch:** `experiment/worktree/third-party-marketplace`
+- **Implementation branch:** `experiment/worktree/third-party-marketplace`
 - **Base:** `561bbb9a`, from `master`
 - **Working location:** branch and worktree, at `../slasher-experiment-worktree-third-party-marketplace`, chosen at the start.
 - **Participation:** attended, chosen at the start.

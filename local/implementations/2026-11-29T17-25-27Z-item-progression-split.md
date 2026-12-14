@@ -18,7 +18,7 @@ Realizes the work item `2026-11-26T20-05-54Z-information-is-not-lost-between-ite
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/item-progression-split`
+- **Implementation branch:** `implementation/worktree/item-progression-split`
 - **Base:** `c7787f18`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-item-progression-split`. The main working tree stays on `master`.
 - **Participation:** unattended, as the engineer asked.

@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/private-session-commands`
+- **Implementation branch:** `feature/worktree/private-session-commands`
 - **Base:** `9b10ef20`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-private-session-commands`, chosen when the feature was created.
 - **Participation:** unattended, chosen when the feature was created.

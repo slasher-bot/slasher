@@ -18,7 +18,7 @@ Realizes the problem item `2026-11-22T06-31-22Z-package-refresh-fails-looking-fo
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/package-fetch-https`
+- **Implementation branch:** `implementation/worktree/package-fetch-https`
 - **Base:** `3115b00f`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-package-fetch-https`. The main working tree stays on `master`.
 - **Participation:** unattended

@@ -28,7 +28,7 @@ Asked to conclude it, the engineer selected Completed, and the merge, the worktr
 
 ## Where the durable records live
 
-- The implementation: `local/progressions/2026-11-21T02-42-29Z-email-summaries.md`
+- The implementation: `local/implementations/2026-11-21T02-42-29Z-email-summaries.md`
 - The work items: `local/items/2026-11-21T01-31-32Z-summarize-messages-after-imap-receives-them.md` and `local/items/2026-11-21T01-31-58Z-summarize-a-message-after-smtp-sends-it.md`
 - The rules: `system/imap/source/email-fetches-the-accounts-named-and-lists-them-without-credentials.md` and `system/smtp/source/smtp-sends-a-message-only-after-the-engineer-confirms-it.md`
 

@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/existing-agents-md-install`
+- **Implementation branch:** `feature/worktree/existing-agents-md-install`
 - **Base:** `e52d2155`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-existing-agents-md-install`, chosen when the feature was created.
 - **Participation:** attended, chosen when the feature was created, then unattended from the `/install` skill on, at the engineer's direction.

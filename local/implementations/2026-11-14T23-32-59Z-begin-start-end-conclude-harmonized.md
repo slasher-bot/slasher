@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/begin-start-end-conclude-harmonized`
+- **Implementation branch:** `feature/worktree/begin-start-end-conclude-harmonized`
 - **Base:** `f51e2345`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-begin-start-end-conclude-harmonized`, chosen at the start.
 - **Participation:** not asked. The work is content work, which the local rule on Design By Efferent and content work holds off the method.

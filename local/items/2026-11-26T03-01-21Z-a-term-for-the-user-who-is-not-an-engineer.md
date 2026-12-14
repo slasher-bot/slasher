@@ -25,7 +25,7 @@ The implementation `2026-11-29T18-05-10Z-operator-term` carries this item's work
 
 - **2026-11-29** — **As the engineer stated it:** The user may not always be an engineer in the future. This is especially true of content projects.
 
-**2026-11-29 — Concluded.** The implementation `2026-11-29T18-05-10Z-operator-term` concluded Completed: `local/progressions/2026-11-29T18-05-10Z-operator-term.md`.
+**2026-11-29 — Concluded.** The implementation `2026-11-29T18-05-10Z-operator-term` concluded Completed: `local/implementations/2026-11-29T18-05-10Z-operator-term.md`.
 
 ---
 

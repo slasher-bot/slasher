@@ -46,7 +46,7 @@ The engineer concluded the feature Completed. It merged to `master`, and the aut
 ## Where the durable records live
 
 - `local/items/`: the AGENTS.md problem item, Resolved, with the test results.
-- `local/progressions/`: the existing AGENTS.md install progression record.
+- `local/implementations/`: the existing AGENTS.md install progression record.
 - `local/logs/loops/`: the loop record, attended and then unattended.
 - `local/logs/log/`: an entry for each decision and each change of state.
 - `system/foundation/install.sh`, `slasher-install`, the `install` skill, and the tests under `test/automated/install-agents-md/` and `test/automated/slasher-install/agents-md/`.

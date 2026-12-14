@@ -21,7 +21,7 @@ The work changes rules and skills and no script, so it is content work, and runs
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/verdict-question-at-the-end`
+- **Implementation branch:** `feature/verdict-question-at-the-end`
 - **Base:** `1a106d77`, from `master`
 - **Working location:** branch only, chosen at the start.
 - **Participation:** none asked. The work is content work.

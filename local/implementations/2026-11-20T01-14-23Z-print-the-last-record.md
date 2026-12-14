@@ -18,7 +18,7 @@ Realizes the item `2026-11-19T17-17-58Z-print-prints-the-last-record`.
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/print-the-last-record`
+- **Implementation branch:** `feature/worktree/print-the-last-record`
 - **Base:** `c870e729`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-print-the-last-record`
 - **Participation:** unattended.

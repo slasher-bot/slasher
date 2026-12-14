@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/current-command`
+- **Implementation branch:** `feature/worktree/current-command`
 - **Base:** `4bcc2693`, from `master`
 - **Working location:** branch and worktree, chosen at the start. The worktree is `../waytide-feature-worktree-current-command`, and the main working tree stays on `master`.
 - **Participation:** attended, chosen at the start.

@@ -18,7 +18,7 @@ Realizes the idea `2026-11-20T19-31-16Z-remove-the-forecast-question-from-progre
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/no-forecast-question`
+- **Implementation branch:** `feature/no-forecast-question`
 - **Base:** `d0451873`, from `master`
 - **Working location:** branch only. This working tree switches to the branch, and back at the conclusion.
 - **Participation:** unattended, stated by the engineer in the request. The question was not asked.

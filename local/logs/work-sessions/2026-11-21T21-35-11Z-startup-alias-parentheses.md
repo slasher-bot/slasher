@@ -40,7 +40,7 @@ The engineer asked for the work to be completed. The implementation concluded Co
 ## Where the durable records live
 
 - The work item: `local/items/2026-11-21T21-23-00Z-the-startup-sentence-puts-a-shortcut-alias-in-parentheses.md`
-- The implementation: `local/progressions/2026-11-21T21-24-19Z-startup-alias-parentheses.md`
+- The implementation: `local/implementations/2026-11-21T21-24-19Z-startup-alias-parentheses.md`
 - The rule: the a-command-domain-carries-its-rows-of-the-command-table rule
 - The build: `system/foundation/assemble-plugin.sh`
 - The test: `test/automated/assemble-plugin/command-table-startup-shortcut-alias.sh`

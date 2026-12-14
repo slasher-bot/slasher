@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** none. The feature is built on `master`.
+- **Implementation branch:** none. The feature is built on `master`.
 - **Base:** `e680c211`, on `master`
 - **Working location:** the current branch, chosen at the start.
 - **Participation:** attended at the start, then unattended from the actuation hinge on, at the engineer's instruction.

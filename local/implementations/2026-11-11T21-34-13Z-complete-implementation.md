@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/complete-implementation`
+- **Implementation branch:** `feature/worktree/complete-implementation`
 - **Base:** `e62997ca`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-complete-implementation`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

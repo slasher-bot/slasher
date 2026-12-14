@@ -18,7 +18,7 @@ Realizes the work items `2026-11-21T01-31-32Z-summarize-messages-after-imap-rece
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/email-summaries`
+- **Implementation branch:** `implementation/worktree/email-summaries`
 - **Base:** `d0c8ebc1`, from `master`
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-email-summaries`. The main working tree stays on `master`.
 - **Participation:** unattended, stated by the engineer in the request. The question was not asked.

@@ -83,8 +83,8 @@ The engineer started the idea "A pros and cons command for the last question" as
 
 - Rules, in `system/foundation/source/`: packages-lists-the-installed-packages, a-command-domain-carries-its-rows-of-the-command-table, package-refresh-and-install-run-foundations-scripts, item-status-reports-an-items-state-what-exists-and-what-is-left, progression-status-reports-its-phases-its-state-what-exists-and-what-is-left, status-reports-on-the-work-under-way-or-the-record-named
 - Items, in `local/items/`: the eight named above
-- The feature record for the pros and cons command, in `local/progressions/`
-- The feature and loop records for `/private` and `/private end`, in `local/progressions/` and `local/logs/loops/`
+- The feature record for the pros and cons command, in `local/implementations/`
+- The feature and loop records for `/private` and `/private end`, in `local/implementations/` and `local/logs/loops/`
 - Log entries, in `local/logs/log/`, from `2026-11-16T05-27-01Z` to `2026-11-16T22-52-47Z`
 - Commits: `8b0d8bc9` through `af0f4a79` on `master`
 

@@ -5,7 +5,7 @@
 
 Update consuming projects, as well as the repository.
 
-**Progression:** `2026-11-13T08-54-58Z-refresh-after-publish`
+**Implementation:** `2026-11-13T08-54-58Z-refresh-after-publish`
 
 ---
 

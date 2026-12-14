@@ -3809,7 +3809,7 @@ The read fell from 177,387 characters to 177,172.
 
       **The move took a hazard with it.** The mark's backslashes had to be doubled here. The notice is interpolated into a JSON string by `printf` with no escaping, and a lone backslash begins a JSON escape sequence. `\_` is not a valid one, the harness fails to parse the output, and **the notice disappears with no error at all**. That constraint is now off the art entirely. It still governs everything else this hook emits, and the load line's no-quotation-marks rule below is the same hazard arriving through a different character.
 
-      Each record under `waytide/local/progressions/` is read for its canonical `**State:**` line (see the implementations-convention). An experiment whose state is **Affirmed**, **Refuted**, **Inconclusive**, **Abandoned**, or **Superseded** has concluded, as has a feature that is **Completed**, **Abandoned**, or **Superseded**. Those are not reported. **Suspended** and a record carrying no state line are. When every implementation has concluded that line is absent entirely, so the notice grows only when there is something open.
+      Each record under `waytide/local/implementations/` is read for its canonical `**State:**` line (see the implementations-convention). An experiment whose state is **Affirmed**, **Refuted**, **Inconclusive**, **Abandoned**, or **Superseded** has concluded, as has a feature that is **Completed**, **Abandoned**, or **Superseded**. Those are not reported. **Suspended** and a record carrying no state line are. When every implementation has concluded that line is absent entirely, so the notice grows only when there is something open.
 
       **Why the notice carries it.** The lifecycle requires that an experiment never be left silently open, but nothing was enforcing that in every session. The working directories under `waytide/` are not read at session start, so an open experiment goes unnoticed unless something names it. An experiment worked in a **worktree** leaves no trace at all in the main working tree, which stays on the upstream branch. So not even the branch name gives it away. The configuration that best isolates an experiment is the one that most easily loses track of it.
 
@@ -3979,7 +3979,7 @@ The read fell from 177,387 characters to 177,172.
     ```
 
     - **The install line enumerates what is on disk.** A directory carrying a `README.md` is a package, which tells a grouped package from the grouping directory above it. Nothing prints a fixed list.
-    - **The open line names experiments and features that have not concluded**, read from each record's `**State:**` line under `waytide/local/progressions/`. An experiment that is Affirmed, Refuted, Inconclusive, Abandoned, or Superseded has concluded, as has a feature that is Completed, Abandoned, or Superseded. One that is Suspended or carries no state line is reported. With nothing open the line is absent. It exists because an experiment must never be left silently open, and one worked in a worktree leaves no trace in the main working tree.
+    - **The open line names experiments and features that have not concluded**, read from each record's `**State:**` line under `waytide/local/implementations/`. An experiment that is Affirmed, Refuted, Inconclusive, Abandoned, or Superseded has concluded, as has a feature that is Completed, Abandoned, or Superseded. One that is Suspended or carries no state line is reported. With nothing open the line is absent. It exists because an experiment must never be left silently open, and one worked in a worktree leaves no trace in the main working tree.
     - **The close is always present**: the caveat, then the command on a line of its own, last. A blank line precedes the close, after any open line, because the close asks and everything above it reports. A second blank line stands the command alone, so it is read and copied without reading past anything. The caveat says `a few moments`, because the read is a wait an engineer sees.
     - **The command names the read outright**, so an engineer new to the system can act on it. Something the engineer types is required in any case, since the agent produces nothing until the engineer speaks. This gives up a contentless foil word whose only effect came through the hook's channel, so that channel is no longer testable from ordinary use. The trade of observability for legibility is deliberate.
     - **The notice says `installed`, never `loaded`.** A hook runs before the session, so it can observe that the packages are on disk and the configuration is live, and not that any rule was read. The close's `are loaded` describes what the session does next and reports no read. Call it the session-start notice, not the load notice. The status line reports the system active, a claim about the configuration rather than the agent.
@@ -4766,7 +4766,7 @@ The read fell from 177,387 characters to 177,172.
     6. Between the install line and the closing ask, the notice reports experiments and features that have not concluded, together on one further line, when there are any.
     7. The session-start notice carries no mark; the mark is printed by a hook of its own when the engineer types `load waytide`.
     8. Everything the `SessionStart` hook emits must be valid inside a JSON string built by `printf` with no escaping: a lone backslash must not appear, since it begins an invalid JSON escape sequence.
-    9. Each record under `waytide/local/progressions/` is read for its canonical `**State:**` line.
+    9. Each record under `waytide/local/implementations/` is read for its canonical `**State:**` line.
     10. An experiment whose state is Affirmed, Refuted, Inconclusive, Abandoned, or Superseded, and a feature that is Completed, Abandoned, or Superseded, are not reported in the notice.
     11. An implementation that is Suspended, or whose record carries no state line, is reported in the notice.
     12. When every implementation has concluded, the open-implementations line is absent from the notice entirely.
@@ -4857,7 +4857,7 @@ The read fell from 177,387 characters to 177,172.
     6 kept: "The open line names experiments and features that have not concluded" and "A blank line precedes the close, after any open line"
     7 kept: "The notice carries no mark. The startup display prints it", together with "When the engineer types `load waytide`, a `UserPromptSubmit` hook runs ... startup-display.sh"
     8 kept: "No quotation marks, and no lone backslash, in anything the hook emits. `printf` interpolates ... with no escaping ... a lone backslash begins an invalid escape."
-    9 kept: "read from each record's `**State:**` line under `waytide/local/progressions/`"
+    9 kept: "read from each record's `**State:**` line under `waytide/local/implementations/`"
     10 kept: "An experiment that is Affirmed, Refuted, Inconclusive, Abandoned, or Superseded has concluded, as has a feature that is Completed, Abandoned, or Superseded."
     11 kept: "One that is Suspended or carries no state line is reported."
     12 kept: "With nothing open the line is absent."
@@ -4936,7 +4936,7 @@ The read fell from 177,387 characters to 177,172.
     6 kept: "The open line names experiments and features that have not concluded" / "A blank line precedes the close, after any open line" (one line, placed between install line and close in the example)
     7 kept: "The notice carries no mark. The startup display prints it" / "When the engineer types `load waytide`, a `UserPromptSubmit` hook runs ... startup-display.sh"
     8 kept: "no lone backslash, in anything the hook emits. `printf` interpolates ... with no escaping ... a lone backslash begins an invalid escape"
-    9 kept: "read from each record's `**State:**` line under `waytide/local/progressions/`"
+    9 kept: "read from each record's `**State:**` line under `waytide/local/implementations/`"
     10 kept: "An experiment that is Affirmed, Refuted, Inconclusive, Abandoned, or Superseded has concluded, as has a feature that is Completed, Abandoned, or Superseded" (with "names experiments and features that have not concluded")
     11 kept: "One that is Suspended or carries no state line is reported."
     12 kept: "With nothing open the line is absent."

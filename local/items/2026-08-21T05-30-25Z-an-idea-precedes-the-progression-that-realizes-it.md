@@ -16,7 +16,7 @@ The feature or experiment could start immediately, or indefinitely. It is the en
 
 **The relation between them is carried by neither.** No convention asks a progression to name the idea it realizes, and none asks an idea to name its progression.
 
-**Where the sequence appears in the corpus.** Of the seventeen records in `local/progressions/`, three name a planning artifact, one of them written today. The observation is about how the sequence reads where it is used, and the count neither supports nor weakens it.
+**Where the sequence appears in the corpus.** Of the seventeen records in `local/implementations/`, three name a planning artifact, one of them written today. The observation is about how the sequence reads where it is used, and the count neither supports nor weakens it.
 
 **`Realized` is the state on the idea's side.** The ideas-convention gives it as *what the idea describes exists*, which is what a completed progression produces. Nothing connects the two records, so an idea's state moves by hand or not at all.
 

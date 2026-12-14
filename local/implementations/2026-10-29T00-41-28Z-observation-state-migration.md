@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/observation-state-migration`
+- **Implementation branch:** `feature/worktree/observation-state-migration`
 - **Base:** `02b25ba`, from `master`
 - **Working location:** branch and worktree, chosen at the start. The worktree is `../waytide-feature-worktree-observation-state-migration`, and the main working tree stays on `master`.
 - **Participation:** unattended, chosen at the start.

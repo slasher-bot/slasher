@@ -18,7 +18,7 @@ Realizes the work item `2026-11-22T02-02-49Z-lists-show-a-short-form-of-the-date
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/lists-show-short-date`
+- **Implementation branch:** `implementation/worktree/lists-show-short-date`
 - **Base:** `130e228c`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-lists-show-short-date`. The main working tree stays on `master`.
 - **Participation:** unattended, as the engineer asked.

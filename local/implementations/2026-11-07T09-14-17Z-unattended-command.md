@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/unattended-command`
+- **Implementation branch:** `feature/worktree/unattended-command`
 - **Base:** `713678e8`, from `master`
 - **Working location:** branch and worktree, chosen at the start. The worktree is `../slasher-feature-worktree-unattended-command`, and the main working tree stays on `master`.
 - **Participation:** attended, chosen at the start.

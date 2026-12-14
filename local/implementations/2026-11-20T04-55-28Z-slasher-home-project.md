@@ -18,7 +18,7 @@ Realizes the idea `2026-11-20T02-52-38Z-a-built-in-slasher-home-project`.
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/slasher-home-project`
+- **Implementation branch:** `feature/worktree/slasher-home-project`
 - **Base:** `09a8a2db`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-slasher-home-project`
 - **Participation:** unattended, stated by the engineer in the request. The question was not asked.

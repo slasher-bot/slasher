@@ -18,7 +18,7 @@ Realizes the item `2026-11-19T17-17-49Z-open-opens-the-last-record`.
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/open-the-last-record`
+- **Implementation branch:** `feature/worktree/open-the-last-record`
 - **Base:** `76c99a46`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-open-the-last-record`
 - **Participation:** unattended.

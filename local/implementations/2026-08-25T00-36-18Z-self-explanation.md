@@ -21,7 +21,7 @@
 ## Setup
 
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/self-explanation`
+- **Implementation branch:** `feature/self-explanation`
 - **Base:** `434cc4d` on `master`
 - **Working location:** branch only
 - **Tags:** [feature]

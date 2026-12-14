@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/universal-toml-configuration`
+- **Implementation branch:** `feature/worktree/universal-toml-configuration`
 - **Base:** `5df76a68`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-universal-toml-configuration`, chosen when the feature was created.
 - **Participation:** unattended, chosen when the feature was created.

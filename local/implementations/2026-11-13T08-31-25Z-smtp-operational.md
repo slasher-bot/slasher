@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/smtp-operational`
+- **Implementation branch:** `feature/worktree/smtp-operational`
 - **Base:** `eb68e270`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-smtp-operational`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

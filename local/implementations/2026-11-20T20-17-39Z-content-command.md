@@ -18,7 +18,7 @@ Realizes the work item `2026-11-20T06-40-24Z-content-items`.
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/content-command`
+- **Implementation branch:** `feature/worktree/content-command`
 - **Base:** `f80f4ed7`, from `master`
 - **Working location:** a branch and a worktree, at `../slasher-feature-worktree-content-command`. The main working tree stays on `master`.
 - **Participation:** unattended, stated by the engineer in the request. The question was not asked.

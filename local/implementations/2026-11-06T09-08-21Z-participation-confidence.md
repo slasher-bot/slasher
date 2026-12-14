@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/participation-confidence`
+- **Implementation branch:** `feature/worktree/participation-confidence`
 - **Base:** `9dd22bb`, from `master`
 - **Working location:** branch and worktree, chosen at the start. The worktree is `../waytide-feature-worktree-participation-confidence`, and the main working tree stays on `master`.
 - **Participation:** not asked. The work is a rule's text, which is content, and the design-by-efferent-does-not-govern-content-work local rule leaves content work out of the loop.

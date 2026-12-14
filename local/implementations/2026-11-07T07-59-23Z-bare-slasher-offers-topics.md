@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/bare-slasher-offers-topics`
+- **Implementation branch:** `feature/worktree/bare-slasher-offers-topics`
 - **Base:** `a09d41b0`, from `master`
 - **Working location:** branch and worktree, chosen at the start. The worktree is `../slasher-feature-worktree-bare-slasher-offers-topics`, and the main working tree stays on `master`.
 - **Participation:** unattended, chosen at the start.

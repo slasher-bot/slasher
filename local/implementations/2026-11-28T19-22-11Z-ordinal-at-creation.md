@@ -18,7 +18,7 @@ Realizes the work item `2026-11-26T20-05-25Z-a-new-records-ordinal-is-printed-wh
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/ordinal-at-creation`
+- **Implementation branch:** `implementation/worktree/ordinal-at-creation`
 - **Base:** `33b84c6f`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-ordinal-at-creation`. The main working tree stays on `master`.
 - **Participation:** unattended, as the engineer asked.

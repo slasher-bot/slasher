@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/current-leaves-out-implementation-items`
+- **Implementation branch:** `feature/worktree/current-leaves-out-implementation-items`
 - **Base:** `a28be771`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-current-leaves-out-implementation-items`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

@@ -20,7 +20,7 @@ Slasher's plugin is listed in a Claude Code plugin marketplace. A project that i
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/publish-to-marketplace`
+- **Implementation branch:** `feature/worktree/publish-to-marketplace`
 - **Base:** `5e1e3eb6`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-publish-to-marketplace`, chosen at the start.
 - **Participation:** attended, chosen at the start.

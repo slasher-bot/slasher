@@ -51,7 +51,7 @@ Existing items and progression records are converted to these states, under a mi
 - **2026-11-09** — A kind can exist before any item uses it, and a kind can come into existence on its first use. The kinds in the table that no item carries yet need nothing added.
 - **2026-11-09** — An item tagged both `[idea]` and `[design]` concludes as an idea. The idea has primacy.
 
-**Progression:** the feature `2026-11-10T04-49-07Z-harmonized-states` carries this plan's work. It is Completed, so the plan is Realized.
+**Implementation:** the feature `2026-11-10T04-49-07Z-harmonized-states` carries this plan's work. It is Completed, so the plan is Realized.
 
 ## Tasks
 

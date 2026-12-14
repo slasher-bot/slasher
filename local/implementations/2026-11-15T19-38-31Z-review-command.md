@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/review-command`
+- **Implementation branch:** `feature/worktree/review-command`
 - **Base:** `99ada0e4`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-review-command`, chosen when the feature was created.
 - **Participation:** attended, chosen when the feature was created.

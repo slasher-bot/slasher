@@ -451,7 +451,7 @@ Abbreviations for owners and places: `F/` = system/foundation/source/, `L/` = sy
 - F/rules-may-establish-a-mindset-rather-than-a-mechanic.md, items 7-8: on-demand.md, ~250
 - Total: read.md 0; on-demand.md ~435
 
-## 70. The layout of `waytide/local/`: `logs/` (`log/`, `loops/`, `work-sessions/`) and `items/`, `progressions/`, `migration/`
+## 70. The layout of `waytide/local/`: `logs/` (`log/`, `loops/`, `work-sessions/`) and `items/`, `implementations/`, `migration/`
 - Owner: F/the-logs-directory-holds-the-contemporaneous-historical-records.md (for `logs/`), with F/a-projects-binding-rules-are-recorded-in-its-packages-and-its-local-rules-directory.md, "Rules and work artifacts" item 3
 - F/a-status-report-prints-a-fixed-whole-project-report.md, items 15-16: on-demand.md, ~230
 - F/dated-artifacts-are-prefixed-with-an-iso-8601-utc-datetime-and-system-rules-are-not.md, "What takes the prefix" items 2-3: on-demand.md, ~200

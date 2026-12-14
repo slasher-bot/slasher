@@ -45,7 +45,7 @@ The engineer concluded the feature Completed. It merged to `master`, and the aut
 ## Where the durable records live
 
 - `local/items/`: the code examples item, Completed, and the AGENTS.md problem item, Open.
-- `local/progressions/`: the question code examples progression record.
+- `local/implementations/`: the question code examples progression record.
 - `local/logs/loops/`: the loop record for the feature.
 - `local/logs/log/`: an entry for each decision and each change of state.
 - `system/foundation/` and `system/design-by-efferent/`: the two rules.

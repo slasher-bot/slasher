@@ -904,7 +904,7 @@ The appendix to the experiment record's rewrite of the 14 compressed rules as nu
     2. The install line enumerates what is on disk.
     3. A directory carrying a `README.md` is a package, which tells a grouped package from the grouping directory above it.
     4. Nothing prints a fixed list.
-    5. The open line names experiments and features that have not concluded, read from each record's `**State:**` line under `waytide/local/progressions/`.
+    5. The open line names experiments and features that have not concluded, read from each record's `**State:**` line under `waytide/local/implementations/`.
     6. An experiment that is Affirmed, Refuted, Inconclusive, Abandoned, or Superseded has concluded.
     7. A feature that is Completed, Abandoned, or Superseded has concluded.
     8. One that is Suspended or carries no state line is reported.
@@ -1022,7 +1022,7 @@ The appendix to the experiment record's rewrite of the 14 compressed rules as nu
     6. kept — "The open line names experiments and features that have not concluded" / "A blank line precedes the close, after any open line" (the example puts it between the install line and the close)
     7. kept — "The notice carries no mark. The startup display prints it (see the initialization-rule)." together with "When the engineer types `load waytide`, a `UserPromptSubmit` hook runs … startup-display.sh"
     8. kept — "Put no quotation marks, and no lone backslash, in anything the hook emits." / "a lone backslash begins an invalid escape"
-    9. kept — "read from each record's `**State:**` line under `waytide/local/progressions/`"
+    9. kept — "read from each record's `**State:**` line under `waytide/local/implementations/`"
     10. kept — "An experiment that is Affirmed, Refuted, Inconclusive, Abandoned, or Superseded has concluded." / "A feature that is Completed, Abandoned, or Superseded has concluded." / "names experiments and features that have not concluded"
     11. kept — "One that is Suspended or carries no state line is reported."
     12. kept — "With nothing open, the open line is absent."
@@ -1103,7 +1103,7 @@ The appendix to the experiment record's rewrite of the 14 compressed rules as nu
     6. kept — "The open line names experiments and features that have not concluded", with the example placing the open line between the install line and the close, and "after any open line"
     7. kept — "The notice carries no mark. The startup display prints it (see the initialization-rule)." together with "When the engineer types `load waytide`, a `UserPromptSubmit` hook runs ... startup-display.sh"
     8. kept — "Put no quotation marks, and no lone backslash, in anything the hook emits." / "`printf` interpolates ... with no escaping." / "a lone backslash begins an invalid escape"
-    9. kept — "read from each record's `**State:**` line under `waytide/local/progressions/`"
+    9. kept — "read from each record's `**State:**` line under `waytide/local/implementations/`"
     10. kept — "An experiment that is Affirmed, Refuted, Inconclusive, Abandoned, or Superseded has concluded." / "A feature that is Completed, Abandoned, or Superseded has concluded."
     11. kept — "One that is Suspended or carries no state line is reported."
     12. kept — "With nothing open, the open line is absent."

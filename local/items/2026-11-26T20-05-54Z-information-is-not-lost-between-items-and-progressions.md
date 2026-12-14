@@ -26,7 +26,7 @@ The implementation `2026-11-29T17-25-27Z-item-progression-split` carries this it
 - the the-progressions-directory-holds-one-record-per-progression rule: *What happened* points to the item for a design decision
 - the a-progression-runs-on-a-branch-to-a-declared-end rule: the reconciliation at the conclusion
 
-**2026-11-29 — Concluded.** The implementation `2026-11-29T17-25-27Z-item-progression-split` concluded Completed: `local/progressions/2026-11-29T17-25-27Z-item-progression-split.md`.
+**2026-11-29 — Concluded.** The implementation `2026-11-29T17-25-27Z-item-progression-split` concluded Completed: `local/implementations/2026-11-29T17-25-27Z-item-progression-split.md`.
 
 ---
 

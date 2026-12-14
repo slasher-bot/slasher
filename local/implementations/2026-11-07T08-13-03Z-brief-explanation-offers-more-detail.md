@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/brief-explanation-offers-more-detail`
+- **Implementation branch:** `feature/brief-explanation-offers-more-detail`
 - **Base:** `13b5cbbc`, from `master`
 - **Working location:** branch only, chosen at the start. This working tree switches to the branch, and back at the conclusion.
 - **Participation:** attended, chosen at the start.

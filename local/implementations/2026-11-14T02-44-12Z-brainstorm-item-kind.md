@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/brainstorm-item-kind`
+- **Implementation branch:** `feature/worktree/brainstorm-item-kind`
 - **Base:** `09a6a5fa`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-brainstorm-item-kind`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

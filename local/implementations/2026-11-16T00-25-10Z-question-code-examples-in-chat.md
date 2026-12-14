@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/question-code-examples-in-chat`
+- **Implementation branch:** `feature/worktree/question-code-examples-in-chat`
 - **Base:** `c1e8e602`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-question-code-examples-in-chat`, chosen when the feature was created.
 - **Participation:** unattended, chosen when the feature was created.

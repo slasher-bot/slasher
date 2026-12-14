@@ -18,7 +18,7 @@ Realizes the work item `2026-11-22T02-01-28Z-current-prints-no-item-totals`.
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/current-no-item-totals`
+- **Implementation branch:** `implementation/worktree/current-no-item-totals`
 - **Base:** `3ca311e6`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-current-no-item-totals`. The main working tree stays on `master`.
 - **Participation:** unattended, by `/!`.

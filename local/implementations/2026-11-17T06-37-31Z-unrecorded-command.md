@@ -18,7 +18,7 @@ Realizes the item `2026-11-17T06-20-07Z-an-unrecorded-command`.
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/unrecorded-command`
+- **Implementation branch:** `feature/worktree/unrecorded-command`
 - **Base:** `d9664dca`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-unrecorded-command`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

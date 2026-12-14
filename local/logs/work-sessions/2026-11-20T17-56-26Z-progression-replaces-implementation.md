@@ -14,7 +14,7 @@ The engineer doubted that *implementation* still held once content was addressed
 
 ## 3. The rename's scope
 
-The work item settled the rest: the directory becomes `progressions/`; the item state Implementation becomes Progression; `install.sh` makes the change in each Slasher project; it renames the branch line, an item's Implementation line, and the paths; record file names are renamed; historical records are corrected too; only the record sense changes, and the implementation hinge keeps its name; rule names take the word by substitution; a progression's file is a **progression record**; record titles such as `Feature —` stay; journal entries are left as written; the `foundation` vocabulary defines the terms; and the rename comes before content, which waits for it.
+The work item settled the rest: the directory becomes `implementations/`; the item state Implementation becomes Progression; `install.sh` makes the change in each Slasher project; it renames the branch line, an item's Implementation line, and the paths; record file names are renamed; historical records are corrected too; only the record sense changes, and the implementation hinge keeps its name; rule names take the word by substitution; a progression's file is a **progression record**; record titles such as `Feature —` stay; journal entries are left as written; the `foundation` vocabulary defines the terms; and the rename comes before content, which waits for it.
 
 ## 4. A migration may conform historical records
 
@@ -33,7 +33,7 @@ The feature `2026-11-20T08-18-26Z-progression-replaces-implementation` ran in a 
 ## Glossary
 
 - **progression** — a bounded piece of work on its own branch, carried to a declared end: a feature, an experiment, and in time a piece of content.
-- **progression record** — the file in `local/progressions/` that carries a progression from its creation to its declared end.
+- **progression record** — the file in `local/implementations/` that carries a progression from its creation to its declared end.
 - **content** — the kind of progression whose product is prose, pages, or other media rather than code.
 - **the record sense and the code sense** — *implementation* as the record of a feature or an experiment, which became *progression*, and *implementation* as the code that satisfies a test, which keeps its word.
 
@@ -41,11 +41,11 @@ The feature `2026-11-20T08-18-26Z-progression-replaces-implementation` ran in a 
 
 - The work items: `local/items/2026-11-20T06-40-24Z-content-items.md` and `local/items/2026-11-20T07-31-09Z-progression-replaces-implementation.md`
 - The idea: `local/items/2026-11-20T04-43-41Z-progressions-are-created-and-started-directly.md`
-- The feature: `local/progressions/2026-11-20T08-18-26Z-progression-replaces-implementation.md`
+- The feature: `local/implementations/2026-11-20T08-18-26Z-progression-replaces-implementation.md`
 - The migration record: `local/migration/2026-11-20T08-18-26Z-implementation-becomes-progression.md`
 - The loop record: `local/logs/loops/2026-11-20T08-32-16Z-progression-replaces-implementation.md`
 - The rules: the the-migration-directory-holds-the-plans-for-moving-or-restructuring-content rule, the the-progressions-directory-holds-one-record-per-progression rule, and the a-progression-runs-on-a-branch-to-a-declared-end rule
-- The code: `system/foundation/install.sh` and `system/foundation/current-progression.sh`, with the tests under `test/automated/install-progressions/`
+- The code: `system/foundation/install.sh` and `system/foundation/current-progression.sh`, with the tests under `test/automated/install-implementations/`
 
 ---
 

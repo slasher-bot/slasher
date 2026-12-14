@@ -48,7 +48,7 @@ The engineer tried `/private session` in another session, and it worked. That se
 - The rule: anything-given-to-private-is-recorded-only-in-the-private-directory, in the foundation package.
 - The command: `/private session`, in foundation's `/private` skill and its help.
 - The vocabulary: **private session**, in the foundation vocabulary.
-- The feature record: `local/progressions/2026-11-13T07-12-07Z-private-session`.
+- The feature record: `local/implementations/2026-11-13T07-12-07Z-private-session`.
 - The idea: `local/items/2026-11-13T07-09-31Z-private-session-sends-a-sessions-output-to-the-private-directory`.
 - The log entries of 2026-11-13, from the publish of `foundation` to the feature's completion.
 

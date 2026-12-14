@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/pros-and-cons-command`
+- **Implementation branch:** `feature/worktree/pros-and-cons-command`
 - **Base:** `f76e42ea`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-pros-and-cons-command`, chosen when the feature was created.
 - **Participation:** unattended, chosen when the feature was created.

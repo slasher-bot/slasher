@@ -18,7 +18,7 @@ Resolves the item `2026-11-19T03-36-28Z-imap-fetch-cannot-say-which-accounts-app
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/email-accounts-per-project`
+- **Implementation branch:** `feature/worktree/email-accounts-per-project`
 - **Base:** `b487216a`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-email-accounts-per-project`, chosen by the engineer in the request.
 - **Participation:** unattended.

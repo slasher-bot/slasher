@@ -18,7 +18,7 @@ Realizes the work item `2026-11-23T02-36-24Z-no-review-comes-first-when-concludi
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/no-review-first`
+- **Implementation branch:** `implementation/worktree/no-review-first`
 - **Base:** `527432ad`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-no-review-first`. The main working tree stays on `master`.
 - **Participation:** unattended, as the engineer asked.

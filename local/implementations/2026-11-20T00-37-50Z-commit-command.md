@@ -18,7 +18,7 @@ Realizes the item `2026-11-19T18-03-15Z-a-commit-command-with-the-c-alias`.
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/commit-command`
+- **Implementation branch:** `feature/worktree/commit-command`
 - **Base:** `b12a6c9b`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-commit-command`
 - **Participation:** unattended.

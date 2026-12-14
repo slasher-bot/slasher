@@ -18,7 +18,7 @@ Realizes the work item `2026-11-21T01-46-33Z-threaded-replies`.
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/threaded-replies`
+- **Implementation branch:** `implementation/worktree/threaded-replies`
 - **Base:** `3e916dff`, from `master`
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-threaded-replies`. The main working tree stays on `master`.
 - **Participation:** unattended, by `/unattended`.

@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/shortcuts-hash-and-percent`
+- **Implementation branch:** `feature/worktree/shortcuts-hash-and-percent`
 - **Base:** `3d462f37`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-shortcuts-hash-and-percent`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

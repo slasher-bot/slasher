@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/packages-command`
+- **Implementation branch:** `feature/worktree/packages-command`
 - **Base:** `4c83ac0f`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-packages-command`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

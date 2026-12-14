@@ -18,7 +18,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/private-documents`
+- **Implementation branch:** `feature/worktree/private-documents`
 - **Base:** `599bae8b`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-private-documents`.
 - **Participation:** unattended.

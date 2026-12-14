@@ -35,8 +35,8 @@ An item is **started directly** where the engineer asks to start or do it withou
 
 ## Where the durable records live
 
-- The no-forecast-question feature: `local/progressions/2026-11-20T20-37-04Z-no-forecast-question.md`
-- The item-starts-an-implementation feature: `local/progressions/2026-11-21T02-13-39Z-item-starts-an-implementation.md`
+- The no-forecast-question feature: `local/implementations/2026-11-20T20-37-04Z-no-forecast-question.md`
+- The item-starts-an-implementation feature: `local/implementations/2026-11-21T02-13-39Z-item-starts-an-implementation.md`
 - The work items: `local/items/2026-11-21T01-31-32Z-summarize-messages-after-imap-receives-them.md`, `local/items/2026-11-21T01-31-58Z-summarize-a-message-after-smtp-sends-it.md`, `local/items/2026-11-21T01-46-33Z-threaded-replies.md`, and `local/items/2026-11-21T01-48-00Z-call-an-item-started-directly-an-implementation.md`
 
 ---

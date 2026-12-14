@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/written-record-path-last`
+- **Implementation branch:** `feature/worktree/written-record-path-last`
 - **Base:** `6d9746a8`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-written-record-path-last`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

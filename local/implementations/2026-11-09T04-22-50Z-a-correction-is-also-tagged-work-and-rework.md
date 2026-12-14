@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `master`, the current branch
+- **Implementation branch:** `master`, the current branch
 - **Base:** `24fdb4ea`, from `master`
 - **Working location:** the current branch, chosen by the agent under `/unattended`. The change is prose in one rule, one skill, and one help file.
 - **Participation:** unattended, by `/unattended`.

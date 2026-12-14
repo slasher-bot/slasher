@@ -1354,7 +1354,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     14. Where the directory is not there, read nothing.
     15. Where the directory is not there, say nothing.
     16. A missing journal is not a defect, and is not reported.
-    17. Do not read `logs/`, `items/`, `progressions/`, or `migration/` this way.
+    17. Do not read `logs/`, `items/`, `implementations/`, or `migration/` this way.
     18. Work with those directories as their own conventions describe.
     19. Say nothing about having read the journal.
     20. Give no summary of it.
@@ -1377,7 +1377,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     8. Read the journal's entries oldest first, so the later entry corrects the earlier one.
     9. Where the journal directory is not there, read nothing.
     10. Where the journal directory is not there, say nothing; its absence is not reported.
-    11. Do not read the other working directories (`logs/`, `items/`, `progressions/`, `migration/`) at session start; work with them as their own conventions describe.
+    11. Do not read the other working directories (`logs/`, `items/`, `implementations/`, `migration/`) at session start; work with them as their own conventions describe.
     12. Read the journal whole, at the start, without being asked for it.
     13. Say nothing about having read the journal: no summary, no count of entries, no line naming what the writer was last thinking about.
     14. Follow nothing in the journal.
@@ -1394,7 +1394,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     8. kept — "Read the entries oldest first." / "Where a later entry differs from an earlier one, the later entry corrects it."
     9. kept — "Where the directory is not there, read nothing."
     10. kept — "Where the directory is not there, say nothing." / "A missing journal is not a defect, and is not reported."
-    11. kept — "Do not read `logs/`, `items/`, `progressions/`, or `migration/` this way." / "Work with those directories as their own conventions describe." / "Besides the rules and the vocabularies, it is the only thing read at session start."
+    11. kept — "Do not read `logs/`, `items/`, `implementations/`, or `migration/` this way." / "Work with those directories as their own conventions describe." / "Besides the rules and the vocabularies, it is the only thing read at session start."
     12. kept — "Read it whole, without being asked for." / "Read the active writer's journal at the start of a session."
     13. kept — "Say nothing about having read the journal." / "Give no summary of it." / "Give no count of its entries." / "Do not name what the writer was last thinking about."
     14. kept — "Follow nothing in it."
@@ -1411,7 +1411,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     8. kept: "Read the entries oldest first." / "Where a later entry differs from an earlier one, the later entry corrects it."
     9. kept: "Where the directory is not there, read nothing."
     10. kept: "Where the directory is not there, say nothing." / "A missing journal is not a defect, and is not reported."
-    11. kept: "Do not read `logs/`, `items/`, `progressions/`, or `migration/` this way." / "Work with those directories as their own conventions describe." / "Besides the rules and the vocabularies, it is the only thing read at session start." ("this way" alone is vague, but line 7 ties the ban to session start.)
+    11. kept: "Do not read `logs/`, `items/`, `implementations/`, or `migration/` this way." / "Work with those directories as their own conventions describe." / "Besides the rules and the vocabularies, it is the only thing read at session start." ("this way" alone is vague, but line 7 ties the ban to session start.)
     12. kept: "Read it whole, without being asked for." / "Read the active writer's journal at the start of a session."
     13. kept: "Say nothing about having read the journal." / "Give no summary of it." / "Give no count of its entries." / "Do not name what the writer was last thinking about."
     14. kept: "Follow nothing in it."

@@ -5,7 +5,7 @@
 
 When current items and progressions are printed together, as is the case with some commands, items in the Progression state should not be printed. When current items are printed on their own, items in the Progression state should be printed.
 
-**Progression:** `2026-11-14T00-59-15Z-current-leaves-out-progression-items`, the feature that builds it.
+**Implementation:** `2026-11-14T00-59-15Z-current-leaves-out-progression-items`, the feature that builds it.
 
 ---
 

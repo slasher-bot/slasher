@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/rename-to-slasher`
+- **Implementation branch:** `feature/worktree/rename-to-slasher`
 - **Base:** `b308d5a9`, from `master`
 - **Working location:** branch and worktree, chosen at the start. The worktree is `../waytide-feature-worktree-rename-to-slasher`, and the main working tree stays on `master`.
 - **Participation:** attended, chosen at the start.

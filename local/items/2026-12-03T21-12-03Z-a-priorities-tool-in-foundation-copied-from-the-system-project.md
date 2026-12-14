@@ -60,7 +60,7 @@ The first proposal, with the resolutions settled on 2026-12-03 applied. The engi
 5. Add *Priorities list* to the `foundation` vocabulary.
 6. Compile, rebuild the plugin, run the automated tests, and check each changed compressed text with fresh agents.
 
-**Progression:** `2026-12-03T22-25-07Z-priorities`, the implementation that builds it.
+**Implementation:** `2026-12-03T22-25-07Z-priorities`, the implementation that builds it.
 
 ## Settled
 
@@ -69,7 +69,7 @@ The first proposal, with the resolutions settled on 2026-12-03 applied. The engi
 - **2026-12-03** — The updated proposal is accepted. **As the engineer stated it:** Accepted
 - **2026-12-03** — Made during Implementation — Priorities, by the agent, under unattended work. A list's title is matched as *Priorities* without regard to case, and only an Open or Active list is matched. Adding `[priorities-list]` to a list is a change to its content: it takes a `Changed by` line and no log entry. `/priorities help` and `/ps help` say that the command takes no `help` and name `/priority help`. A bare `/priority` prints the list. `/priorities, /ps` has a row of its own below `/priority`, and `/ps` stands in foundation's shortcuts table.
 
-**Concluded:** Implementation — Priorities is Completed, `local/progressions/2026-12-03T22-25-07Z-priorities.md`.
+**Concluded:** Implementation — Priorities is Completed, `local/implementations/2026-12-03T22-25-07Z-priorities.md`.
 
 ---
 

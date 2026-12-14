@@ -18,7 +18,8 @@ Realizes the work item `2026-12-14T19-55-36Z-rename-progressions-to-implementati
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/progressions-to-implementations`
+- **Implementation branch:** `implementation/worktree/progressions-to-implementations`
+- **Base:** `447b6c86`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-implementation-worktree-progressions-to-implementations`. The main working tree stays on `master`.
 - **Participation:** unattended
 - **Forecast:** none given.
@@ -39,6 +40,17 @@ Realizes the work item `2026-12-14T19-55-36Z-rename-progressions-to-implementati
 11. Conform this repository's records with the same mechanical forms. Leave their prose and their file names as written.
 12. Add a Compression line to each changed rule. Compile, and run the automated tests. Commit each step on the branch.
 13. Conclude the implementation Completed, and conclude i1. The merge to master and the branch deletion wait for the operator's selection.
+
+## What happened
+
+- `install.sh` gains `migrate_implementations`. In a Slasher project it moves `progressions/` to `implementations/`, and conforms the mechanical forms: the paths, the branch line, an item's state line and `Progression:` line, the `Progression —` title, and the `[progression]` tag. Six tests cover it. `migrate_progressions` and its tests are removed, since it would move `implementations/` back.
+- The status line script is `current-implementation.sh`, and reads `implementations/` and the `Implementation branch:` line.
+- Five rules are renamed, each with a History line: an-implementation-runs-on-a-branch-to-a-declared-end, the-implementations-directory-holds-one-record-per-implementation, implementation-status-reports-its-phases-its-state-what-exists-and-what-is-left, content-is-an-implementation-without-the-steps-that-serve-only-code, and a-log-entry-is-written-for-an-implementation-record-and-the-concluding-entry-depends-on-whether-the-work-merged.
+- The `[progression]` kind is folded into `[implementation]`. The kinds are feature, experiment, content, and implementation.
+- `/implementation` and `/implementations` are the commands, and `/progression` and `/progressions` are removed.
+- The `foundation` vocabulary gives *implementation* for "progression", and a finer distinction for the word's two senses.
+- The rules, skills, help, command table, and README say *implementation*. Text quoted as the operator's words keeps *progression*.
+- This repository's records are conformed with the mechanical forms, in 228 records. Records about the two renames keep their paths, since they discuss both names. The migration record is `2026-12-14T20-04-50Z-progression-becomes-implementation`.
 
 ## Confirmations
 

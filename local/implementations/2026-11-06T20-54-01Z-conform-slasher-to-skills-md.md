@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/conform-slasher-to-skills-md`
+- **Implementation branch:** `feature/worktree/conform-slasher-to-skills-md`
 - **Base:** `692e086b`, from `master`
 - **Working location:** branch and worktree, chosen at the start. The worktree is `../waytide-feature-worktree-conform-slasher-to-skills-md`, and the main working tree stays on `master`.
 - **Participation:** attended, chosen at the start.

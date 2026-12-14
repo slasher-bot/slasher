@@ -1,6 +1,6 @@
 # Rename progressions to implementations
 
-**State:** Progression
+**State:** Implementation
 **Tags:** [work]
 
 Rename progressions to implementations.

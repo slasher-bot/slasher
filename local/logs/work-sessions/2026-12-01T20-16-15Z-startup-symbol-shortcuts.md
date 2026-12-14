@@ -41,7 +41,7 @@ The implementation `2026-12-01T20-10-35Z-startup-symbol-shortcuts` merged to `ma
 ## Where the durable records live
 
 - The item: `local/items/2026-12-01T07-47-38Z-the-startup-sentence-names-shortcuts-beside-their-commands.md`
-- The implementation: `local/progressions/2026-12-01T20-10-35Z-startup-symbol-shortcuts.md`
+- The implementation: `local/implementations/2026-12-01T20-10-35Z-startup-symbol-shortcuts.md`
 - The rules changed: the a-command-domain-carries-its-rows-of-the-command-table rule, the the-command-domain-table-prints-when-the-rules-have-loaded rule, and the a-bare-slasher-offers-topics-to-learn-about rule
 - The log entries for the `/command-table` removal and the shortcuts-table correction, under `local/logs/log/`
 

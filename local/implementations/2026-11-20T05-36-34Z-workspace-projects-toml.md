@@ -18,7 +18,7 @@ Realizes the idea `2026-11-20T04-39-16Z-a-workspace-project-has-its-own-projects
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/workspace-projects-toml`
+- **Implementation branch:** `feature/worktree/workspace-projects-toml`
 - **Base:** `b9e3c217`, from `master`, the commit holding this record as first written
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-workspace-projects-toml`
 - **Participation:** unattended, stated by the engineer in the request. The question was not asked.

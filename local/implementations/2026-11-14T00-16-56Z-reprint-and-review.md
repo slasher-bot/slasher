@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/reprint-and-review`
+- **Implementation branch:** `feature/worktree/reprint-and-review`
 - **Base:** `1ec4304e`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-reprint-and-review`, chosen at the start.
 - **Participation:** unattended, chosen at the start.

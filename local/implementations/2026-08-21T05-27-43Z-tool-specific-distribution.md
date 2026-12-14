@@ -14,7 +14,7 @@ The idea this realizes is *The Ruby package leaves the default distribution, and
 ## Setup
 
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/tool-specific-distribution`, renamed from `feature/language-specific-distribution` on 2026-08-21
+- **Implementation branch:** `feature/tool-specific-distribution`, renamed from `feature/language-specific-distribution` on 2026-08-21
 - **Base:** `39765f84322fb09610a2437c334ee3d25b1d3e3a`, from `master`
 - **Working location:** branch only. This working tree switches back to `master` at the conclusion.
 

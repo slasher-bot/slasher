@@ -18,7 +18,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/private-journals`
+- **Implementation branch:** `feature/worktree/private-journals`
 - **Base:** `e10ab69`, from `master`
 - **Working location:** branch and worktree, chosen at the start. The worktree is `../waytide-feature-worktree-private-journals`, and the main working tree stays on `master`.
 - **Participation:** attended, chosen at the start.

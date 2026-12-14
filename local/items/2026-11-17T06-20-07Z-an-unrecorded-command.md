@@ -54,7 +54,7 @@ Added Mon Nov 16 2026.
 - Whether the agent asks to end the session before starting a feature or an experiment, whose record keeps it from being left silently open. That it asks is recommended.
 - Whether the private session's log hook also changes, to write straight to the private log. That is a change to `/private`, and is recommended as a separate item.
 
-**Progression:** `2026-11-17T06-37-31Z-unrecorded-command`, the feature that builds it.
+**Implementation:** `2026-11-17T06-37-31Z-unrecorded-command`, the feature that builds it.
 
 ---
 

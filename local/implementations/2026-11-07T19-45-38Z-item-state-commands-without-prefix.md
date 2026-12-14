@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/item-state-commands-without-prefix`
+- **Implementation branch:** `feature/worktree/item-state-commands-without-prefix`
 - **Base:** `e13eea89`, from `master`
 - **Working location:** branch and worktree, chosen at the start. The worktree is `../slasher-feature-worktree-item-state-commands-without-prefix`, and the main working tree stays on `master`.
 - **Participation:** not asked. The work is content work, which the local rule design-by-efferent-does-not-govern-content-work holds off the design loop.

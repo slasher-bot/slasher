@@ -1480,7 +1480,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     ## What takes the prefix
     1. A dated artifact takes the datetime prefix. A dated artifact is something a project accrues over time, ordered by when it was made.
     2. The running records under `logs/` take it: the decision log (`logs/log/`), `logs/loops/`, and `logs/work-sessions/`.
-    3. The work-artifact directories `items/`, `progressions/`, and `migration/` take it.
+    3. The work-artifact directories `items/`, `implementations/`, and `migration/` take it.
     4. A consuming project's own local rules, the ones it adds to its `waytide/local/rules/`, take it. A local rule is a dated decision in that project's history.
     5. Prefix every new working-state artifact with the full `YYYY-MM-DDTHH-MM-SSZ-` UTC datetime.
     6. Prefix every local rule a project adds the same way.
@@ -1508,7 +1508,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
 ### The directives, as the listing agent gave them
 
     1. Every dated artifact in `waytide/` must take an ISO 8601 UTC datetime prefix in its file name.
-    2. Every new working-state artifact must get the full `YYYY-MM-DDTHH-MM-SSZ-` UTC datetime prefix. Working-state artifacts are the running records under `logs/` (the decision log `logs/log/`, `logs/loops/`, `logs/work-sessions/`) and the work-artifact directories `items/`, `progressions/`, and `migration/`.
+    2. Every new working-state artifact must get the full `YYYY-MM-DDTHH-MM-SSZ-` UTC datetime prefix. Working-state artifacts are the running records under `logs/` (the decision log `logs/log/`, `logs/loops/`, `logs/work-sessions/`) and the work-artifact directories `items/`, `implementations/`, and `migration/`.
     3. Every local rule a consuming project adds to its `waytide/local/rules/` must get the same ISO 8601 UTC datetime prefix.
     4. The prefix must be an ISO 8601 datetime normalized to UTC.
     5. The prefix must be followed by a dash-separated, lower-case name and `.md`, in the format `YYYY-MM-DDTHH-MM-SSZ-<name>.md`.
@@ -1524,7 +1524,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
 ### Checker A
 
     1. kept — "Dated artifacts in `waytide/` take an ISO 8601 UTC datetime prefix"; "A dated artifact takes the datetime prefix."
-    2. kept — "Prefix every new working-state artifact with the full `YYYY-MM-DDTHH-MM-SSZ-` UTC datetime."; "The running records under `logs/` take it: the decision log (`logs/log/`), `logs/loops/`, and `logs/work-sessions/`."; "The work-artifact directories `items/`, `progressions/`, and `migration/` take it."
+    2. kept — "Prefix every new working-state artifact with the full `YYYY-MM-DDTHH-MM-SSZ-` UTC datetime."; "The running records under `logs/` take it: the decision log (`logs/log/`), `logs/loops/`, and `logs/work-sessions/`."; "The work-artifact directories `items/`, `implementations/`, and `migration/` take it."
     3. kept — "A consuming project's own local rules, the ones it adds to its `waytide/local/rules/`, take it."; "Prefix every local rule a project adds the same way."
     4. kept — "The prefix is an ISO 8601 datetime normalized to UTC."
     5. kept — "A dash-separated, lower-case name and `.md` follow it."; "**Format:** `YYYY-MM-DDTHH-MM-SSZ-<name>.md`."
@@ -1540,7 +1540,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
 ### Checker B
 
     1. kept: "A dated artifact takes the datetime prefix." (with the title, "Dated artifacts in `waytide/` take an ISO 8601 UTC datetime prefix")
-    2. kept: "Prefix every new working-state artifact with the full `YYYY-MM-DDTHH-MM-SSZ-` UTC datetime." and "The running records under `logs/` take it: the decision log (`logs/log/`), `logs/loops/`, and `logs/work-sessions/`." and "The work-artifact directories `items/`, `progressions/`, and `migration/` take it."
+    2. kept: "Prefix every new working-state artifact with the full `YYYY-MM-DDTHH-MM-SSZ-` UTC datetime." and "The running records under `logs/` take it: the decision log (`logs/log/`), `logs/loops/`, and `logs/work-sessions/`." and "The work-artifact directories `items/`, `implementations/`, and `migration/` take it."
     3. kept: "Prefix every local rule a project adds the same way." (with "A consuming project's own local rules, the ones it adds to its `waytide/local/rules/`, take it.")
     4. kept: "The prefix is an ISO 8601 datetime normalized to UTC."
     5. kept: "A dash-separated, lower-case name and `.md` follow it." and "**Format:** `YYYY-MM-DDTHH-MM-SSZ-<name>.md`."
@@ -1700,7 +1700,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
 
 ### The compressor's answer
 
-    1. `waytide/local/progressions/` holds progression records, one file per progression.
+    1. `waytide/local/implementations/` holds progression records, one file per progression.
     2. A record carries how the progression began, where it is being worked, and what became of it.
     3. A progression is a bounded unit of work with a lifecycle.
     4. The record is a persisted, dated artifact, kept after the progression concludes.
@@ -1790,7 +1790,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
 
 ### The directives, as the listing agent gave them
 
-    1. Record every progression in `waytide/local/progressions/`, one file per progression.
+    1. Record every progression in `waytide/local/implementations/`, one file per progression.
     2. Each progression record must carry how the progression began, where it is being worked, and what became of it.
     3. Keep a progression record after the progression concludes.
     4. Tag an experiment record `[experiment]`. An experiment is built to a question.
@@ -1849,7 +1849,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
 
     I judged all 54 directives: 52 kept, 2 less precise, 0 lost. Quotes are from compressed.md, with section and item numbers.
 
-    1. kept — "`waytide/local/progressions/` holds progression records, one file per progression" (intro 1); "Record every progression here" (How to apply 1)
+    1. kept — "`waytide/local/implementations/` holds progression records, one file per progression" (intro 1); "Record every progression here" (How to apply 1)
     2. kept — "A record carries how the progression began, where it is being worked, and what became of it" (intro 2)
     3. kept — "kept after the progression concludes" (intro 4)
     4. kept — "An experiment is tagged `[experiment]` and is built to a question" (intro 5)
@@ -1906,7 +1906,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
 
 ### Checker B
 
-    1. kept — "`waytide/local/progressions/` holds progression records, one file per progression"; "Record every progression here"
+    1. kept — "`waytide/local/implementations/` holds progression records, one file per progression"; "Record every progression here"
     2. kept — "A record carries how the progression began, where it is being worked, and what became of it."
     3. kept — "kept after the progression concludes"
     4. kept — "An experiment is tagged `[experiment]` and is built to a question."
@@ -1965,7 +1965,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
 
     All 54 directives are carried by the shorter version: 54 kept, 0 less precise, 0 lost.
 
-    1. kept — "`waytide/local/progressions/` holds progression records, one file per progression." / "Record every progression here"
+    1. kept — "`waytide/local/implementations/` holds progression records, one file per progression." / "Record every progression here"
     2. kept — "A record carries how the progression began, where it is being worked, and what became of it."
     3. kept — "kept after the progression concludes"
     4. kept — "An experiment is tagged `[experiment]` and is built to a question."
@@ -3402,7 +3402,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
 
     1. Rules are kept separate from work artifacts.
     2. `waytide/system/` and `waytide/local/rules/` hold only rules.
-    3. The project's working state lives beside `rules/` under `waytide/local/`: `logs/` (holding `log/`, `loops/`, and `work-sessions/`), `items/`, `progressions/`, `migration/`.
+    3. The project's working state lives beside `rules/` under `waytide/local/`: `logs/` (holding `log/`, `loops/`, and `work-sessions/`), `items/`, `implementations/`, `migration/`.
     4. Work with working state as its own conventions describe.
     5. Do not read working state as binding rules at session start.
     6. `waytide/local/vocabulary.md` sits beside working state but is not working state. It is read at session start and is the one thing there that binds.
@@ -3474,7 +3474,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     16. `waytide/local/vocabulary.md` is not a rule and does not live in `waytide/local/rules/`.
     17. `waytide/local/vocabulary.md` and `waytide/local/rules/` may not exist, and their absence is ordinary.
     18. `waytide/system/` and `waytide/local/rules/` hold only rules, kept separate from work artifacts.
-    19. The project's working state lives beside `rules/` under `waytide/local/`: `logs/` (which holds `log/`, `loops/`, and `work-sessions/`), `items/`, `progressions/`, and `migration/`.
+    19. The project's working state lives beside `rules/` under `waytide/local/`: `logs/` (which holds `log/`, `loops/`, and `work-sessions/`), `items/`, `implementations/`, and `migration/`.
     20. Working-state directories are worked with as their own conventions describe, and are not read as binding rules at session start.
     21. `waytide/local/vocabulary.md` is not working state. It is the one thing beside `rules/` that binds.
     22. A rule's purpose is not confined to its category: the package a rule is in names the surface it acts on, not the purpose it serves.
@@ -3526,7 +3526,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     16. kept: "It is not a rule and does not live in `rules/`."
     17. less precise: "It may not exist, like `rules/`. Its absence is ordinary." The text says outright only that the vocabulary's absence is ordinary. That the absence of `rules/` is also ordinary comes only from "like `rules/`".
     18. kept: "Rules are kept separate from work artifacts." + "`waytide/system/` and `waytide/local/rules/` hold only rules."
-    19. kept: "The project's working state lives beside `rules/` under `waytide/local/`: `logs/` (holding `log/`, `loops/`, and `work-sessions/`), `items/`, `progressions/`, `migration/`."
+    19. kept: "The project's working state lives beside `rules/` under `waytide/local/`: `logs/` (holding `log/`, `loops/`, and `work-sessions/`), `items/`, `implementations/`, `migration/`."
     20. kept: "Work with working state as its own conventions describe." + "Do not read working state as binding rules at session start."
     21. kept: "`waytide/local/vocabulary.md` sits beside working state but is not working state. … the one thing there that binds."
     22. kept: "A rule's package names the surface it acts on, not the purpose it serves. A rule's purpose is not confined to its category."
@@ -3580,7 +3580,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     16 kept: "It is not a rule and does not live in `rules/`."
     17 less precise: "It may not exist, like `rules/`. Its absence is ordinary." — it says directly only that the vocabulary file's absence is ordinary. That `rules/` may be absent, and that its absence is ordinary, is only implied by "like `rules/`".
     18 kept: "Rules are kept separate from work artifacts." / "`waytide/system/` and `waytide/local/rules/` hold only rules."
-    19 kept: "The project's working state lives beside `rules/` under `waytide/local/`: `logs/` (holding `log/`, `loops/`, and `work-sessions/`), `items/`, `progressions/`, `migration/`."
+    19 kept: "The project's working state lives beside `rules/` under `waytide/local/`: `logs/` (holding `log/`, `loops/`, and `work-sessions/`), `items/`, `implementations/`, `migration/`."
     20 kept: "Work with working state as its own conventions describe." / "Do not read working state as binding rules at session start."
     21 kept: "`waytide/local/vocabulary.md` sits beside working state but is not working state. It is read at session start and is the one thing there that binds."
     22 kept: "A rule's package names the surface it acts on, not the purpose it serves. A rule's purpose is not confined to its category."
@@ -3636,7 +3636,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     16. kept: "It is not a rule and does not live in `rules/`."
     17. kept: "It may not exist, and neither may `rules/`. Either absence is ordinary."
     18. kept: "Rules are kept separate from work artifacts." / "`waytide/system/` and `waytide/local/rules/` hold only rules."
-    19. kept: "The project's working state lives beside `rules/` under `waytide/local/`: `logs/` (holding `log/`, `loops/`, and `work-sessions/`), `items/`, `progressions/`, `migration/`."
+    19. kept: "The project's working state lives beside `rules/` under `waytide/local/`: `logs/` (holding `log/`, `loops/`, and `work-sessions/`), `items/`, `implementations/`, `migration/`."
     20. kept: "Work with working state as its own conventions describe." / "Do not read working state as binding rules at session start."
     21. kept: "`waytide/local/vocabulary.md` sits beside working state but is not working state. It is read at session start and is the one thing there that binds."
     22. kept: "A rule's package names the surface it acts on, not the purpose it serves. A rule's purpose is not confined to its category."
@@ -3757,7 +3757,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     13. The map shows that `waytide/local/rules/` holds the project's own local rules.
     14. The map states that each is binding and each is read at session start.
     15. The map shows the running records under `logs/` (`log/`, `loops/`, `work-sessions/`), alongside `rules/` under `waytide/local/`.
-    16. The map shows the work-artifact directories `items/`, `progressions/`, and `migration/`.
+    16. The map shows the work-artifact directories `items/`, `implementations/`, and `migration/`.
     17. The orientation says how to work with the directory. Rules are enforceable conventions.
     18. The log is title-only ISO-8601-UTC decision entries.
     19. A rule typically pairs with a log entry.
@@ -3824,7 +3824,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     7. Items carrying a `**Waits for:**` line are off the task line until the wait ends.
     8. Order the Waiting work table by each item's `**Priority:**` rank where the item carries one.
     9. A hidden record is not listed in the Waiting work table.
-    10. The Waytide-directory orientation gives a basic map of `waytide/`: `waytide/system/` holds the installed rule packages (e.g. `foundation/`, `language/`), and `waytide/local/rules/` holds the project's own local rules, each binding and each read at session start; alongside `rules/` under `waytide/local/` are the running records under `logs/` (`log/`, `loops/`, `work-sessions/`) and the work-artifact directories `items/`, `progressions/`, and `migration/`.
+    10. The Waytide-directory orientation gives a basic map of `waytide/`: `waytide/system/` holds the installed rule packages (e.g. `foundation/`, `language/`), and `waytide/local/rules/` holds the project's own local rules, each binding and each read at session start; alongside `rules/` under `waytide/local/` are the running records under `logs/` (`log/`, `loops/`, `work-sessions/`) and the work-artifact directories `items/`, `implementations/`, and `migration/`.
     11. The Waytide-directory orientation says how to work with the directory: rules are enforceable conventions; the log is title-only ISO-8601-UTC decision entries; a rule typically pairs with a log entry; an item holds the task checklist where it sequences work; and a `**Waits for:**` line marks work that is not yet actionable.
     12. The Recent flows of work part is a brief of the recent direction, drawn from the latest log and commit entries, a few lines long and not an exhaustive list.
     13. The Test suite part is convention-aware of the testing package.
@@ -3859,7 +3859,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     7. kept: "Waiting items are off the task line until the wait ends."
     8. kept: "Order waiting items by their `**Priority:**` rank where they carry one."
     9. kept: "Do not list a hidden record in the waiting work table."
-    10. less precise: "The map shows that `waytide/system/` holds the installed rule packages (e.g. `foundation/`, `language/`)." / "The map shows that `waytide/local/rules/` holds the project's own local rules." / "The map states that each is binding and each is read at session start." / "The map shows the running records under `logs/` (`log/`, `loops/`, `work-sessions/`), alongside `rules/` under `waytide/local/`." / "The map shows the work-artifact directories `items/`, `progressions/`, and `migration/`." Missing: because the "binding and read at session start" clause is split into its own line, "each" no longer clearly means each local rule. It could also be read as the two directories.
+    10. less precise: "The map shows that `waytide/system/` holds the installed rule packages (e.g. `foundation/`, `language/`)." / "The map shows that `waytide/local/rules/` holds the project's own local rules." / "The map states that each is binding and each is read at session start." / "The map shows the running records under `logs/` (`log/`, `loops/`, `work-sessions/`), alongside `rules/` under `waytide/local/`." / "The map shows the work-artifact directories `items/`, `implementations/`, and `migration/`." Missing: because the "binding and read at session start" clause is split into its own line, "each" no longer clearly means each local rule. It could also be read as the two directories.
     11. kept: "The orientation says how to work with the directory. Rules are enforceable conventions." / "The log is title-only ISO-8601-UTC decision entries." / "A rule typically pairs with a log entry." / "An item holds the task checklist where it sequences work." / "A `**Waits for:**` line marks work that is not yet actionable."
     12. kept: "Part 4, **Recent flows of work**: a brief of the recent direction, drawn from the latest log and commit entries." / "Keep the brief to a few lines, not an exhaustive list."
     13. kept: "Part 5, **Test suite**: this part is convention-aware of the testing package."
@@ -3896,7 +3896,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     7. kept — "Waiting items are off the task line until the wait ends."
     8. kept — "Order waiting items by their `**Priority:**` rank where they carry one."
     9. kept — "Do not list a hidden record in the waiting work table."
-    10. kept — "Part 3, **Waytide-directory orientation**: a basic map of `waytide/`." / "`waytide/system/` holds the installed rule packages (e.g. `foundation/`, `language/`)" / "`waytide/local/rules/` holds the project's own local rules" / "each is binding and each is read at session start" / "the running records under `logs/` (`log/`, `loops/`, `work-sessions/`), alongside `rules/` under `waytide/local/`" / "the work-artifact directories `items/`, `progressions/`, and `migration/`"
+    10. kept — "Part 3, **Waytide-directory orientation**: a basic map of `waytide/`." / "`waytide/system/` holds the installed rule packages (e.g. `foundation/`, `language/`)" / "`waytide/local/rules/` holds the project's own local rules" / "each is binding and each is read at session start" / "the running records under `logs/` (`log/`, `loops/`, `work-sessions/`), alongside `rules/` under `waytide/local/`" / "the work-artifact directories `items/`, `implementations/`, and `migration/`"
     11. kept — "The orientation says how to work with the directory. Rules are enforceable conventions." / "The log is title-only ISO-8601-UTC decision entries." / "A rule typically pairs with a log entry." / "An item holds the task checklist where it sequences work." / "A `**Waits for:**` line marks work that is not yet actionable."
     12. kept — "Part 4, **Recent flows of work**: a brief of the recent direction, drawn from the latest log and commit entries." / "Keep the brief to a few lines, not an exhaustive list."
     13. kept — "Part 5, **Test suite**: this part is convention-aware of the testing package."
@@ -3933,7 +3933,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     7. kept — "Waiting items are off the task line until the wait ends."
     8. kept — "Order waiting items by their `**Priority:**` rank where they carry one."
     9. kept — "Do not list a hidden record in the waiting work table."
-    10. kept — "Part 3, **Waytide-directory orientation**: a basic map of `waytide/`." / "`waytide/system/` holds the installed rule packages (e.g. `foundation/`, `language/`)" / "`waytide/local/rules/` holds the project's own local rules" / "both are binding and both are read at session start" / "the running records under `logs/` (`log/`, `loops/`, `work-sessions/`), alongside `rules/` under `waytide/local/`" / "the work-artifact directories `items/`, `progressions/`, and `migration/`"
+    10. kept — "Part 3, **Waytide-directory orientation**: a basic map of `waytide/`." / "`waytide/system/` holds the installed rule packages (e.g. `foundation/`, `language/`)" / "`waytide/local/rules/` holds the project's own local rules" / "both are binding and both are read at session start" / "the running records under `logs/` (`log/`, `loops/`, `work-sessions/`), alongside `rules/` under `waytide/local/`" / "the work-artifact directories `items/`, `implementations/`, and `migration/`"
     11. kept — "The orientation says how to work with the directory. Rules are enforceable conventions." / "The log is title-only ISO-8601-UTC decision entries." / "A rule typically pairs with a log entry." / "An item holds the task checklist where it sequences work." / "A `**Waits for:**` line marks work that is not yet actionable."
     12. kept — "Part 4, **Recent flows of work**: a brief of the recent direction, drawn from the latest log and commit entries." / "Keep the brief to a few lines, not an exhaustive list."
     13. kept — "Part 5, **Test suite**: this part is convention-aware of the testing package."
@@ -4362,7 +4362,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     6. It defines settled vocabulary as that vocabulary arises.
     7. It is written for a person to read. Its job is orientation and reasoning, not truth-of-record.
     8. It is not the source of truth. The durable records are authoritative.
-    9. The durable records are the binding rules (`waytide/system/`, `waytide/local/rules/`), the items (`waytide/local/items/`), the decision log (`waytide/local/logs/log/`), and the progression records (`waytide/local/progressions/`).
+    9. The durable records are the binding rules (`waytide/system/`, `waytide/local/rules/`), the items (`waytide/local/items/`), the decision log (`waytide/local/logs/log/`), and the progression records (`waytide/local/implementations/`).
     10. The record points to the durable records throughout. It does not restate them.
     11. The record keeps the reasoning behind each fork in the work.
     12. Write a record at the close of a work session that produced substantial dialogue, decisions, or discovery worth keeping as a narrative.
@@ -4420,7 +4420,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     2. A work session's boundaries are set by the discrete piece of the engineer's work, not by a fixed clock. A work session may run a few hours, a whole day, or more than a day.
     3. A work session record must be the guided tour of the work session: what was asked and what was concluded at each step, in order, with the settled vocabulary defined as it arises.
     4. A work session record is written to be read by a person. Its job is orientation and reasoning, not truth-of-record.
-    5. A work session record is not the source of truth. The binding rules (`waytide/system/`, `waytide/local/rules/`), the items (`waytide/local/items/`), the decision log (`waytide/local/logs/log/`) and the progression records (`waytide/local/progressions/`) are authoritative.
+    5. A work session record is not the source of truth. The binding rules (`waytide/system/`, `waytide/local/rules/`), the items (`waytide/local/items/`), the decision log (`waytide/local/logs/log/`) and the progression records (`waytide/local/implementations/`) are authoritative.
     6. A work session record points to the durable records throughout. It does not restate them.
     7. A work session record ties the durable records together as a narrative. It preserves the arc of the work session and the reasoning behind each fork.
     8. A work session record is written at the close of a work session that produced substantial dialogue, decisions or discovery worth a durable narrative. It is written either because the engineer requests it or because the agent recognizes that such work has accumulated and proposes recording it.
@@ -4461,7 +4461,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     2. kept — "The discrete piece of work sets a work session's boundaries, not a fixed clock." / "It may last hours, a day, or longer."
     3. kept — "A work session record is the guided tour of the work session. It gives what was asked and concluded at each step, in order." / "It defines settled vocabulary as that vocabulary arises."
     4. kept — "It is written for a person to read. Its job is orientation and reasoning, not truth-of-record."
-    5. kept — "It is not the source of truth. The durable records are authoritative." / "The durable records are the binding rules (`waytide/system/`, `waytide/local/rules/`), the items (`waytide/local/items/`), the decision log (`waytide/local/logs/log/`), and the progression records (`waytide/local/progressions/`)."
+    5. kept — "It is not the source of truth. The durable records are authoritative." / "The durable records are the binding rules (`waytide/system/`, `waytide/local/rules/`), the items (`waytide/local/items/`), the decision log (`waytide/local/logs/log/`), and the progression records (`waytide/local/implementations/`)."
     6. kept — "The record points to the durable records throughout. It does not restate them."
     7. kept — "The record keeps the reasoning behind each fork in the work." / "A work session record is the chronological narrative" / "A work session's reasoning, arc, forks, and settled vocabulary ... The narrative keeps them, as a route through the records"
     8. kept — "Write a record at the close of a work session that produced substantial dialogue, decisions, or discovery worth keeping as a narrative." / "Write it when the engineer asks. Or propose it when the agent sees the work session has built up such work."
@@ -4502,7 +4502,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     2. kept: "The discrete piece of work sets a work session's boundaries, not a fixed clock." / "It may last hours, a day, or longer."
     3. kept: "A work session record is the guided tour of the work session. It gives what was asked and concluded at each step, in order." / "It defines settled vocabulary as that vocabulary arises."
     4. kept: "It is written for a person to read. Its job is orientation and reasoning, not truth-of-record."
-    5. kept: "It is not the source of truth. The durable records are authoritative." / "The durable records are the binding rules (`waytide/system/`, `waytide/local/rules/`), the items (`waytide/local/items/`), the decision log (`waytide/local/logs/log/`), and the progression records (`waytide/local/progressions/`)."
+    5. kept: "It is not the source of truth. The durable records are authoritative." / "The durable records are the binding rules (`waytide/system/`, `waytide/local/rules/`), the items (`waytide/local/items/`), the decision log (`waytide/local/logs/log/`), and the progression records (`waytide/local/implementations/`)."
     6. kept: "The record points to the durable records throughout. It does not restate them."
     7. less precise: "The record keeps the reasoning behind each fork in the work." / "a work session's reasoning, arc, forks ... The narrative keeps them, as a route through the records". Missing: preserving the arc and tying the durable records together as a narrative appear only in the Why rationale, not as a directive.
     8. kept: "Write a record at the close of a work session that produced substantial dialogue, decisions, or discovery worth keeping as a narrative." / "Write it when the engineer asks. Or propose it when the agent sees the work session has built up such work."
@@ -4543,7 +4543,7 @@ The prompt for the same rule. The checker's `compressed.md` holds the rule's tit
     2 — kept — "The discrete piece of work sets a work session's boundaries, not a fixed clock." / "It may last hours, a day, or longer."
     3 — kept — "A work session record is the guided tour of the work session. It gives what was asked and concluded at each step, in order." / "It defines settled vocabulary as that vocabulary arises."
     4 — kept — "It is written for a person to read. Its job is orientation and reasoning, not truth-of-record."
-    5 — kept — "It is not the source of truth. The durable records are authoritative." / "The durable records are the binding rules (`waytide/system/`, `waytide/local/rules/`), the items (`waytide/local/items/`), the decision log (`waytide/local/logs/log/`), and the progression records (`waytide/local/progressions/`)."
+    5 — kept — "It is not the source of truth. The durable records are authoritative." / "The durable records are the binding rules (`waytide/system/`, `waytide/local/rules/`), the items (`waytide/local/items/`), the decision log (`waytide/local/logs/log/`), and the progression records (`waytide/local/implementations/`)."
     6 — kept — "The record points to the durable records throughout. It does not restate them."
     7 — kept — "The record keeps the reasoning behind each fork in the work. It ties the durable records together as a narrative and keeps the arc."
     8 — kept — "Write a record at the close of a work session that produced substantial dialogue, decisions, or discovery worth keeping as a narrative." / "Write it when the engineer asks. Or propose it when the agent sees the work session has built up such work."

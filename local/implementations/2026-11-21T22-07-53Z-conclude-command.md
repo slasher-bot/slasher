@@ -18,7 +18,7 @@ Realizes the work item `2026-11-21T21-53-31Z-conclude-command`.
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/worktree/conclude-command`
+- **Implementation branch:** `implementation/worktree/conclude-command`
 - **Base:** `a3635e49`, from `master`, the commit holding this record as first written
 - **Working location:** a branch and a worktree, at `../slasher-implementation-worktree-conclude-command`. The main working tree stays on `master`.
 - **Participation:** unattended, by `/!`.

@@ -37,7 +37,7 @@ The engineer recorded *Commit and push command and shortcut* as a work item and 
 ## Where the durable records live
 
 - `local/items/`: the commit-and-push work item, Completed.
-- `local/progressions/`: the commit-and-push command progression record.
+- `local/implementations/`: the commit-and-push command progression record.
 - `local/logs/loops/`: the loop record for the feature.
 - `local/logs/log/`: an entry for each decision and each change of state.
 - `system/prose/`, `system/imap/`, `system/smtp/`, and `system/git/`: the commands, their rules, and their help.

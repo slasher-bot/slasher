@@ -18,7 +18,7 @@ Realizes the work item `2026-11-21T01-48-00Z-call-an-item-started-directly-an-im
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/item-starts-an-implementation`
+- **Implementation branch:** `feature/worktree/item-starts-an-implementation`
 - **Base:** `10d2becb`, from `master`
 - **Working location:** a branch and a worktree, at `../slasher-feature-worktree-item-starts-an-implementation`. The main working tree stays on `master`.
 - **Participation:** unattended, stated by the engineer in the request. The question was not asked.

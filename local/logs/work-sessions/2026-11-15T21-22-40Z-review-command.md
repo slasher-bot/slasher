@@ -57,7 +57,7 @@ The engineer concluded the feature Completed. It merged to `master`, with one co
 ## Where the durable records live
 
 - `local/items/`: the edit command idea and the content package idea, both Realized.
-- `local/progressions/`: the review command progression record.
+- `local/implementations/`: the review command progression record.
 - `local/`: the two package-set declarations.
 - `local/logs/log/`: an entry for each decision and each change of state.
 - `system/prose/`: the package, its rule, and the `review` skill.

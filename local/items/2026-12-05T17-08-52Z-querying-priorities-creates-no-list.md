@@ -7,7 +7,7 @@
 
 When this item was written, every priorities command, `/priorities` and `/ps` included, created a Priorities list where no list was titled *Priorities*, and then carried out the command.
 
-**Progression:** `2026-12-05T17-29-20Z-priorities-query`, the implementation that builds it.
+**Implementation:** `2026-12-05T17-29-20Z-priorities-query`, the implementation that builds it.
 
 ## Settled
 

@@ -7,7 +7,7 @@
 
 **As the engineer stated it:** After any record is written to disk, eg: item, implementation, rule, log, journal, etc, print the written file path and name to the screen. It should be the last line printed so that the user can /copy it to their clipboard, or open it in their editor.
 
-**Progression:** `2026-11-14T02-50-55Z-written-record-path-last`, the feature that builds it.
+**Implementation:** `2026-11-14T02-50-55Z-written-record-path-last`, the feature that builds it.
 
 ---
 

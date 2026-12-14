@@ -18,7 +18,7 @@ Realizes the work item `2026-12-05T05-39-40Z-action-lists-have-a-completed-list-
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
-- **Progression branch:** `implementation/completed-list`
+- **Implementation branch:** `implementation/completed-list`
 - **Base:** `aaeee359`, from `master`
 - **Working location:** the branch only. This working tree switches to it, and back at the conclusion.
 - **Participation:** unattended

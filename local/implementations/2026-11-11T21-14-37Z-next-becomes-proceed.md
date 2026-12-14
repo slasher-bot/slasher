@@ -16,7 +16,7 @@
 
 - **Tags:** [feature]
 - **Upstream branch:** `master`
-- **Progression branch:** `feature/worktree/next-becomes-proceed`
+- **Implementation branch:** `feature/worktree/next-becomes-proceed`
 - **Base:** `b7cb7409`, from `master`
 - **Working location:** branch and worktree, at `../slasher-feature-worktree-next-becomes-proceed`, chosen at the start.
 - **Participation:** unattended, chosen at the start.
