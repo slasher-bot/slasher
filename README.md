@@ -8,20 +8,23 @@ The engineer chooses how much the agent does on its own and how rigorous the pro
 
 ## What Slasher Offers
 
-- **Human in the loop, or fully automated.** When a task starts, the engineer chooses how much autonomy the agent has. The engineer also chooses how rigorous the process is.
+- **Human in the loop or unattended.** When a task starts, the engineer chooses how much autonomy the agent has. The agent tells the engineer how confident it is. The engineer chooses how rigorous the process is.
 - **Skills and commands.** Skills and slash commands support each step of the work: recording ideas and decisions, planning, starting tasks, taking next steps, and reviewing what was done.
 - **Design By Efferent.** The agent stops at pivotal decision points and gives the engineer options. It keeps what matters in test-driven development, without dragging its misunderstood mechanics into the era of agents.
 - **Work that records itself.** Detailed event logs recorded for every step and decision about ideas, features, experiments, designs, plans, and just about every aspect of a project.
 - **Plain text rules written in prose.** Rules are written in prose in text files, one rule per file. Most are pre-loaded at the start of every session. The rest load on demand, at the moment the agent needs them.
 - **Project-local rules.** A project's own rules live with its code, written in prose like Slasher's, and take precedence over them. They can record a team's standards, or change how Slasher behaves.
 
-### Extras
+### More
 
-- **Content:** authoring and editing prose content.
-- **Email:** the optional `imap` and `smtp` packages fetch and send mail, with credentials kept in the macOS Keychain.
-- **Journaling:** the engineer's own journal, which the agent reads at the start of a session. Private entries are kept outside the project.
-- **Hugo:** the optional `ext/hugo` package builds, serves, and publishes a Hugo site with the `/hugo` command.
-- Packages for language, testing, git, and versioning.
+- **Content:** Authoring and editing prose content
+- **Email:** The optional `imap` and `smtp` packages fetch and send mail, with credentials kept in the macOS Keychain
+- **Journaling:** The engineer's own journal, which the agent reads at the start of a session. Private entries are kept outside the project.
+- **Lists:** Entries kept in priority order, each able to name the record that carries its work, with a Completed section for the entries that are finished
+- **Tests:** The `/test` command runs the project's tests, compliance routines, and quality checks, and reports on them
+- **Packaging:** Create and deploy custom packages of custom rules. The `/package` commands list the installed packages and update them.
+- **Hugo:** The optional `ext/hugo` package builds, serves, and publishes a Hugo site with the `/hugo` command
+- Packages for language, testing, git, and versioning
 
 ## Working with Slasher
 
@@ -35,7 +38,7 @@ The engineer chooses how much the agent does on its own and how rigorous the pro
 
 **Catch up.** `/current` lists the open work, `/recent` says what was recently done and what's next, and `/work-status` reports on the work under way.
 
-**Conclude.** `/conclude` finishes the work in the state the engineer selects. `/c` commits, and `/cp` commits and pushes.
+**Conclude.** `/conclude` finishes the work in the state the engineer selects. Branches are merged. `/c` commits, and `/cp` commits and pushes.
 
 See [Commands](#commands) for the full list.
 
