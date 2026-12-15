@@ -169,7 +169,7 @@ The file is committed as an executable, but `curl` transfers content and not fil
 
 ## License
 
-Slasher is licensed under the **Eventide Common Interest License**. It is source-available and free to use. It is not open source in the strict sense, since it does not permit modification without permission. The license text is in [`LICENSE`](LICENSE).
+Slasher is released under the [Eventide Common Interest License](LICENSE).
 
 ---
 
