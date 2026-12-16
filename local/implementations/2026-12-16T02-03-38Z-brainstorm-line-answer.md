@@ -12,13 +12,14 @@ Realizes the work item `2026-12-16T01-59-13Z-a-brainstorm-line-names-the-record-
 
 ## State
 
-- **State:** Active
+- **State:** Completed
 
 ## Setup
 
 - **Tags:** [implementation]
 - **Upstream branch:** `master`
 - **Implementation branch:** `implementation/brainstorm-line-answer`
+- **Base:** `9be33d14`, from `master`, the commit holding this record as first written
 - **Working location:** the branch only. This working tree switches to it, and back at the conclusion.
 - **Participation:** unattended
 - **Forecast:** none given.
@@ -35,12 +36,21 @@ Realizes the work item `2026-12-16T01-59-13Z-a-brainstorm-line-names-the-record-
 7. Compile, and run the automated tests. Commit on the branch.
 8. Conclude the implementation Completed, and conclude i1. The merge to master and the branch deletion wait for the operator's selection.
 
+## What happened
+
+- The brainstorming rule says that after each point the agent replies with one line and nothing more: *Recorded. Brainstorming into <record>. /brainstorm end to end.* The record is *a new brainstorm item*, *a new <kind> item*, or a record's file name without `.md`. `/brainstorm <text>` gives no such line.
+- The rule's compressed text took the point, with a Compression line, not re-checked. A History line records the earlier reply.
+- The design decisions made during the work are on the item, as Settled resolutions.
+- No script changed, so no test was written. The automated tests pass: 161.
+
 ## Confirmations
 
 - **2026-12-15** — Working location: Branch only, selected by the operator.
 - **2026-12-15** — Participation: Unattended, selected by the operator. Agent's confidence 75%, risk of redo 25%, It'll work 90%, Your approval 75%, attended confidence 92%. No warning was shown, and neither option was recommended.
 - **2026-12-15** — Plan: Accept, selected by the operator.
+- **2026-12-15** — Conclusion: Completed, as the accepted plan states. The work has no forecast, so no verdict question was asked.
 
 ---
 
 Authored by Scott Bellware on Tue Dec 15 2026 at 18:03:38 PT
+Changed by Scott Bellware on Tue Dec 15 2026 at 18:05:13 PT
