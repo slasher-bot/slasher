@@ -1,6 +1,6 @@
 # Instructions in a file the agent reads
 
-**State:** Open
+**State:** Implementation
 
 **Tags:** [work]
 
@@ -22,6 +22,15 @@
 12. **2026-12-16** — The rule for instruction items is a system rule in the foundation package, with its command in the Slasher plugin.
 13. **2026-12-16** — A bare `/instructions` creates a new instruction item.
 14. **2026-12-16** — Given no title, `/instructions` asks for the new item's title through the selection interface, then creates the item.
+15. **2026-12-16** — `/instructions read` lists the new instructions, then carries them out in the same reply, in order.
+16. **2026-12-16** — `/instructions list` lists every instruction item, whatever its state, oldest first, as `/items` lists items.
+17. **2026-12-16** — `/instructions open` opens the instruction item in its default application, as `/open` does, and asks which item where it is not clear.
+18. **2026-12-16** — `/instructions`, `/instruct`, and `/ir` are in the ITEMS command domain, and `/item help` prints their help.
+19. **2026-12-16** — `/instructions help` prints its own help: the help of `/instructions`, its aliases, and its subcommands, apart from the rest of the ITEMS help. It is an exception to the rule that only a domain's help command takes `help`, as `/commit help` is.
+20. **2026-12-16** — The work runs in this order: the operator writes the instructions, and tells the agent there are new ones. The agent reads them, and marks each new one `[read]` with the read date. It confirms its understanding with the operator, and asks whether to proceed. Once the operator confirms, it proceeds unattended. This replaces resolution 10's marking of an instruction once carried out, and resolution 15's carrying out in the same reply.
+21. **2026-12-16** — When an instruction is carried out, the agent marks its paragraph `[completed]` with the date, after `[read]`. The instruction item stays Active, and the operator concludes it.
+
+Carried by the implementation `2026-12-16T21-37-14Z-instruction-items`.
 
 ---
 
@@ -30,3 +39,8 @@ Changed by Scott Bellware on Wed Dec 16 2026 at 12:06:35 PT
 Changed by Scott Bellware on Wed Dec 16 2026 at 12:19:48 PT
 Changed by Scott Bellware on Wed Dec 16 2026 at 12:21:41 PT
 Changed by Scott Bellware on Wed Dec 16 2026 at 12:28:53 PT
+Changed by Scott Bellware on Wed Dec 16 2026 at 13:10:16 PT
+Changed by Scott Bellware on Wed Dec 16 2026 at 13:11:18 PT
+Changed by Scott Bellware on Wed Dec 16 2026 at 13:14:37 PT
+Changed by Scott Bellware on Wed Dec 16 2026 at 13:15:04 PT
+Changed by Scott Bellware on Wed Dec 16 2026 at 13:37:14 PT
