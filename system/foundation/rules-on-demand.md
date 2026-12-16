@@ -1193,6 +1193,7 @@ Trigger: When writing a date or a time into a file, a file name, or a printed li
 | a journal entry's file name stamp, where the writer gives seconds | iso-full | local | `2026-11-21T18-01-28` |
 | a journal entry's file name stamp, where the writer gives no time | iso-date | local | `2026-11-21` |
 | a provenance footer line | date-time-text | local | `Sat Nov 21 2026 at 18:01:28 PT` |
+| a commit's report line | date-time-text | local | `Sat Nov 21 2026 at 18:01:28 PT` |
 | a Settled resolution, a confirmation, or a Compression line | iso-date | local | `2026-11-21` |
 | a History line | date | local | `Until Sat Nov 21 2026 …` |
 | a printed list of records | short-date | local | `Sat Nov 21` |
