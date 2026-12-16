@@ -1479,6 +1479,22 @@ Trigger: When the operator types `/pros-and-cons` or `/??`, or asks for the pros
 
 **How to apply:** on `/pros-and-cons` or `/??`, find the last question. Lead with the trade between its options. Then give each option's pros and cons as lists of facts, answering any words typed after the command first. Put nothing again, and stop.
 
+# `/ready?` says whether a record is ready to implement
+
+Source: system/foundation/source/ready-says-whether-a-record-is-ready-to-implement.md
+
+Trigger: When the operator types `/ready?` or `/r?`, or asks whether a record is ready to implement
+
+1. `/ready? <record>`, or the operator asking whether a record is ready to implement, answers whether an item or an implementation record is ready to implement. `/r?` is its shortcut alias. `/r` is not: it stays the `prose` package's `/prose reject`.
+2. Name the record as `/work-status` does: its row in the last printed list, its datetime, or words from its title. A bare `/ready?` asks which record, through the selection interface, every time, with each current item and implementation an option. It does not take the record the conversation is on.
+3. A record is ready only where every detail is a Settled resolution, defaults included. A detail the work would decide, or a default not stated, is open. A detail the intent states or a rule settles is not. The test is whether the work could start without asking the operator anything.
+4. A yes answers *Ready to implement.*, then asks, through the selection interface, whether to start the work, by the `start` of the item or implementation, as its own rule says. A decline starts nothing.
+5. A no answers *Not ready to implement.*, then the open questions as a numbered list, each one line naming the detail and why the work cannot settle it alone.
+6. After a no, put each open question through the selection interface. Record each answer as a dated Settled resolution with its log entry. Where the operator escapes one, the later ones wait, as the selection rule says.
+7. Once the answers are recorded, check the record again. Answer *Ready to implement.* with the offer to start, or *Not ready to implement.* with what is still open.
+8. A record not meant to be implemented, such as a note, a design, a list, or a concluded record, answers *<record> is not implemented: it is a <kind>.*, as *it is a note*. Ask nothing after it.
+9. `/ready?` is in the PROCESS domain, beside `/next?`, and `/process help` prints its help. `/ready? help` and `/r? help` say the command takes no `help`, name `/process help`, and do nothing more.
+
 # Record a rule's authorship in a provenance footer
 
 Source: system/foundation/source/record-a-rules-authorship-in-a-provenance-footer.md
