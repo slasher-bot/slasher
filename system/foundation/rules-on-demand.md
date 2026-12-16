@@ -793,6 +793,45 @@ Trigger: When creating, starting, adding a worktree to, suspending, or concludin
 6. Under a worktree there is nothing to watch. The status line's second line names the branch of an implementation that has not concluded, in any worktree.
 7. Work without a forecast has no watch, since starting other work during it is ordinary.
 
+# An instruction item holds instructions the agent reads on command
+
+Source: system/foundation/source/an-instruction-item-holds-instructions-the-agent-reads-on-command.md
+
+Trigger: When the operator types `/instructions`, `/instruct`, or `/ir`, or asks for an instruction item to be created, read, listed, or opened
+
+## The item
+
+1. An instruction item is an item tagged `[instruction]`, in `slasher/local/items/`, holding the operator's instructions. Its kind is *Instruction*.
+2. It starts Open, becomes Active at its first read, and concludes Completed when the operator says it is done. It takes the other states every item takes.
+3. A project may have several. Each command that acts on one names which, and asks through the selection interface where that is not clear.
+4. Each instruction is a paragraph, separated from the next by a blank line. The operator writes and changes the item in an editor, then says there are new instructions.
+5. A paragraph with no `[read]` mark is a new instruction.
+6. Read an instruction item only on a command, never at session start. Act on no instruction until `/instructions read` reads it.
+
+## The commands
+
+1. `/instructions`, alias `/instruct`, takes `new`, `read`, `list`, `open`, and `help`. The operator asking in words for an instruction item to be created, read, listed, or opened does the same as the command.
+2. A bare `/instructions`, or `/instructions new [<title>]`, creates an instruction item, `**State:** Open`, `**Tags:** [instruction]`, with no instructions, and its log entry. Given no title, ask for it through the selection interface first.
+3. `/instructions read`, shortcut `/ir`, reads the new instructions, as below.
+4. `/instructions list` lists every instruction item, whatever its state, oldest first, as `/items` lists items.
+5. `/instructions open` opens the item in its default application, as `/open` does.
+6. `/instructions help` prints its own help: `/instructions`, its alias, its shortcut, and its subcommands. It is an exception to only a domain's help command taking `help`, as `/commit help` is. The commands are in the ITEMS domain, and `/item help` prints their help too.
+
+## Reading
+
+1. Read the item as it now stands, and find the paragraphs with no `[read]` mark.
+2. Mark each `[read]` with the read date, at the paragraph's start, as `[read] [Wed Dec 16 2026]`.
+3. Where the item is Open, make it Active, with its log entry.
+4. List the new instructions, and confirm your understanding of each with the operator.
+5. Ask, through the selection interface, whether to proceed.
+6. Once the operator confirms, carry them out unattended, in order.
+7. Mark each carried-out paragraph `[completed]` with the date, after `[read]`, as `[read] [Wed Dec 16 2026] [completed] [Wed Dec 16 2026]`.
+8. Leave the item Active. The operator concludes it.
+9. Where no paragraph is new, say so, and do nothing more.
+10. Where the operator declines to proceed, carry out nothing. The `[read]` marks stay.
+11. Rewriting the item resets it. Read it as it now stands. An instruction read and not completed that the rewrite removed is dropped, not carried out.
+12. A mark changes the item's content, not its state: a `Changed by` footer line, and no log entry.
+
 # An item that sequences work contains no code samples
 
 Source: system/foundation/source/an-item-that-sequences-work-contains-no-code-samples.md
@@ -1806,7 +1845,7 @@ Trigger: When creating an item, changing an item's state or content, or answerin
 17. The tag set is open.
 18. An item may carry several tags.
 19. Tags are the ordinary square-bracket tags every working-state artifact takes (see the a-record-may-be-categorized-with-square-bracket-tags rule).
-20. `[note]` and `[work]` mean what their rules say: the notes rule, and the work-item section below. `[list]` holds entries in priority order, with a Completed section of the entries that are finished, under the a-list-is-an-item-that-holds-entries-in-priority-order rule.
+20. `[note]` and `[work]` mean what their rules say: the notes rule, and the work-item section below. `[list]` holds entries in priority order, with a Completed section of the entries that are finished, under the a-list-is-an-item-that-holds-entries-in-priority-order rule. `[instruction]` holds the operator's instructions, one to a paragraph, under the an-instruction-item-holds-instructions-the-agent-reads-on-command rule.
 21. Create an item as a kind by tagging it with the kind's name. A kind needs no description beyond its name. A kind this rule does not list is as good as one it does. An item created with no kind is tagged `[idea]`.
 22. `[idea]` is a thought proposed and not yet settled. An idea proposes something new. `[improvement]` is a proposed change to something that already exists, not yet settled, and concludes Realized when the change exists. `[correction]` is a proposed change that puts right something that exists and is wrong. It carries `[correction]`, `[work]`, and `[rework]` together, and concludes `Corrected` when the fix exists. An improvement changes something that is not wrong. `[rework]` is work to redo something already produced that turned out wrong, and carries `[rework]`, `[work]`, and `[correction]` together. Of the two, the first tag names which was asked for. `[design]` is settled direction, as dated Settled resolutions. `[plan]` is a sequence of work, as checkbox tasks stating behavior, with no code.
 23. `[aspiration]` is an outcome hoped for, written only where one was asked for. `[goal]` is an outcome the project means to reach, which other items serve, open until reached or given up.
@@ -1823,7 +1862,7 @@ Trigger: When creating an item, changing an item's state or content, or answerin
 34. A reference in an item that time has overtaken is not a defect.
 35. Do not chase such a reference.
 36. Every item carries a `**State:**` line from the moment it is written, holding one of the words below and no other. Absence is not a state, and an item without the line is a defect.
-37. Start an idea, an improvement, a plan, a work item, a rework item, a list, a correction, a mistake, and a problem **Open**. **Open** means the work has not started, whether its thinking is settled or not. A kind not named here starts Open and concludes Realized.
+37. Start an idea, an improvement, a plan, a work item, a rework item, a list, an instruction item, a correction, a mistake, and a problem **Open**. **Open** means the work has not started, whether its thinking is settled or not. A kind not named here starts Open and concludes Realized.
 38. Make an item **Active** when its work starts. **Active** is the in-progress state.
 39. Start a goal, an aspiration, a design, a note, and a brainstorm **Recorded**. A design, a note, and a brainstorm stay Recorded. Make a goal or an aspiration Active from Recorded where the operator asks, or leave it Recorded.
 40. **Realized** — what it describes exists. An idea, an improvement, a plan, a goal, and an aspiration conclude Realized. A goal or an aspiration is Realized only when the operator says so.
@@ -1838,7 +1877,7 @@ Trigger: When creating an item, changing an item's state or content, or answerin
 49. At each change of state, change the `**State:**` line. Do not rename the file.
 50. At each change of state, write the log entry.
 51. An item tagged `[work]` is a piece of work to be done.
-52. **Corrected** — what was wrong is put right. A correction and a mistake conclude Corrected. **Resolved** — the problem no longer stands. A problem concludes Resolved. **Completed** — the work is complete. A work item and a rework item conclude Completed. A list concludes Completed only when the operator says it is done.
+52. **Corrected** — what was wrong is put right. A correction and a mistake conclude Corrected. **Resolved** — the problem no longer stands. A problem concludes Resolved. **Completed** — the work is complete. A work item and a rework item conclude Completed. A list and an instruction item conclude Completed only when the operator says it is done.
 53. A work item and a rework item conclude `Completed`. Every item that changes state takes Deferred, Suspended, Discontinued, Obsolete, Superseded, and Abandoned.
 54. A work item never takes `Realized`. Where an item carries two kind tags: `[idea]` with `[design]` concludes as an idea, and a correction or a rework item concludes as its first tag says.
 55. Complete concludes an item in its kind's concluding state.

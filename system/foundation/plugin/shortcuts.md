@@ -1,6 +1,7 @@
 | Shortcut | Command | Does |
 |---|---|---|
 | `/i` | `/items current` | Lists the current items |
+| `/ir` | `/instructions read` | Reads the new instructions, confirms them, and carries them out |
 | `/ps` | `/priorities` | Prints the Priorities list |
 | `/'` | `/current` | Lists the current items and implementations |
 | `/.` | `/recent` | Brief summary of recent work, and what's next |
